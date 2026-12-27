@@ -1,25 +1,48 @@
+import { Link } from 'react-router';
+import { descuento } from '../lib/formato';
+import { useAvisos } from '../store/avisos';
+import { useCarrito } from '../store/carrito';
 import type { Producto } from '../types';
+import { BotonFavorito } from './BotonFavorito';
+import { ImagenProducto } from './ImagenProducto';
+import { Precio } from './Precio';
 
 interface Props {
   producto: Producto;
-  onAgregar: (id: number) => void;
 }
 
-export function ProductCard({ producto, onAgregar }: Props) {
-  const descuento = producto.precioOriginal
-    ? Math.round((1 - producto.precio / producto.precioOriginal) * 100)
-    : 0;
+export function ProductCard({ producto }: Props) {
+  const agregar = useCarrito((estado) => estado.agregar);
+  const mostrar = useAvisos((estado) => estado.mostrar);
+  const porcentaje = descuento(producto);
+
+  function alAgregar() {
+    agregar(producto.id, 1, producto.imagen);
+    mostrar(`${producto.nombre} agregado al carrito`);
+  }
 
   return (
-    <article className="card">
-      {descuento > 0 && <span className="badge">-{descuento}%</span>}
-      <img src={producto.imagen} alt={producto.nombre} />
-      <h3>{producto.nombre}</h3>
-      <p className="precio">${producto.precio.toFixed(2)}</p>
-      {producto.precioOriginal && (
-        <p className="original">${producto.precioOriginal.toFixed(2)}</p>
+    <article className="tarjeta">
+      {porcentaje > 0 && (
+        <span className="tarjeta-badge">
+          <span className="sr-only">Descuento de </span>-{porcentaje}%
+        </span>
       )}
-      <button onClick={() => onAgregar(producto.id)}>Agregar al carrito</button>
+      <BotonFavorito id={producto.id} nombre={producto.nombre} />
+
+      <Link to={`/producto/${producto.id}`} className="tarjeta-enlace">
+        <div className="tarjeta-imagen">
+          <ImagenProducto src={producto.imagen} alt="" />
+        </div>
+        {producto.marca && <p className="tarjeta-marca">{producto.marca}</p>}
+        <h3 className="tarjeta-nombre">{producto.nombre}</h3>
+      </Link>
+
+      <Precio precio={producto.precio} precioOriginal={producto.precioOriginal} />
+
+      <button type="button" className="boton boton-primario" onClick={alAgregar}>
+        Agregar<span className="sr-only"> {producto.nombre} al carrito</span>
+      </button>
     </article>
   );
 }

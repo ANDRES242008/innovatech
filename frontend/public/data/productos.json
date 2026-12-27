@@ -1,118 +1,99 @@
 {
-  "version": 1,
+  "version": 2,
   "categorias": [
     {
       "id": "gadgets",
       "nombre": "Gadgets",
-      "pagina": "gadget.html",
       "total": 15
     },
     {
       "id": "celulares",
       "nombre": "Celulares",
-      "pagina": "celulares.html",
       "total": 15
     },
     {
       "id": "tabletas",
       "nombre": "Tabletas",
-      "pagina": "tabletas.html",
       "total": 15
     },
     {
       "id": "telefonos-fijos",
       "nombre": "Teléfonos fijos",
-      "pagina": "telefonosfijos.html",
       "total": 15
     },
     {
       "id": "exclusivo",
       "nombre": "Exclusivo online",
-      "pagina": "exclusivo.html",
       "total": 24
     },
     {
       "id": "audifonos",
       "nombre": "Audífonos",
-      "pagina": "audifonos.html",
       "total": 12
     },
     {
       "id": "audio-hogar",
       "nombre": "Audio para el hogar",
-      "pagina": "audio-para-el-hogar.html",
       "total": 15
     },
     {
       "id": "audio-personal",
       "nombre": "Audio personal",
-      "pagina": "audio-personal.html",
       "total": 12
     },
     {
       "id": "audio-profesional",
       "nombre": "Audio profesional",
-      "pagina": "audio-profesional.html",
       "total": 15
     },
     {
       "id": "accesorios-gaming",
       "nombre": "Accesorios gaming",
-      "pagina": "accesorios.html",
       "total": 15
     },
     {
       "id": "gaming",
       "nombre": "Sillas y escritorios gaming",
-      "pagina": "gaming.html",
       "total": 15
     },
     {
       "id": "videojuegos",
       "nombre": "Videojuegos",
-      "pagina": "videojuegos.html",
       "total": 15
     },
     {
       "id": "laptops",
       "nombre": "Laptops",
-      "pagina": "laptops.html",
       "total": 15
     },
     {
       "id": "video-tv",
       "nombre": "Video y TV",
-      "pagina": "videos.html",
       "total": 15
     },
     {
       "id": "accesorios-tv",
       "nombre": "Accesorios de TV",
-      "pagina": "accesorios2.html",
       "total": 15
     },
     {
       "id": "mouses",
       "nombre": "Mouses",
-      "pagina": "mouses.html",
       "total": 16
     },
     {
       "id": "almacenamiento",
       "nombre": "Almacenamiento",
-      "pagina": "almacenamiento.html",
       "total": 16
     },
     {
       "id": "accesorios-computacion",
       "nombre": "Accesorios de computación",
-      "pagina": "compusaccesorios.html",
       "total": 15
     },
     {
       "id": "impresoras",
       "nombre": "Impresoras",
-      "pagina": "impre.html",
       "total": 15
     }
   ],
@@ -120,10 +101,11 @@
     {
       "id": 1,
       "nombre": "Adaptador OTG",
+      "marca": null,
       "categoria": "gadgets",
       "precio": 6.99,
       "precioOriginal": 15.6,
-      "imagen": "../assets/images/gadget/adaptador-otg.webp",
+      "imagen": "/images/gadget/adaptador-otg.webp",
       "imagenes": {},
       "especificaciones": {
         "Adaptador USB-C a USB-A metálico": "Versátil, compacto y esencial para conectar dispositivos USB-A a puertos USB-C. Ideal para quienes trabajan en múltiples entornos y necesitan soluciones rápidas de conectividad.",
@@ -140,10 +122,11 @@
     {
       "id": 2,
       "nombre": "Anillo de luz",
+      "marca": null,
       "categoria": "gadgets",
       "precio": 12,
       "precioOriginal": 20,
-      "imagen": "../assets/images/gadget/anillo-de-luz.webp",
+      "imagen": "/images/gadget/anillo-de-luz.webp",
       "imagenes": {},
       "especificaciones": {
         "Aro de luz LED con trípode": "Iluminación uniforme y profesional para tus contenidos. Este aro de luz, montado sobre un trípode ajustable, es perfecto para creadores que buscan destacar con calidad visual en cada toma.",
@@ -160,10 +143,11 @@
     {
       "id": 3,
       "nombre": "Cargador Inalambrico magnetico",
+      "marca": null,
       "categoria": "gadgets",
       "precio": 9,
       "precioOriginal": 19,
-      "imagen": "../assets/images/gadget/cargador-inalambrico-magnetic.webp",
+      "imagen": "/images/gadget/cargador-inalambrico-magnetic.webp",
       "imagenes": {},
       "especificaciones": {
         "Cargador inalámbrico USB-C con adaptador USB-A": "Solución moderna y elegante para cargar tu dispositivo sin cables. Su diseño circular y minimalista complementa cualquier espacio de trabajo o dormitorio.",
@@ -180,10 +164,11 @@
     {
       "id": 4,
       "nombre": "control bluetooth para tomar fotos",
+      "marca": null,
       "categoria": "gadgets",
       "precio": 8,
       "precioOriginal": 15,
-      "imagen": "../assets/images/gadget/controle-remoto.webp",
+      "imagen": "/images/gadget/controle-remoto.webp",
       "imagenes": {},
       "especificaciones": {
         "Control remoto Bluetooth para cámara": "Pequeño, práctico y potente. Este control inalámbrico te permite capturar fotos o iniciar grabaciones sin necesidad de tocar tu dispositivo, ideal para selfies, vlogs y sesiones grupales.",
@@ -199,10 +184,11 @@
     {
       "id": 5,
       "nombre": "guantes tactiles",
+      "marca": null,
       "categoria": "gadgets",
       "precio": 18,
       "precioOriginal": 29,
-      "imagen": "../assets/images/gadget/guantes-tactiless.webp",
+      "imagen": "/images/gadget/guantes-tactiless.webp",
       "imagenes": {},
       "especificaciones": {
         "Guantes táctiles deportivos": "Diseñados para mantener tus manos abrigadas mientras interactúas con pantallas táctiles. Son ideales para quienes necesitan usar su smartphone sin quitarse los guantes.",
@@ -219,10 +205,11 @@
     {
       "id": 6,
       "nombre": "Lampara para lectura",
+      "marca": null,
       "categoria": "gadgets",
       "precio": 14.5,
       "precioOriginal": 26,
-      "imagen": "../assets/images/gadget/lamapra-de-lentura.webp",
+      "imagen": "/images/gadget/lamapra-de-lentura.webp",
       "imagenes": {},
       "especificaciones": {
         "Luz de lectura LED con clip": "Accesorio portátil y práctico para iluminar tus libros sin molestar a otros. Perfecto para leer en la noche, viajar o concentrarte en tus estudios con luz enfocada.",
@@ -238,10 +225,11 @@
     {
       "id": 7,
       "nombre": "Lente macro",
+      "marca": null,
       "categoria": "gadgets",
       "precio": 19.5,
       "precioOriginal": 24,
-      "imagen": "../assets/images/gadget/lente-macro.webp",
+      "imagen": "/images/gadget/lente-macro.webp",
       "imagenes": {},
       "especificaciones": {
         "Lente de clip 0.45X gran angular + macro": "Complemento ideal para mejorar las capacidades fotográficas de tu smartphone. Su sistema de doble función permite capturar imágenes amplias y detalles minúsculos con gran claridad.",
@@ -258,10 +246,11 @@
     {
       "id": 8,
       "nombre": "soporte multiuso",
+      "marca": null,
       "categoria": "gadgets",
       "precio": 5,
       "precioOriginal": 10,
-      "imagen": "../assets/images/gadget/mobile-charger-holding.webp",
+      "imagen": "/images/gadget/mobile-charger-holding.webp",
       "imagenes": {},
       "especificaciones": {
         "Estación de carga con soporte de pared GADGETON": "Accesorio práctico y seguro que mantiene tu smartphone elevado mientras se carga, evitando caídas o desorden sobre escritorios y pisos.",
@@ -278,10 +267,11 @@
     {
       "id": 9,
       "nombre": "Powerban",
+      "marca": null,
       "categoria": "gadgets",
       "precio": 25.5,
       "precioOriginal": 30,
-      "imagen": "../assets/images/gadget/power-ban.webp",
+      "imagen": "/images/gadget/power-ban.webp",
       "imagenes": {},
       "especificaciones": {
         "Power bank PINENG con textura de fibra de carbono": "Diseño elegante y portátil que proporciona energía confiable donde la necesites. Ideal para viajes, días largos o rutinas intensas en movimiento.",
@@ -298,10 +288,11 @@
     {
       "id": 10,
       "nombre": "soporte para telefonos",
+      "marca": null,
       "categoria": "gadgets",
       "precio": 7,
       "precioOriginal": 18,
-      "imagen": "../assets/images/gadget/sostenedor-de-telefono.webp",
+      "imagen": "/images/gadget/sostenedor-de-telefono.webp",
       "imagenes": {},
       "especificaciones": {
         "Soporte plegable para smartphone y tablet": "Accesorio versátil que permite colocar tu dispositivo en posición vertical u horizontal con total estabilidad. Ideal para videollamadas, clases virtuales o ver contenido sin usar las manos.",
@@ -318,10 +309,11 @@
     {
       "id": 11,
       "nombre": "Style pen",
+      "marca": null,
       "categoria": "gadgets",
       "precio": 3,
       "precioOriginal": 9,
-      "imagen": "../assets/images/gadget/style-pen.webp",
+      "imagen": "/images/gadget/style-pen.webp",
       "imagenes": {},
       "especificaciones": {
         "Lápiz digital universal con estuche": "Herramienta precisa y elegante para dibujar, escribir o navegar en dispositivos táctiles. Ideal para artistas digitales, estudiantes y profesionales creativos.",
@@ -338,10 +330,11 @@
     {
       "id": 12,
       "nombre": "Soporte magnetico para carro",
+      "marca": null,
       "categoria": "gadgets",
       "precio": 4,
       "precioOriginal": 7,
-      "imagen": "../assets/images/gadget/suporte-magnetico.webp",
+      "imagen": "/images/gadget/suporte-magnetico.webp",
       "imagenes": {},
       "especificaciones": {
         "Soporte magnético para auto": "Accesorio compacto y elegante que sujeta tu smartphone de forma segura mientras conduces. Ideal para navegar, atender llamadas o reproducir música sin usar las manos.",
@@ -358,10 +351,11 @@
     {
       "id": 13,
       "nombre": "Teclado para telefono y tablets",
+      "marca": null,
       "categoria": "gadgets",
       "precio": 22,
       "precioOriginal": 33,
-      "imagen": "../assets/images/gadget/teclado-para-telefono-y-tables.webp",
+      "imagen": "/images/gadget/teclado-para-telefono-y-tables.webp",
       "imagenes": {},
       "especificaciones": {
         "⌨️ Set de teclado y mouse inalámbricos en tonos pastel": "Accesorios de escritorio con diseño moderno y encantador. El teclado en rosa claro y el mouse en lavanda ofrecen un toque de estilo a cualquier espacio de trabajo.",
@@ -378,10 +372,11 @@
     {
       "id": 14,
       "nombre": "Tripode para fotos",
+      "marca": null,
       "categoria": "gadgets",
       "precio": 7,
       "precioOriginal": 18,
-      "imagen": "../assets/images/gadget/tripode-flexible.webp",
+      "imagen": "/images/gadget/tripode-flexible.webp",
       "imagenes": {},
       "especificaciones": {
         "Trípode flexible de tres patas con soporte universal": "Ideal para capturar fotos y grabar vídeos desde ángulos únicos. Su diseño adaptable lo convierte en una herramienta creativa para creadores de contenido y aficionados a la fotografía.",
@@ -398,10 +393,11 @@
     {
       "id": 15,
       "nombre": "funda para celular",
+      "marca": null,
       "categoria": "gadgets",
       "precio": 17,
       "precioOriginal": 30,
-      "imagen": "../assets/images/gadget/funda-con-espaco-para-accses.webp",
+      "imagen": "/images/gadget/funda-con-espaco-para-accses.webp",
       "imagenes": {},
       "especificaciones": {
         "Brazalete Deportivo Nike para Smartphone": "Comodidad, seguridad y estilo mientras te mueves. Este brazalete premium de Nike es el compañero ideal para quienes buscan mantener su dispositivo móvil accesible y protegido durante entrenamientos intensos o paseos al aire libre.",
@@ -414,13 +410,14 @@
     {
       "id": 16,
       "nombre": "Nothing Phone 1",
+      "marca": "Nothing",
       "categoria": "celulares",
       "precio": 690,
       "precioOriginal": 790,
-      "imagen": "../assets/images/exclusivo/iphone14-2.webp",
+      "imagen": "/images/exclusivo/iphone14-2.webp",
       "imagenes": {
-        "blanco": "../assets/images/celulares/nothing-phone-1.webp",
-        "negro": "../assets/images/celulares/kop-nothing-phone-1-med-abonnemang-mobiltelefoner-telenor-i.webp"
+        "blanco": "/images/celulares/nothing-phone-1.webp",
+        "negro": "/images/celulares/kop-nothing-phone-1-med-abonnemang-mobiltelefoner-telenor-i.webp"
       },
       "especificaciones": {
         "Color": "Blanco, Negro",
@@ -436,13 +433,14 @@
     {
       "id": 17,
       "nombre": "Galaxy S24 Ultra",
+      "marca": "Samsung",
       "categoria": "celulares",
       "precio": 1000,
       "precioOriginal": 1200,
-      "imagen": "../assets/images/exclusivo/24blanco.webp",
+      "imagen": "/images/exclusivo/24blanco.webp",
       "imagenes": {
-        "blanco": "../assets/images/exclusivo/24blanco.webp",
-        "negro": "../assets/images/celulares/gaalxy34.webp"
+        "blanco": "/images/exclusivo/24blanco.webp",
+        "negro": "/images/celulares/gaalxy34.webp"
       },
       "especificaciones": {
         "Color": "Negro,blanco",
@@ -458,13 +456,14 @@
     {
       "id": 18,
       "nombre": "Samsung Galaxy A55 5G",
+      "marca": "Samsung",
       "categoria": "celulares",
       "precio": 450.99,
       "precioOriginal": 500.99,
-      "imagen": "../assets/images/celulares/galaxy-a-55-blanco.webp",
+      "imagen": "/images/celulares/galaxy-a-55-blanco.webp",
       "imagenes": {
-        "blanco": "../assets/images/celulares/galaxy-a-55-blanco.webp",
-        "negro": "../assets/images/celulares/galaxy-a-55.webp"
+        "blanco": "/images/celulares/galaxy-a-55-blanco.webp",
+        "negro": "/images/celulares/galaxy-a-55.webp"
       },
       "especificaciones": {
         "Color": "Negro",
@@ -480,13 +479,14 @@
     {
       "id": 19,
       "nombre": "Iphone 16e",
+      "marca": "Apple",
       "categoria": "celulares",
       "precio": 800.5,
       "precioOriginal": 900,
-      "imagen": "../assets/images/celulares/apple-s-iphone-16e-is-here-features-price-colors-more.webp",
+      "imagen": "/images/celulares/apple-s-iphone-16e-is-here-features-price-colors-more.webp",
       "imagenes": {
-        "blanco": "../assets/images/celulares/apple-s-iphone-16e-is-here-features-price-colors-more.webp",
-        "negro": "../assets/images/celulares/iphone-16e-128-gb-preto-distribuidor-autorizado.webp"
+        "blanco": "/images/celulares/apple-s-iphone-16e-is-here-features-price-colors-more.webp",
+        "negro": "/images/celulares/iphone-16e-128-gb-preto-distribuidor-autorizado.webp"
       },
       "especificaciones": {
         "Color": "Blanco, Negro",
@@ -502,13 +502,14 @@
     {
       "id": 20,
       "nombre": "Samsung Galaxy A36 5G",
+      "marca": "Samsung",
       "categoria": "celulares",
       "precio": 549,
       "precioOriginal": 600,
-      "imagen": "../assets/images/celulares/samsung-galaxy-a36-5g-128-gb-6-gb-awesome-white-neu-eu.webp",
+      "imagen": "/images/celulares/samsung-galaxy-a36-5g-128-gb-6-gb-awesome-white-neu-eu.webp",
       "imagenes": {
-        "blanco": "../assets/images/celulares/samsung-galaxy-a36-5g-128-gb-6-gb-awesome-white-neu-eu.webp",
-        "negro": "../assets/images/celulares/samsung-galaxy-a36-5g-sim-free-smartphone-w-8gb-ram-256gb.webp"
+        "blanco": "/images/celulares/samsung-galaxy-a36-5g-128-gb-6-gb-awesome-white-neu-eu.webp",
+        "negro": "/images/celulares/samsung-galaxy-a36-5g-sim-free-smartphone-w-8gb-ram-256gb.webp"
       },
       "especificaciones": {
         "Color": "Negro (Awesome Black), Blanco (Awesome White)",
@@ -525,13 +526,14 @@
     {
       "id": 21,
       "nombre": "Iphone 11 pro max",
+      "marca": "Apple",
       "categoria": "celulares",
       "precio": 404,
       "precioOriginal": 500,
-      "imagen": "../assets/images/celulares/descarga.webp",
+      "imagen": "/images/celulares/descarga.webp",
       "imagenes": {
-        "blanco": "../assets/images/celulares/descarga.webp",
-        "negro": "../assets/images/celulares/descarga-1.webp"
+        "blanco": "/images/celulares/descarga.webp",
+        "negro": "/images/celulares/descarga-1.webp"
       },
       "especificaciones": {
         "Color": "negro, blanco",
@@ -548,13 +550,14 @@
     {
       "id": 22,
       "nombre": "Iphone 13 pro max",
+      "marca": "Apple",
       "categoria": "celulares",
       "precio": 590.5,
       "precioOriginal": 700,
-      "imagen": "../assets/images/celulares/iphone-13-pro-max.webp",
+      "imagen": "/images/celulares/iphone-13-pro-max.webp",
       "imagenes": {
-        "blanco": "../assets/images/celulares/iphone-13-pro-max.webp",
-        "negro": "../assets/images/celulares/iphone-13-negro.webp"
+        "blanco": "/images/celulares/iphone-13-pro-max.webp",
+        "negro": "/images/celulares/iphone-13-negro.webp"
       },
       "especificaciones": {
         "Color": "Rojo",
@@ -571,13 +574,14 @@
     {
       "id": 23,
       "nombre": "Iphone 16",
+      "marca": "Apple",
       "categoria": "celulares",
       "precio": 900,
       "precioOriginal": 1200,
-      "imagen": "../assets/images/celulares/iphone-16-blanco.webp",
+      "imagen": "/images/celulares/iphone-16-blanco.webp",
       "imagenes": {
-        "blanco": "../assets/images/celulares/apple-iphone-16-plus-256gb-white.webp",
-        "negro": "../assets/images/celulares/iphone-16-negro.webp"
+        "blanco": "/images/celulares/apple-iphone-16-plus-256gb-white.webp",
+        "negro": "/images/celulares/iphone-16-negro.webp"
       },
       "especificaciones": {
         "Color": "Negro, Blanco",
@@ -594,13 +598,14 @@
     {
       "id": 24,
       "nombre": "Oppo A91",
+      "marca": "OPPO",
       "categoria": "celulares",
       "precio": 180.5,
       "precioOriginal": 210,
-      "imagen": "../assets/images/celulares/oppo-a60-blanco.webp",
+      "imagen": "/images/celulares/oppo-a60-blanco.webp",
       "imagenes": {
-        "blanco": "../assets/images/celulares/oppo-a60-blanco.webp",
-        "negro": "../assets/images/celulares/opoo-a60-negro.webp"
+        "blanco": "/images/celulares/oppo-a60-blanco.webp",
+        "negro": "/images/celulares/opoo-a60-negro.webp"
       },
       "especificaciones": {
         "Color": "Azul relámpago",
@@ -617,13 +622,14 @@
     {
       "id": 25,
       "nombre": "Oneplus 12",
+      "marca": "OnePlus",
       "categoria": "celulares",
       "precio": 500,
       "precioOriginal": 600,
-      "imagen": "../assets/images/celulares/oneplus-12-glacial-white.webp",
+      "imagen": "/images/celulares/oneplus-12-glacial-white.webp",
       "imagenes": {
-        "blanco": "../assets/images/celulares/oneplus-12-glacial-white.webp",
-        "negro": "../assets/images/celulares/discover-the-features-of-the-oneplus-12-technocastel.webp"
+        "blanco": "/images/celulares/oneplus-12-glacial-white.webp",
+        "negro": "/images/celulares/discover-the-features-of-the-oneplus-12-technocastel.webp"
       },
       "especificaciones": {
         "Color": "Negro, Blanco (Edición especial)",
@@ -640,13 +646,14 @@
     {
       "id": 26,
       "nombre": "Samsung Galaxy Z flip 7 FE",
+      "marca": "Samsung",
       "categoria": "celulares",
       "precio": 1100.5,
       "precioOriginal": 1200,
-      "imagen": "../assets/images/celulares/dimensiones-filtradas-del-galaxy-z-fold-7-y-galaxy-z-flip-7.webp",
+      "imagen": "/images/celulares/dimensiones-filtradas-del-galaxy-z-fold-7-y-galaxy-z-flip-7.webp",
       "imagenes": {
-        "blanco": "../assets/images/celulares/dimensiones-filtradas-del-galaxy-z-fold-7-y-galaxy-z-flip-7.webp",
-        "negro": "../assets/images/celulares/samsung-galaxy-z-flip7-fe-6-7-smartphone-med-8gb-ram-og.webp"
+        "blanco": "/images/celulares/dimensiones-filtradas-del-galaxy-z-fold-7-y-galaxy-z-flip-7.webp",
+        "negro": "/images/celulares/samsung-galaxy-z-flip7-fe-6-7-smartphone-med-8gb-ram-og.webp"
       },
       "especificaciones": {
         "Color": "Negro, Blanco",
@@ -663,13 +670,14 @@
     {
       "id": 27,
       "nombre": "VIVO X100 PRO",
+      "marca": "Vivo",
       "categoria": "celulares",
       "precio": 850,
       "precioOriginal": 1040,
-      "imagen": "../assets/images/celulares/vivo-x100-pro-blanco.webp",
+      "imagen": "/images/celulares/vivo-x100-pro-blanco.webp",
       "imagenes": {
-        "blanco": "../assets/images/celulares/vivo-x100-pro-blanco.webp",
-        "negro": "../assets/images/celulares/vivo-x100-pro-negro.webp"
+        "blanco": "/images/celulares/vivo-x100-pro-blanco.webp",
+        "negro": "/images/celulares/vivo-x100-pro-negro.webp"
       },
       "especificaciones": {
         "Color": "Negro,Blanco",
@@ -686,13 +694,14 @@
     {
       "id": 28,
       "nombre": "OPPO find X8",
+      "marca": "OPPO",
       "categoria": "celulares",
       "precio": 200,
       "precioOriginal": 260,
-      "imagen": "../assets/images/celulares/oppo-find-x8-pro-blanco.webp",
+      "imagen": "/images/celulares/oppo-find-x8-pro-blanco.webp",
       "imagenes": {
-        "blanco": "../assets/images/celulares/oppo-find-x8-pro-blanco.webp",
-        "negro": "../assets/images/celulares/oppo-find-x8-pro-negro.webp"
+        "blanco": "/images/celulares/oppo-find-x8-pro-blanco.webp",
+        "negro": "/images/celulares/oppo-find-x8-pro-negro.webp"
       },
       "especificaciones": {
         "Color": "blanco,negro",
@@ -709,13 +718,14 @@
     {
       "id": 29,
       "nombre": "Samsung Galaxy A26 5G",
+      "marca": "Samsung",
       "categoria": "celulares",
       "precio": 350,
       "precioOriginal": 414,
-      "imagen": "../assets/images/celulares/samsung-galaxy-a26-5g-smartphone-exynos-1380-ecran-super.webp",
+      "imagen": "/images/celulares/samsung-galaxy-a26-5g-smartphone-exynos-1380-ecran-super.webp",
       "imagenes": {
-        "blanco": "../assets/images/celulares/samsung-galaxy-a26-5g-smartphone-exynos-1380-ecran-super.webp",
-        "negro": "../assets/images/celulares/samsung-galaxy-a26-5g-128-gb-black-dual-sim.webp"
+        "blanco": "/images/celulares/samsung-galaxy-a26-5g-smartphone-exynos-1380-ecran-super.webp",
+        "negro": "/images/celulares/samsung-galaxy-a26-5g-128-gb-black-dual-sim.webp"
       },
       "especificaciones": {
         "Color": "Negro, Blanco",
@@ -732,13 +742,14 @@
     {
       "id": 30,
       "nombre": "OnePlus 13",
+      "marca": "OnePlus",
       "categoria": "celulares",
       "precio": 600,
       "precioOriginal": 700,
-      "imagen": "../assets/images/celulares/oneplus-13-5g-up-for-pre-order-on-amazon-uk.webp",
+      "imagen": "/images/celulares/oneplus-13-5g-up-for-pre-order-on-amazon-uk.webp",
       "imagenes": {
-        "blanco": "../assets/images/celulares/oneplus-13-5g-up-for-pre-order-on-amazon-uk.webp",
-        "negro": "../assets/images/celulares/oneplus-nefro.webp"
+        "blanco": "/images/celulares/oneplus-13-5g-up-for-pre-order-on-amazon-uk.webp",
+        "negro": "/images/celulares/oneplus-nefro.webp"
       },
       "especificaciones": {
         "Color": "Negro (Black Eclipse), Blanco (Arctic Dawn)",
@@ -754,10 +765,11 @@
     {
       "id": 31,
       "nombre": "Apple iPad Pro 13",
+      "marca": "Apple",
       "categoria": "tabletas",
       "precio": 1199,
       "precioOriginal": 1399,
-      "imagen": "../assets/images/tabletas/apple-ipad-pro-13.webp",
+      "imagen": "/images/tabletas/apple-ipad-pro-13.webp",
       "imagenes": {},
       "especificaciones": {
         "Color": "Negro espacial",
@@ -774,10 +786,11 @@
     {
       "id": 32,
       "nombre": "Samsung Galaxy Tab S10 +",
+      "marca": "Samsung",
       "categoria": "tabletas",
       "precio": 1149,
       "precioOriginal": 1299,
-      "imagen": "../assets/images/tabletas/s10.webp",
+      "imagen": "/images/tabletas/s10.webp",
       "imagenes": {},
       "especificaciones": {
         "Color": "Negro",
@@ -794,10 +807,11 @@
     {
       "id": 33,
       "nombre": "Xiaomi Pad 6S Pro",
+      "marca": "Xiaomi",
       "categoria": "tabletas",
       "precio": 669,
       "precioOriginal": 749,
-      "imagen": "../assets/images/tabletas/xiaomi-pad-6s-pro-global-version.webp",
+      "imagen": "/images/tabletas/xiaomi-pad-6s-pro-global-version.webp",
       "imagenes": {},
       "especificaciones": {
         "Color": "Negro, Plata",
@@ -814,10 +828,11 @@
     {
       "id": 34,
       "nombre": "HONOR MagicPad 2",
+      "marca": "Honor",
       "categoria": "tabletas",
       "precio": 599,
       "precioOriginal": 729,
-      "imagen": "../assets/images/tabletas/honor-magicpad-2.webp",
+      "imagen": "/images/tabletas/honor-magicpad-2.webp",
       "imagenes": {},
       "especificaciones": {
         "Color": "Azul titanio",
@@ -834,10 +849,11 @@
     {
       "id": 35,
       "nombre": "Lenovo Yoga Tab Plus",
+      "marca": "Lenovo",
       "categoria": "tabletas",
       "precio": 699,
       "precioOriginal": 799,
-      "imagen": "../assets/images/tabletas/lenovo-yoga-tab.webp",
+      "imagen": "/images/tabletas/lenovo-yoga-tab.webp",
       "imagenes": {},
       "especificaciones": {
         "Color": "Gris oscuro",
@@ -854,10 +870,11 @@
     {
       "id": 36,
       "nombre": "Samsung Galaxy Tab S10 FE+",
+      "marca": "Samsung",
       "categoria": "tabletas",
       "precio": 579,
       "precioOriginal": 649,
-      "imagen": "../assets/images/tabletas/samsung-galaxy-tab-s10-fe.webp",
+      "imagen": "/images/tabletas/samsung-galaxy-tab-s10-fe.webp",
       "imagenes": {},
       "especificaciones": {
         "Color": "Lavanda",
@@ -874,10 +891,11 @@
     {
       "id": 37,
       "nombre": "Xiaomi Pad 7 Pro",
+      "marca": "Xiaomi",
       "categoria": "tabletas",
       "precio": 639,
       "precioOriginal": 699,
-      "imagen": "../assets/images/tabletas/xiami-pad-7.webp",
+      "imagen": "/images/tabletas/xiami-pad-7.webp",
       "imagenes": {},
       "especificaciones": {
         "Color": "Gris oscuro, Plata",
@@ -894,10 +912,11 @@
     {
       "id": 38,
       "nombre": "Google Pixel Tablet",
+      "marca": "Google",
       "categoria": "tabletas",
       "precio": 529,
       "precioOriginal": 599,
-      "imagen": "../assets/images/tabletas/google-pixle.webp",
+      "imagen": "/images/tabletas/google-pixle.webp",
       "imagenes": {},
       "especificaciones": {
         "Color": "Porcelana, Avellana, Rosa",
@@ -914,10 +933,11 @@
     {
       "id": 39,
       "nombre": "Huawei MatePad 11.5",
+      "marca": "Huawei",
       "categoria": "tabletas",
       "precio": 479,
       "precioOriginal": 549,
-      "imagen": "../assets/images/tabletas/huawei.webp",
+      "imagen": "/images/tabletas/huawei.webp",
       "imagenes": {},
       "especificaciones": {
         "Color": "Gris espacial",
@@ -934,10 +954,11 @@
     {
       "id": 40,
       "nombre": "iPad (2025)",
+      "marca": "Apple",
       "categoria": "tabletas",
       "precio": 549,
       "precioOriginal": 599,
-      "imagen": "../assets/images/tabletas/apple-ipad-11-inch.webp",
+      "imagen": "/images/tabletas/apple-ipad-11-inch.webp",
       "imagenes": {},
       "especificaciones": {
         "Color": "Plata, Azul, Rosa, Amarillo",
@@ -954,10 +975,11 @@
     {
       "id": 41,
       "nombre": "Lenovo Tab M11",
+      "marca": "Lenovo",
       "categoria": "tabletas",
       "precio": 479,
       "precioOriginal": 529,
-      "imagen": "../assets/images/tabletas/lenovo-tab-m11.webp",
+      "imagen": "/images/tabletas/lenovo-tab-m11.webp",
       "imagenes": {},
       "especificaciones": {
         "Color": "Gris tormenta",
@@ -974,10 +996,11 @@
     {
       "id": 42,
       "nombre": "Samsung Galaxy Tab A9",
+      "marca": "Samsung",
       "categoria": "tabletas",
       "precio": 469,
       "precioOriginal": 519,
-      "imagen": "../assets/images/tabletas/a9-table.webp",
+      "imagen": "/images/tabletas/a9-table.webp",
       "imagenes": {},
       "especificaciones": {
         "Color": "Grafito, Plata, Azul marino",
@@ -994,10 +1017,11 @@
     {
       "id": 43,
       "nombre": "Amazon Fire HD 10",
+      "marca": "Amazon",
       "categoria": "tabletas",
       "precio": 459,
       "precioOriginal": 509,
-      "imagen": "../assets/images/tabletas/amanzo-10hd.webp",
+      "imagen": "/images/tabletas/amanzo-10hd.webp",
       "imagenes": {},
       "especificaciones": {
         "Color": "Negro, Azul, Verde",
@@ -1014,10 +1038,11 @@
     {
       "id": 44,
       "nombre": "Amazon Fire 7",
+      "marca": "Amazon",
       "categoria": "tabletas",
       "precio": 449,
       "precioOriginal": 505,
-      "imagen": "../assets/images/tabletas/amazon-fire-7.webp",
+      "imagen": "/images/tabletas/amazon-fire-7.webp",
       "imagenes": {},
       "especificaciones": {
         "Color": "Negro, Azul, Rosa",
@@ -1034,10 +1059,11 @@
     {
       "id": 45,
       "nombre": "Apple iPad mini (2024)",
+      "marca": "Apple",
       "categoria": "tabletas",
       "precio": 579,
       "precioOriginal": 629,
-      "imagen": "../assets/images/tabletas/apple-ipad-mini.webp",
+      "imagen": "/images/tabletas/apple-ipad-mini.webp",
       "imagenes": {},
       "especificaciones": {
         "Color": "Gris espacial, Rosa, Púrpura, Luz estelar",
@@ -1054,10 +1080,11 @@
     {
       "id": 46,
       "nombre": "Sagencom D27",
+      "marca": null,
       "categoria": "telefonos-fijos",
       "precio": 30,
       "precioOriginal": 40,
-      "imagen": "../assets/images/telefonos-fijos/fijo-3.webp",
+      "imagen": "/images/telefonos-fijos/fijo-3.webp",
       "imagenes": {},
       "especificaciones": {
         "Pantalla básica": "Pantalla monocroma para número marcado.",
@@ -1072,10 +1099,11 @@
     {
       "id": 47,
       "nombre": "Panasonic 40s",
+      "marca": "Panasonic",
       "categoria": "telefonos-fijos",
       "precio": 34,
       "precioOriginal": 39,
-      "imagen": "../assets/images/telefonos-fijos/fijo-4.webp",
+      "imagen": "/images/telefonos-fijos/fijo-4.webp",
       "imagenes": {},
       "especificaciones": {
         "Pantalla LCD": "Pantalla monocroma iluminada.",
@@ -1090,10 +1118,11 @@
     {
       "id": 48,
       "nombre": "philips 20t",
+      "marca": "Philips",
       "categoria": "telefonos-fijos",
       "precio": 40,
       "precioOriginal": 50,
-      "imagen": "../assets/images/telefonos-fijos/fijo1.webp",
+      "imagen": "/images/telefonos-fijos/fijo1.webp",
       "imagenes": {},
       "especificaciones": {
         "Pantalla iluminada": "LCD retroiluminada para fácil lectura.",
@@ -1108,10 +1137,11 @@
     {
       "id": 49,
       "nombre": "Gigaset 10gen",
+      "marca": "Gigaset",
       "categoria": "telefonos-fijos",
       "precio": 39,
       "precioOriginal": 55,
-      "imagen": "../assets/images/telefonos-fijos/fijo10.webp",
+      "imagen": "/images/telefonos-fijos/fijo10.webp",
       "imagenes": {},
       "especificaciones": {
         "Pantalla retroiluminada": "Pantalla gráfica iluminada en color ámbar.",
@@ -1126,10 +1156,11 @@
     {
       "id": 50,
       "nombre": "gigaset 5gen",
+      "marca": "Gigaset",
       "categoria": "telefonos-fijos",
       "precio": 33,
       "precioOriginal": 40,
-      "imagen": "../assets/images/telefonos-fijos/fijo11.webp",
+      "imagen": "/images/telefonos-fijos/fijo11.webp",
       "imagenes": {},
       "especificaciones": {
         "Pantalla LCD": "Pantalla grande y clara.",
@@ -1144,10 +1175,11 @@
     {
       "id": 51,
       "nombre": "Vtech 12l",
+      "marca": "VTech",
       "categoria": "telefonos-fijos",
       "precio": 15,
       "precioOriginal": 44,
-      "imagen": "../assets/images/telefonos-fijos/fijo12.webp",
+      "imagen": "/images/telefonos-fijos/fijo12.webp",
       "imagenes": {},
       "especificaciones": {
         "Identificador de llamadas": "Compatible con FSK y DTMF.",
@@ -1162,10 +1194,11 @@
     {
       "id": 52,
       "nombre": "Vtech 10l",
+      "marca": "VTech",
       "categoria": "telefonos-fijos",
       "precio": 35,
       "precioOriginal": 45,
-      "imagen": "../assets/images/telefonos-fijos/fijo13.webp",
+      "imagen": "/images/telefonos-fijos/fijo13.webp",
       "imagenes": {},
       "especificaciones": {
         "Pantalla retroiluminada": "Pantalla LCD iluminada.",
@@ -1180,10 +1213,11 @@
     {
       "id": 53,
       "nombre": "Panasonic 20s",
+      "marca": "Panasonic",
       "categoria": "telefonos-fijos",
       "precio": 50,
       "precioOriginal": 60,
-      "imagen": "../assets/images/telefonos-fijos/fijo14.webp",
+      "imagen": "/images/telefonos-fijos/fijo14.webp",
       "imagenes": {},
       "especificaciones": {
         "Pantalla retroiluminada": "Pantalla ámbar de fácil lectura.",
@@ -1198,10 +1232,11 @@
     {
       "id": 54,
       "nombre": "Gigaset 7gen",
+      "marca": "Gigaset",
       "categoria": "telefonos-fijos",
       "precio": 25,
       "precioOriginal": 30,
-      "imagen": "../assets/images/telefonos-fijos/fijo2.webp",
+      "imagen": "/images/telefonos-fijos/fijo2.webp",
       "imagenes": {},
       "especificaciones": {
         "Pantalla iluminada": "Pantalla gráfica monocroma con retroiluminación ámbar para fácil lectura.",
@@ -1216,10 +1251,11 @@
     {
       "id": 55,
       "nombre": "panasonic 10s",
+      "marca": "Panasonic",
       "categoria": "telefonos-fijos",
       "precio": 15,
       "precioOriginal": 18,
-      "imagen": "../assets/images/telefonos-fijos/fijo5.webp",
+      "imagen": "/images/telefonos-fijos/fijo5.webp",
       "imagenes": {},
       "especificaciones": {
         "Link2Cell": "Conecta hasta 2 móviles por Bluetooth.",
@@ -1234,10 +1270,11 @@
     {
       "id": 56,
       "nombre": "Avaya 5progen",
+      "marca": "Avaya",
       "categoria": "telefonos-fijos",
       "precio": 24,
       "precioOriginal": 30,
-      "imagen": "../assets/images/telefonos-fijos/avaya-1416-digital-phone-1416-telephone-ip-office.webp",
+      "imagen": "/images/telefonos-fijos/avaya-1416-digital-phone-1416-telephone-ip-office.webp",
       "imagenes": {},
       "especificaciones": {
         "Pantalla a color": "Pantalla de 2.8con interfaz gráfica intuitiva.",
@@ -1252,10 +1289,11 @@
     {
       "id": 57,
       "nombre": "Gigaset 8gen",
+      "marca": "Gigaset",
       "categoria": "telefonos-fijos",
       "precio": 40,
       "precioOriginal": 80,
-      "imagen": "../assets/images/telefonos-fijos/fijo7.webp",
+      "imagen": "/images/telefonos-fijos/fijo7.webp",
       "imagenes": {},
       "especificaciones": {
         "Pantalla a color": "Pantalla TFT de 1.8con 65.000 colores.",
@@ -1270,10 +1308,11 @@
     {
       "id": 58,
       "nombre": "Gigaset 4gen",
+      "marca": "Gigaset",
       "categoria": "telefonos-fijos",
       "precio": 36,
       "precioOriginal": 48,
-      "imagen": "../assets/images/telefonos-fijos/fijo8.webp",
+      "imagen": "/images/telefonos-fijos/fijo8.webp",
       "imagenes": {},
       "especificaciones": {
         "Pantalla grande": "Pantalla iluminada con caracteres grandes y claros.",
@@ -1288,10 +1327,11 @@
     {
       "id": 59,
       "nombre": "Gigaset pro 12gen",
+      "marca": "Gigaset",
       "categoria": "telefonos-fijos",
       "precio": 20,
       "precioOriginal": 25,
-      "imagen": "../assets/images/telefonos-fijos/fijo9.webp",
+      "imagen": "/images/telefonos-fijos/fijo9.webp",
       "imagenes": {},
       "especificaciones": {
         "Pantalla HD": "Pantalla TFT de alta resolución a color.",
@@ -1306,10 +1346,11 @@
     {
       "id": 60,
       "nombre": "gigaset note 19gen",
+      "marca": "Gigaset",
       "categoria": "telefonos-fijos",
       "precio": 17,
       "precioOriginal": 30,
-      "imagen": "../assets/images/telefonos-fijos/descarga.webp",
+      "imagen": "/images/telefonos-fijos/descarga.webp",
       "imagenes": {},
       "especificaciones": {
         "Pantalla grande": "Pantalla de 1.8iluminada en color.",
@@ -1324,13 +1365,14 @@
     {
       "id": 76,
       "nombre": "iPhone 14 Pro Max",
+      "marca": "Apple",
       "categoria": "exclusivo",
       "precio": 999,
       "precioOriginal": 1200,
-      "imagen": "../assets/images/exclusivo/iphone14-2.webp",
+      "imagen": "/images/exclusivo/iphone14-2.webp",
       "imagenes": {
-        "blanco": "../assets/images/exclusivo/iphone14-2.webp",
-        "negro": "../assets/images/exclusivo/3cam.webp"
+        "blanco": "/images/exclusivo/iphone14-2.webp",
+        "negro": "/images/exclusivo/3cam.webp"
       },
       "especificaciones": {
         "Pantalla": "6.7 pulgadas Super Retina XDR OLED",
@@ -1347,13 +1389,14 @@
     {
       "id": 77,
       "nombre": "iPad Air 5",
+      "marca": "Apple",
       "categoria": "exclusivo",
       "precio": 699,
       "precioOriginal": 800,
-      "imagen": "../assets/images/exclusivo/twoipadair5.webp",
+      "imagen": "/images/exclusivo/twoipadair5.webp",
       "imagenes": {
-        "blanco": "../assets/images/exclusivo/ipadblanca.webp",
-        "negro": "../assets/images/exclusivo/ipadnegro.webp"
+        "blanco": "/images/exclusivo/ipadblanca.webp",
+        "negro": "/images/exclusivo/ipadnegro.webp"
       },
       "especificaciones": {
         "Pantalla": "10.9 pulgadas Liquid Retina",
@@ -1369,13 +1412,14 @@
     {
       "id": 78,
       "nombre": "Samsung Galaxy S24 Ultra",
+      "marca": "Samsung",
       "categoria": "exclusivo",
       "precio": 1199,
       "precioOriginal": 1400,
-      "imagen": "../assets/images/celulares/gaalxy34.webp",
+      "imagen": "/images/celulares/gaalxy34.webp",
       "imagenes": {
-        "blanco": "../assets/images/exclusivo/24blanco.webp",
-        "negro": "../assets/images/celulares/gaalxy34.webp"
+        "blanco": "/images/exclusivo/24blanco.webp",
+        "negro": "/images/celulares/gaalxy34.webp"
       },
       "especificaciones": {
         "Pantalla": "6.8 pulgadas QHD+ AMOLED 120Hz",
@@ -1391,12 +1435,13 @@
     {
       "id": 79,
       "nombre": "Xiaomi Pad 6 Pro",
+      "marca": "Xiaomi",
       "categoria": "exclusivo",
       "precio": 499,
       "precioOriginal": 600,
-      "imagen": "",
+      "imagen": "/images/exclusivo/xiaomiipad.webp",
       "imagenes": {
-        "negro": "../assets/images/exclusivo/xiaomiipad.webp"
+        "negro": "/images/exclusivo/xiaomiipad.webp"
       },
       "especificaciones": {
         "Pantalla": "11 pulgadas 2.8K 144Hz",
@@ -1412,13 +1457,14 @@
     {
       "id": 80,
       "nombre": "Apple Watch Series 9",
+      "marca": "Apple",
       "categoria": "exclusivo",
       "precio": 429,
       "precioOriginal": 499,
-      "imagen": "../assets/images/exclusivo/apleee-waht-9-series.webp",
+      "imagen": "/images/exclusivo/apleee-waht-9-series.webp",
       "imagenes": {
-        "blanco": "../assets/images/exclusivo/9blanco.webp",
-        "negro": "../assets/images/exclusivo/9series.webp"
+        "blanco": "/images/exclusivo/9blanco.webp",
+        "negro": "/images/exclusivo/9series.webp"
       },
       "especificaciones": {
         "Pantalla": "1.9 pulgadas Retina LTPO OLED",
@@ -1434,13 +1480,14 @@
     {
       "id": 81,
       "nombre": "Sony WH-1000XM5",
+      "marca": "Sony",
       "categoria": "exclusivo",
       "precio": 349,
       "precioOriginal": 399,
-      "imagen": "../assets/images/exclusivo/audisoni2.webp",
+      "imagen": "/images/exclusivo/audisoni2.webp",
       "imagenes": {
-        "blanco": "../assets/images/exclusivo/sonyblanco.webp",
-        "negro": "../assets/images/exclusivo/sonynegros.webp"
+        "blanco": "/images/exclusivo/sonyblanco.webp",
+        "negro": "/images/exclusivo/sonynegros.webp"
       },
       "especificaciones": {
         "Tipo": "Auriculares inalámbricos",
@@ -1454,13 +1501,14 @@
     {
       "id": 82,
       "nombre": "GoPro HERO12 Black",
+      "marca": "GoPro",
       "categoria": "exclusivo",
       "precio": 429,
       "precioOriginal": 499,
-      "imagen": "../assets/images/exclusivo/gopro2.webp",
+      "imagen": "/images/exclusivo/gopro2.webp",
       "imagenes": {
-        "blanco": "../assets/images/exclusivo/goproblanco.webp",
-        "negro": "../assets/images/exclusivo/gopro2.webp"
+        "blanco": "/images/exclusivo/goproblanco.webp",
+        "negro": "/images/exclusivo/gopro2.webp"
       },
       "especificaciones": {
         "Video": "5.3K60, 4K120",
@@ -1474,13 +1522,14 @@
     {
       "id": 83,
       "nombre": "Nintendo Switch OLED",
+      "marca": "Nintendo",
       "categoria": "exclusivo",
       "precio": 260,
       "precioOriginal": 300,
-      "imagen": "../assets/images/exclusivo/oled.webp",
+      "imagen": "/images/exclusivo/oled.webp",
       "imagenes": {
-        "blanco": "../assets/images/exclusivo/oled.webp",
-        "negro": "../assets/images/exclusivo/olednegra.webp"
+        "blanco": "/images/exclusivo/oled.webp",
+        "negro": "/images/exclusivo/olednegra.webp"
       },
       "especificaciones": {
         "Pantalla": "7.0 pulgadas OLED",
@@ -1494,12 +1543,13 @@
     {
       "id": 84,
       "nombre": "DJI Mini 4 Pro",
+      "marca": "DJI",
       "categoria": "exclusivo",
       "precio": 849,
       "precioOriginal": 999,
-      "imagen": "../assets/images/exclusivo/dron.webp",
+      "imagen": "/images/exclusivo/dron.webp",
       "imagenes": {
-        "blanco": "../assets/images/exclusivo/dron.webp"
+        "blanco": "/images/exclusivo/dron.webp"
       },
       "especificaciones": {
         "Cámara": "4K HDR, 48MP fotos",
@@ -1512,13 +1562,14 @@
     {
       "id": 85,
       "nombre": "Logitech MX Master 3S",
+      "marca": "Logitech",
       "categoria": "exclusivo",
       "precio": 99,
       "precioOriginal": 129,
-      "imagen": "../assets/images/exclusivo/mouseamazon2.webp",
+      "imagen": "/images/exclusivo/mouseamazon2.webp",
       "imagenes": {
-        "blanco": "../assets/images/exclusivo/logitechblanco.webp",
-        "negro": "../assets/images/exclusivo/mouseamazon2.webp"
+        "blanco": "/images/exclusivo/logitechblanco.webp",
+        "negro": "/images/exclusivo/mouseamazon2.webp"
       },
       "especificaciones": {
         "Tipo": "Mouse inalámbrico",
@@ -1532,13 +1583,14 @@
     {
       "id": 86,
       "nombre": "Samsung Galaxy Tab A9",
+      "marca": "Samsung",
       "categoria": "exclusivo",
       "precio": 799,
       "precioOriginal": 899,
-      "imagen": "../assets/images/exclusivo/a9-blanca.webp",
+      "imagen": "/images/exclusivo/a9-blanca.webp",
       "imagenes": {
-        "blanco": "../assets/images/exclusivo/a9-blanca.webp",
-        "negro": "../assets/images/exclusivo/a9-negra.webp"
+        "blanco": "/images/exclusivo/a9-blanca.webp",
+        "negro": "/images/exclusivo/a9-negra.webp"
       },
       "especificaciones": {
         "Pantalla": "11 pulgadas AMOLED 120Hz",
@@ -1553,13 +1605,14 @@
     {
       "id": 87,
       "nombre": "Amazon Echo Dot 5th Gen",
+      "marca": "Amazon",
       "categoria": "exclusivo",
       "precio": 49,
       "precioOriginal": 69,
-      "imagen": "../assets/images/exclusivo/bocina.webp",
+      "imagen": "/images/exclusivo/bocina.webp",
       "imagenes": {
-        "blanco": "../assets/images/exclusivo/echo4.webp",
-        "negro": "../assets/images/exclusivo/bocina.webp"
+        "blanco": "/images/exclusivo/echo4.webp",
+        "negro": "/images/exclusivo/bocina.webp"
       },
       "especificaciones": {
         "Tipo": "Altavoz inteligente",
@@ -1572,13 +1625,14 @@
     {
       "id": 88,
       "nombre": "Xbox Series X",
+      "marca": "Microsoft",
       "categoria": "exclusivo",
       "precio": 349,
       "precioOriginal": 399,
-      "imagen": "../assets/images/exclusivo/xbox-series-x.webp",
+      "imagen": "/images/exclusivo/xbox-series-x.webp",
       "imagenes": {
-        "blanco": "../assets/images/exclusivo/xboxblanco.webp",
-        "negro": "../assets/images/exclusivo/xbox-series-x.webp"
+        "blanco": "/images/exclusivo/xboxblanco.webp",
+        "negro": "/images/exclusivo/xbox-series-x.webp"
       },
       "especificaciones": {
         "Pantalla": "7 pulgadas OLED",
@@ -1591,13 +1645,14 @@
     {
       "id": 89,
       "nombre": "Canon EOS R50",
+      "marca": "Canon",
       "categoria": "exclusivo",
       "precio": 899,
       "precioOriginal": 999,
-      "imagen": "../assets/images/exclusivo/canon10.webp",
+      "imagen": "/images/exclusivo/canon10.webp",
       "imagenes": {
-        "blanco": "../assets/images/exclusivo/camera-canon-eos-r50-mirrorless-18-45mm-branca-br.webp",
-        "negro": "../assets/images/exclusivo/canon-eos-r50.webp"
+        "blanco": "/images/exclusivo/camera-canon-eos-r50-mirrorless-18-45mm-branca-br.webp",
+        "negro": "/images/exclusivo/canon-eos-r50.webp"
       },
       "especificaciones": {
         "Sensor": "APS-C 24.2MP",
@@ -1610,13 +1665,14 @@
     {
       "id": 91,
       "nombre": "MacBook Pro M4",
+      "marca": "Apple",
       "categoria": "exclusivo",
       "precio": 1799,
       "precioOriginal": 2200,
-      "imagen": "../assets/images/exclusivo/silver-m4.webp",
+      "imagen": "/images/exclusivo/silver-m4.webp",
       "imagenes": {
-        "blanco": "../assets/images/exclusivo/silver-m4.webp",
-        "negro": "../assets/images/exclusivo/black-m4.webp"
+        "blanco": "/images/exclusivo/silver-m4.webp",
+        "negro": "/images/exclusivo/black-m4.webp"
       },
       "especificaciones": {
         "Pantalla": "14 pulgadas Liquid Retina XDR",
@@ -1632,13 +1688,14 @@
     {
       "id": 92,
       "nombre": "Surface Pro 11",
+      "marca": "Microsoft",
       "categoria": "exclusivo",
       "precio": 1275,
       "precioOriginal": 1500,
-      "imagen": "../assets/images/exclusivo/surface-11-blanca.webp",
+      "imagen": "/images/exclusivo/surface-11-blanca.webp",
       "imagenes": {
-        "blanco": "../assets/images/exclusivo/surface-11-blanca.webp",
-        "negro": "../assets/images/exclusivo/surface-11-negra.webp"
+        "blanco": "/images/exclusivo/surface-11-blanca.webp",
+        "negro": "/images/exclusivo/surface-11-negra.webp"
       },
       "especificaciones": {
         "Pantalla": "13 pulgadas PixelSense Flow",
@@ -1654,13 +1711,14 @@
     {
       "id": 93,
       "nombre": "PlayStation 5",
+      "marca": "Sony",
       "categoria": "exclusivo",
       "precio": 559,
       "precioOriginal": 699,
-      "imagen": "../assets/images/exclusivo/play-5.webp",
+      "imagen": "/images/exclusivo/play-5.webp",
       "imagenes": {
-        "blanco": "../assets/images/exclusivo/play-5.webp",
-        "negro": "../assets/images/exclusivo/play-5.webp"
+        "blanco": "/images/exclusivo/play-5.webp",
+        "negro": "/images/exclusivo/play-5.webp"
       },
       "especificaciones": {
         "Procesador": "AMD Ryzen Zen 2",
@@ -1674,13 +1732,14 @@
     {
       "id": 94,
       "nombre": "Galaxy Watch 6",
+      "marca": "Samsung",
       "categoria": "exclusivo",
       "precio": 335,
       "precioOriginal": 399,
-      "imagen": "../assets/images/exclusivo/reloj-inteligente-samsung-galaxy-watch-6-classic-47-mm-lte.webp",
+      "imagen": "/images/exclusivo/reloj-inteligente-samsung-galaxy-watch-6-classic-47-mm-lte.webp",
       "imagenes": {
-        "blanco": "../assets/images/exclusivo/6blanco.webp",
-        "negro": "../assets/images/exclusivo/reloj-inteligente-samsung-galaxy-watch-6-classic-47-mm-lte.webp"
+        "blanco": "/images/exclusivo/6blanco.webp",
+        "negro": "/images/exclusivo/reloj-inteligente-samsung-galaxy-watch-6-classic-47-mm-lte.webp"
       },
       "especificaciones": {
         "Pantalla": "1.5 pulgadas Super AMOLED",
@@ -1695,13 +1754,14 @@
     {
       "id": 95,
       "nombre": "JBL Vibe Bean",
+      "marca": "JBL",
       "categoria": "exclusivo",
       "precio": 40,
       "precioOriginal": 60,
-      "imagen": "../assets/images/exclusivo/jbl-vibe-blancos.webp",
+      "imagen": "/images/exclusivo/jbl-vibe-blancos.webp",
       "imagenes": {
-        "blanco": "../assets/images/exclusivo/jbl-vibe-blancos.webp",
-        "negro": "../assets/images/exclusivo/jbl-vibe-beam-negros.webp"
+        "blanco": "/images/exclusivo/jbl-vibe-blancos.webp",
+        "negro": "/images/exclusivo/jbl-vibe-beam-negros.webp"
       },
       "especificaciones": {
         "Tipo": "Auriculares inalámbricos",
@@ -1715,13 +1775,14 @@
     {
       "id": 96,
       "nombre": "Lenovo Yoga 9i",
+      "marca": "Lenovo",
       "categoria": "exclusivo",
       "precio": 1458,
       "precioOriginal": 1800,
-      "imagen": "../assets/images/exclusivo/lenovo-yoga-9i-2-in-1-laptop.webp",
+      "imagen": "/images/exclusivo/lenovo-yoga-9i-2-in-1-laptop.webp",
       "imagenes": {
-        "blanco": "../assets/images/exclusivo/lenovo-yoga-9i-2-in-1-laptop.webp",
-        "negro": "../assets/images/exclusivo/lenovo-yoga-9-82bg00bsin-2-in-1-convertible-laptop-core-i7.webp"
+        "blanco": "/images/exclusivo/lenovo-yoga-9i-2-in-1-laptop.webp",
+        "negro": "/images/exclusivo/lenovo-yoga-9-82bg00bsin-2-in-1-convertible-laptop-core-i7.webp"
       },
       "especificaciones": {
         "Pantalla": "14 pulgadas OLED táctil",
@@ -1737,13 +1798,14 @@
     {
       "id": 97,
       "nombre": "Razer Blade Stealth 13",
+      "marca": "Razer",
       "categoria": "exclusivo",
       "precio": 2656,
       "precioOriginal": 3200,
-      "imagen": "../assets/images/exclusivo/razer-blade-blanca.webp",
+      "imagen": "/images/exclusivo/razer-blade-blanca.webp",
       "imagenes": {
-        "blanco": "../assets/images/exclusivo/razer-blade-blanca.webp",
-        "negro": "../assets/images/exclusivo/razer-blade-stealth-13-2019-rz09-0281x-manual-and-faq.webp"
+        "blanco": "/images/exclusivo/razer-blade-blanca.webp",
+        "negro": "/images/exclusivo/razer-blade-stealth-13-2019-rz09-0281x-manual-and-faq.webp"
       },
       "especificaciones": {
         "Pantalla": "16 pulgadas Dual Mode Mini-LED",
@@ -1759,13 +1821,14 @@
     {
       "id": 98,
       "nombre": "Bocina JBL Go 4",
+      "marca": "JBL",
       "categoria": "exclusivo",
       "precio": 60,
       "precioOriginal": 80,
-      "imagen": "../assets/images/exclusivo/portatil-go-4-jbl-blanca-r-254-8.webp",
+      "imagen": "/images/exclusivo/portatil-go-4-jbl-blanca-r-254-8.webp",
       "imagenes": {
-        "blanco": "../assets/images/exclusivo/portatil-go-4-jbl-blanca-r-254-8.webp",
-        "negro": "../assets/images/exclusivo/jbl-go-4-black.webp"
+        "blanco": "/images/exclusivo/portatil-go-4-jbl-blanca-r-254-8.webp",
+        "negro": "/images/exclusivo/jbl-go-4-black.webp"
       },
       "especificaciones": {
         "Transductor": "45 mm (1.75 pulgadas)",
@@ -1786,13 +1849,14 @@
     {
       "id": 99,
       "nombre": "Fujifilm Instax Mini 12",
+      "marca": "Fujifilm",
       "categoria": "exclusivo",
       "precio": 84,
       "precioOriginal": 99,
-      "imagen": "../assets/images/exclusivo/instaxblanca.webp",
+      "imagen": "/images/exclusivo/instaxblanca.webp",
       "imagenes": {
-        "blanco": "../assets/images/exclusivo/instaxblanca.webp",
-        "negro": "../assets/images/exclusivo/instaxblanca.webp"
+        "blanco": "/images/exclusivo/instaxblanca.webp",
+        "negro": "/images/exclusivo/instaxblanca.webp"
       },
       "especificaciones": {
         "Tipo": "Cámara instantánea",
@@ -1805,13 +1869,14 @@
     {
       "id": 100,
       "nombre": "Fitbit Charge 6",
+      "marca": "Fitbit",
       "categoria": "exclusivo",
       "precio": 139,
       "precioOriginal": 159,
-      "imagen": "../assets/images/exclusivo/fifitblanco.webp",
+      "imagen": "/images/exclusivo/fifitblanco.webp",
       "imagenes": {
-        "blanco": "../assets/images/exclusivo/fitfiblanco.webp",
-        "negro": "../assets/images/exclusivo/fifittnegro.webp"
+        "blanco": "/images/exclusivo/fitfiblanco.webp",
+        "negro": "/images/exclusivo/fifittnegro.webp"
       },
       "especificaciones": {
         "Pantalla": "1.04 pulgadas AMOLED",
@@ -1825,13 +1890,14 @@
     {
       "id": 101,
       "nombre": "Audifonos JBL Synchros E50 BT",
+      "marca": "JBL",
       "categoria": "audifonos",
       "precio": 130.05,
       "precioOriginal": 150,
-      "imagen": "../assets/images/audifonos/audifonos-jbl-synchros-e50-bt-blanco.webp",
+      "imagen": "/images/audifonos/audifonos-jbl-synchros-e50-bt-blanco.webp",
       "imagenes": {
-        "blanco": "../assets/images/audifonos/audifonos-jbl-synchros-e50-bt-blanco.webp",
-        "negro": "../assets/images/audifonos/jbl-e50-synchros-headphones.webp"
+        "blanco": "/images/audifonos/audifonos-jbl-synchros-e50-bt-blanco.webp",
+        "negro": "/images/audifonos/jbl-e50-synchros-headphones.webp"
       },
       "especificaciones": {
         "Audífonos JBL Synchros E50 BT": "Versátiles y diseñados para ofrecer una experiencia de sonido envolvente. Ideales para quienes buscan calidad de audio y comodidad en el uso diario.",
@@ -1848,13 +1914,14 @@
     {
       "id": 102,
       "nombre": "Audifonos Bose",
+      "marca": "Bose",
       "categoria": "audifonos",
       "precio": 217.7,
       "precioOriginal": 369,
-      "imagen": "../assets/images/audifonos/audifonos-bluetooth-quietcomfort-white-smoke.webp",
+      "imagen": "/images/audifonos/audifonos-bluetooth-quietcomfort-white-smoke.webp",
       "imagenes": {
-        "blanco": "../assets/images/audifonos/audifonos-bluetooth-quietcomfort-white-smoke.webp",
-        "negro": "../assets/images/audifonos/audifonos-de-diadema-inalambricos-bose-quietcomfort-con.webp"
+        "blanco": "/images/audifonos/audifonos-bluetooth-quietcomfort-white-smoke.webp",
+        "negro": "/images/audifonos/audifonos-de-diadema-inalambricos-bose-quietcomfort-con.webp"
       },
       "especificaciones": {
         "Audífonos Bose": "Reconocidos por su tecnología de cancelación de ruido y calidad de audio superior. Perfectos para disfrutar de la música sin distracciones.",
@@ -1871,13 +1938,14 @@
     {
       "id": 103,
       "nombre": "Audifonos JBL Tune flex 2 con ANC",
+      "marca": "JBL",
       "categoria": "audifonos",
       "precio": 89.9,
       "precioOriginal": 99.9,
-      "imagen": "../assets/images/audifonos/jbl-tune-flex-true-wireless-noise-cancelling-earbuds-white.webp",
+      "imagen": "/images/audifonos/jbl-tune-flex-true-wireless-noise-cancelling-earbuds-white.webp",
       "imagenes": {
-        "blanco": "../assets/images/audifonos/jbl-tune-flex-true-wireless-noise-cancelling-earbuds-white.webp",
-        "negro": "../assets/images/audifonos/audpp.webp"
+        "blanco": "/images/audifonos/jbl-tune-flex-true-wireless-noise-cancelling-earbuds-white.webp",
+        "negro": "/images/audifonos/audpp.webp"
       },
       "especificaciones": {
         "Audífonos JBL Tune Flex 2 con ANC": "Audífonos inalámbricos que combinan comodidad y tecnología avanzada de cancelación de ruido. Ideales para quienes buscan calidad y funcionalidad.",
@@ -1894,13 +1962,14 @@
     {
       "id": 104,
       "nombre": "Audifonos Gaming JBL Quantum 800",
+      "marca": "JBL",
       "categoria": "audifonos",
       "precio": 124.05,
       "precioOriginal": 150,
-      "imagen": "../assets/images/audifonos/suchawki-jbl-quantum-100p-nauszne.webp",
+      "imagen": "/images/audifonos/suchawki-jbl-quantum-100p-nauszne.webp",
       "imagenes": {
-        "blanco": "../assets/images/audifonos/suchawki-jbl-quantum-100p-nauszne.webp",
-        "negro": "../assets/images/audifonos/audifonos-amingjbl.webp"
+        "blanco": "/images/audifonos/suchawki-jbl-quantum-100p-nauszne.webp",
+        "negro": "/images/audifonos/audifonos-amingjbl.webp"
       },
       "especificaciones": {
         "Audífonos Gaming JBL Quantum 800": "Audífonos diseñados específicamente para gamers, ofreciendo sonido envolvente y comodidad durante largas sesiones de juego.",
@@ -1917,13 +1986,14 @@
     {
       "id": 105,
       "nombre": "Audifonos inalambricos JBL tune 520 Over Ear",
+      "marca": "JBL",
       "categoria": "audifonos",
       "precio": 39.02,
       "precioOriginal": 49.99,
-      "imagen": "../assets/images/audifonos/imagen.webp",
+      "imagen": "/images/audifonos/imagen.webp",
       "imagenes": {
-        "blanco": "../assets/images/audifonos/imagen.webp",
-        "negro": "../assets/images/audifonos/aujbl.webp"
+        "blanco": "/images/audifonos/imagen.webp",
+        "negro": "/images/audifonos/aujbl.webp"
       },
       "especificaciones": {
         "Audífonos Inalambricos JBL Tune 520 Over Ear Negro": "Audífonos inalámbricos que ofrecen un sonido superior y comodidad. Ideales para quienes buscan calidad y estilo.",
@@ -1940,13 +2010,14 @@
     {
       "id": 106,
       "nombre": "JBL TUNE 120TWS",
+      "marca": "JBL",
       "categoria": "audifonos",
       "precio": 84.15,
       "precioOriginal": 99.99,
-      "imagen": "../assets/images/audifonos/jbl-tune-120tws.webp",
+      "imagen": "/images/audifonos/jbl-tune-120tws.webp",
       "imagenes": {
-        "blanco": "../assets/images/audifonos/jbl-tune-120tws.webp",
-        "negro": "../assets/images/audifonos/jbl-tune-120tws-negro.webp"
+        "blanco": "/images/audifonos/jbl-tune-120tws.webp",
+        "negro": "/images/audifonos/jbl-tune-120tws-negro.webp"
       },
       "especificaciones": {
         "Audífono Inalambrico JBL On Ear - Morado": "Audífonos compactos y ligeros, ideales para quienes buscan un estilo moderno y calidad de sonido.",
@@ -1963,13 +2034,14 @@
     {
       "id": 107,
       "nombre": "Audifonos inalambricos JBL vibe 200 TWS",
+      "marca": "JBL",
       "categoria": "audifonos",
       "precio": 64,
       "precioOriginal": 80,
-      "imagen": "../assets/images/audifonos/jbl-200-tws.webp",
+      "imagen": "/images/audifonos/jbl-200-tws.webp",
       "imagenes": {
-        "blanco": "../assets/images/audifonos/jbl-200-tws.webp",
-        "negro": "../assets/images/audifonos/auriculares-inalambricos-jbl-wave-200tws-negro.webp"
+        "blanco": "/images/audifonos/jbl-200-tws.webp",
+        "negro": "/images/audifonos/auriculares-inalambricos-jbl-wave-200tws-negro.webp"
       },
       "especificaciones": {
         "Audífonos Inalambricos JBL Vibe 200 TWS - Color Morado": "Audífonos verdaderamente inalámbricos que combinan estilo y funcionalidad. Ideales para quienes buscan libertad de movimiento.",
@@ -1986,13 +2058,14 @@
     {
       "id": 108,
       "nombre": "audifonos sony WH-CH500",
+      "marca": "Sony",
       "categoria": "audifonos",
       "precio": 84,
       "precioOriginal": 112,
-      "imagen": "../assets/images/audifonos/win-sony-wh-ch500-wireless-bluetooth-nfc-on-ear-headphones.webp",
+      "imagen": "/images/audifonos/win-sony-wh-ch500-wireless-bluetooth-nfc-on-ear-headphones.webp",
       "imagenes": {
         "blanco": "",
-        "negro": "../assets/images/audifonos/win-sony-wh-ch500-wireless-bluetooth-nfc-on-ear-headphones.webp"
+        "negro": "/images/audifonos/win-sony-wh-ch500-wireless-bluetooth-nfc-on-ear-headphones.webp"
       },
       "especificaciones": {
         "Audífonos Sony WH-CH500": "Audífonos inalámbricos con un sonido potente y un diseño cómodo. Perfectos para disfrutar de la música en movimiento.",
@@ -2009,13 +2082,14 @@
     {
       "id": 109,
       "nombre": "Audifonos Inalambrico Sony Wh-ch520",
+      "marca": "Sony",
       "categoria": "audifonos",
       "precio": 53.12,
       "precioOriginal": 64,
-      "imagen": "../assets/images/audifonos/audifonos-inalambricos-bluetooth-wh-ch520-blancos.webp",
+      "imagen": "/images/audifonos/audifonos-inalambricos-bluetooth-wh-ch520-blancos.webp",
       "imagenes": {
-        "blanco": "../assets/images/audifonos/audifonos-inalambricos-bluetooth-wh-ch520-blancos.webp",
-        "negro": "../assets/images/audifonos/audifonos-sony-wh-ch520.webp"
+        "blanco": "/images/audifonos/audifonos-inalambricos-bluetooth-wh-ch520-blancos.webp",
+        "negro": "/images/audifonos/audifonos-sony-wh-ch520.webp"
       },
       "especificaciones": {
         "Audífonos Inalambricos Sony WH-CH520 - Color Negro": "Audífonos ligeros y cómodos, diseñados para ofrecer una experiencia auditiva de calidad.",
@@ -2032,13 +2106,14 @@
     {
       "id": 110,
       "nombre": "Audifonos Sansung Galaxy buds 3",
+      "marca": "Samsung",
       "categoria": "audifonos",
       "precio": 134,
       "precioOriginal": 169,
-      "imagen": "../assets/images/audifonos/galaxy-buds3-pro-white-samsung-chile.webp",
+      "imagen": "/images/audifonos/galaxy-buds3-pro-white-samsung-chile.webp",
       "imagenes": {
-        "blanco": "../assets/images/audifonos/galaxy-buds3-pro-white-samsung-chile.webp",
-        "negro": "../assets/images/audifonos/samsung-galaxy-buds-3-pro-nregros.webp"
+        "blanco": "/images/audifonos/galaxy-buds3-pro-white-samsung-chile.webp",
+        "negro": "/images/audifonos/samsung-galaxy-buds-3-pro-nregros.webp"
       },
       "especificaciones": {
         "Audífonos Samsung Galaxy Buds 3 - Plata": "Audífonos completamente inalámbricos que ofrecen un sonido envolvente y comodidad.",
@@ -2055,13 +2130,14 @@
     {
       "id": 111,
       "nombre": "Audifonos Samsung buds 2 pro",
+      "marca": "Samsung",
       "categoria": "audifonos",
       "precio": 45,
       "precioOriginal": 54,
-      "imagen": "../assets/images/audifonos/buds-blancos.webp",
+      "imagen": "/images/audifonos/buds-blancos.webp",
       "imagenes": {
-        "blanco": "../assets/images/audifonos/buds-blancos.webp",
-        "negro": "../assets/images/audifonos/buds-negros.webp"
+        "blanco": "/images/audifonos/buds-blancos.webp",
+        "negro": "/images/audifonos/buds-negros.webp"
       },
       "especificaciones": {
         "Audífonos Samsung Buds Pro": "Audífonos premium que combinan calidad de sonido y comodidad con tecnología avanzada.",
@@ -2078,13 +2154,14 @@
     {
       "id": 112,
       "nombre": "Sony WF-1000XM4",
+      "marca": "Sony",
       "categoria": "audifonos",
       "precio": 49,
       "precioOriginal": 54,
-      "imagen": "../assets/images/audifonos/sony-wf-1000xm4-blanco.webp",
+      "imagen": "/images/audifonos/sony-wf-1000xm4-blanco.webp",
       "imagenes": {
-        "blanco": "../assets/images/audifonos/sony-wf-1000xm4-blanco.webp",
-        "negro": "../assets/images/audifonos/sony-wf-1000xm4-negros.webp"
+        "blanco": "/images/audifonos/sony-wf-1000xm4-blanco.webp",
+        "negro": "/images/audifonos/sony-wf-1000xm4-negros.webp"
       },
       "especificaciones": {
         "Audífonos JBL 200 TWS": "Audífonos verdaderamente inalámbricos que ofrecen una experiencia auditiva excepcional.",
@@ -2101,10 +2178,11 @@
     {
       "id": 113,
       "nombre": "Bose Acoustimass 10 seies IV",
+      "marca": "Bose",
       "categoria": "audio-hogar",
       "precio": 599.03,
       "precioOriginal": 799,
-      "imagen": "../assets/images/audio-para-el-hogar/bose-acoustimass-10-home-entertainment-speaker-system-5-1.webp",
+      "imagen": "/images/audio-para-el-hogar/bose-acoustimass-10-home-entertainment-speaker-system-5-1.webp",
       "imagenes": {},
       "especificaciones": {
         "Bose Acoustimass 10 Home Entertainment Speaker System": "Sistema de altavoces envolventes de 5.1 canales que proporciona un sonido envolvente excepcional.",
@@ -2121,10 +2199,11 @@
     {
       "id": 114,
       "nombre": "Chaine HiFi Philips BTM3360 _ Darty",
+      "marca": "Philips",
       "categoria": "audio-hogar",
       "precio": 117.49,
       "precioOriginal": 199,
-      "imagen": "../assets/images/audio-para-el-hogar/chaine-hifi-philips-btm3360-darty.webp",
+      "imagen": "/images/audio-para-el-hogar/chaine-hifi-philips-btm3360-darty.webp",
       "imagenes": {},
       "especificaciones": {
         "Chaine HiFi Philips BTM3360": "Sistema de audio compacto con Bluetooth que ofrece una gran calidad de sonido.",
@@ -2141,10 +2220,11 @@
     {
       "id": 115,
       "nombre": "Harman Kardon BDS-3D753",
+      "marca": "Harman Kardon",
       "categoria": "audio-hogar",
       "precio": 439.9,
       "precioOriginal": 499.9,
-      "imagen": "../assets/images/audio-para-el-hogar/harman-kardon-bds-3d753.webp",
+      "imagen": "/images/audio-para-el-hogar/harman-kardon-bds-3d753.webp",
       "imagenes": {},
       "especificaciones": {
         "Harman Kardon BDS-3D753": "Sistema de cine en casa 5.1 que ofrece una experiencia de sonido envolvente superior.",
@@ -2161,10 +2241,11 @@
     {
       "id": 116,
       "nombre": "LG XBOOM CJ45",
+      "marca": "LG",
       "categoria": "audio-hogar",
       "precio": 699.03,
       "precioOriginal": 999,
-      "imagen": "../assets/images/audio-para-el-hogar/minicomponente.webp",
+      "imagen": "/images/audio-para-el-hogar/minicomponente.webp",
       "imagenes": {},
       "especificaciones": {
         "LG XBOOM CJ45": "Sistema de sonido envolvente inalámbrico que ofrece una experiencia cinematográfica en casa.",
@@ -2181,10 +2262,11 @@
     {
       "id": 117,
       "nombre": "Microcomponente Sony CMT SBT40D 50W RMS",
+      "marca": "Sony",
       "categoria": "audio-hogar",
       "precio": 184.26,
       "precioOriginal": 249.99,
-      "imagen": "../assets/images/audio-para-el-hogar/microcomponente-sony-cmt-sbt40d-50w-rms.webp",
+      "imagen": "/images/audio-para-el-hogar/microcomponente-sony-cmt-sbt40d-50w-rms.webp",
       "imagenes": {},
       "especificaciones": {
         "Microcomponente Sony CMT SBT40D 50W RMS": "Sistema de microcomponentes que combina potencia y versatilidad.",
@@ -2201,10 +2283,11 @@
     {
       "id": 118,
       "nombre": "Samsung HT-H5550W",
+      "marca": "Samsung",
       "categoria": "audio-hogar",
       "precio": 280,
       "precioOriginal": 299.99,
-      "imagen": "../assets/images/audio-para-el-hogar/samsung-ht-h5550w-5-1-3d.webp",
+      "imagen": "/images/audio-para-el-hogar/samsung-ht-h5550w-5-1-3d.webp",
       "imagenes": {},
       "especificaciones": {
         "Audífono Inalambrico JBL On Ear - Morado": "Audífonos compactos y ligeros, ideales para quienes buscan un estilo moderno y calidad de sonido.",
@@ -2221,10 +2304,11 @@
     {
       "id": 119,
       "nombre": "Sharp XL-BH530 CD Mini Shelf System",
+      "marca": "Sharp",
       "categoria": "audio-hogar",
       "precio": 479.02,
       "precioOriginal": 599,
-      "imagen": "../assets/images/audio-para-el-hogar/sharp-xl-bh530-cd-mini-shelf-system.webp",
+      "imagen": "/images/audio-para-el-hogar/sharp-xl-bh530-cd-mini-shelf-system.webp",
       "imagenes": {},
       "especificaciones": {
         "Sharp XL-BH530 CD Mini Shelf System": "Sistema de estantería compacto que ofrece un sonido de calidad.",
@@ -2241,10 +2325,11 @@
     {
       "id": 120,
       "nombre": "Sony modelo MHCSHAKEX3D",
+      "marca": "Sony",
       "categoria": "audio-hogar",
       "precio": 461.23,
       "precioOriginal": 599,
-      "imagen": "../assets/images/audio-para-el-hogar/sony-modelo-mhcshakex3d-potencia-de-1200w-rms.webp",
+      "imagen": "/images/audio-para-el-hogar/sony-modelo-mhcshakex3d-potencia-de-1200w-rms.webp",
       "imagenes": {},
       "especificaciones": {
         "Sony modelo MHCSHAKEX3D - Potencia de 1200W": "Sistema de sonido potente que ofrece una experiencia auditiva increíble.",
@@ -2261,10 +2346,11 @@
     {
       "id": 121,
       "nombre": "SAMSUNG - Mx-j630 - Home Cinema - 2",
+      "marca": "Samsung",
       "categoria": "audio-hogar",
       "precio": 323.19,
       "precioOriginal": 399,
-      "imagen": "../assets/images/audio-para-el-hogar/samsung-mx-j630-home-cinema-2-stereo.webp",
+      "imagen": "/images/audio-para-el-hogar/samsung-mx-j630-home-cinema-2-stereo.webp",
       "imagenes": {},
       "especificaciones": {
         "SAMSUNG - MX-J630 - Home Cinema - 2": "Sistema de cine en casa 2.1 que ofrece un sonido envolvente.",
@@ -2281,10 +2367,11 @@
     {
       "id": 122,
       "nombre": "MHC-GPX3_ME2  Salida 10400W .",
+      "marca": "Sony",
       "categoria": "audio-hogar",
       "precio": 384.23,
       "precioOriginal": 499,
-      "imagen": "../assets/images/audio-para-el-hogar/mhc-gpx3-me2-salida-10400w-pmpo-950w-rms-bandeja-1-cd.webp",
+      "imagen": "/images/audio-para-el-hogar/mhc-gpx3-me2-salida-10400w-pmpo-950w-rms-bandeja-1-cd.webp",
       "imagenes": {},
       "especificaciones": {
         "MHC-GPX3_ME2 - Salida 10400W": "Sistema de audio potente que ofrece una experiencia auditiva excepcional.",
@@ -2301,10 +2388,11 @@
     {
       "id": 123,
       "nombre": "Altavoz LG LK72B",
+      "marca": "LG",
       "categoria": "audio-hogar",
       "precio": 119.02,
       "precioOriginal": 149,
-      "imagen": "../assets/images/audio-para-el-hogar/altavoz-lg-lk72b.webp",
+      "imagen": "/images/audio-para-el-hogar/altavoz-lg-lk72b.webp",
       "imagenes": {},
       "especificaciones": {
         "Altavoz LG LK72B": "Altavoz portátil que ofrece un sonido de calidad.",
@@ -2321,10 +2409,11 @@
     {
       "id": 124,
       "nombre": "LG XBOOM CL87 2350W",
+      "marca": "LG",
       "categoria": "audio-hogar",
       "precio": 573.18,
       "precioOriginal": 699,
-      "imagen": "../assets/images/audio-para-el-hogar/lg-xboom-cl87-2350w.webp",
+      "imagen": "/images/audio-para-el-hogar/lg-xboom-cl87-2350w.webp",
       "imagenes": {},
       "especificaciones": {
         "LG XBOOM CL87 2350W": "Sistema de audio potente que ofrece una experiencia auditiva increíble.",
@@ -2341,10 +2430,11 @@
     {
       "id": 125,
       "nombre": "LG CK43 XBOOM",
+      "marca": "LG",
       "categoria": "audio-hogar",
       "precio": 174.03,
       "precioOriginal": 249,
-      "imagen": "../assets/images/audio-para-el-hogar/lg-ck43-xboom.webp",
+      "imagen": "/images/audio-para-el-hogar/lg-ck43-xboom.webp",
       "imagenes": {},
       "especificaciones": {
         "Audífonos JBL T110": "Audífonos intraurales que ofrecen un sonido potente y un diseño cómodo.",
@@ -2361,10 +2451,11 @@
     {
       "id": 126,
       "nombre": "LG XBOOM CL 98",
+      "marca": "LG",
       "categoria": "audio-hogar",
       "precio": 599.25,
       "precioOriginal": 799,
-      "imagen": "../assets/images/audio-para-el-hogar/lg-xboom-cl-98.webp",
+      "imagen": "/images/audio-para-el-hogar/lg-xboom-cl-98.webp",
       "imagenes": {},
       "especificaciones": {
         "LG XBOOM CL 98": "Sistema de audio potente que ofrece una experiencia auditiva excepcional.",
@@ -2381,10 +2472,11 @@
     {
       "id": 127,
       "nombre": "Panasonic SC-AKX18",
+      "marca": "Panasonic",
       "categoria": "audio-hogar",
       "precio": 269.01,
       "precioOriginal": 299,
-      "imagen": "../assets/images/audio-para-el-hogar/panasonic-350w-bookshelf-stereo-system-black-sc-akx18.webp",
+      "imagen": "/images/audio-para-el-hogar/panasonic-350w-bookshelf-stereo-system-black-sc-akx18.webp",
       "imagenes": {},
       "especificaciones": {
         "Panasonic SC-AKX18": "Sistema de audio compacto que ofrece un sonido de calidad.",
@@ -2401,13 +2493,14 @@
     {
       "id": 128,
       "nombre": "Bocina JBL Boombox 3 Wi-Fi 80W",
+      "marca": "JBL",
       "categoria": "audio-personal",
       "precio": 498,
       "precioOriginal": 600,
-      "imagen": "../assets/images/audio-personal/bocina-jbl-boombox-3-wi-fi-80w-negra.webp",
+      "imagen": "/images/audio-personal/bocina-jbl-boombox-3-wi-fi-80w-negra.webp",
       "imagenes": {
-        "blanco": "../assets/images/audio-personal/bocina-jbl-boombox-3-wi-fi-80w-negra.webp",
-        "negro": "../assets/images/audio-personal/bocina-jbl-boombox-3-wi-fi-80w-negra.webp"
+        "blanco": "/images/audio-personal/bocina-jbl-boombox-3-wi-fi-80w-negra.webp",
+        "negro": "/images/audio-personal/bocina-jbl-boombox-3-wi-fi-80w-negra.webp"
       },
       "especificaciones": {
         "Color": "Blanco, Negro",
@@ -2423,13 +2516,14 @@
     {
       "id": 129,
       "nombre": "Bocina JBL Clip 4",
+      "marca": "JBL",
       "categoria": "audio-personal",
       "precio": 59.5,
       "precioOriginal": 70,
-      "imagen": "../assets/images/audio-personal/bocina-jbl-clip-4-blanca.webp",
+      "imagen": "/images/audio-personal/bocina-jbl-clip-4-blanca.webp",
       "imagenes": {
-        "blanco": "../assets/images/audio-personal/bocina-jbl-clip-4-blanca.webp",
-        "negro": "../assets/images/audio-personal/bocina-jbl-clip-4-negra.webp"
+        "blanco": "/images/audio-personal/bocina-jbl-clip-4-blanca.webp",
+        "negro": "/images/audio-personal/bocina-jbl-clip-4-negra.webp"
       },
       "especificaciones": {
         "Color": "Blanco, Negro",
@@ -2445,13 +2539,14 @@
     {
       "id": 130,
       "nombre": "Bocina JBL Flip 6",
+      "marca": "JBL",
       "categoria": "audio-personal",
       "precio": 110.5,
       "precioOriginal": 130,
-      "imagen": "../assets/images/audio-personal/jbl-flip-5-blanca.webp",
+      "imagen": "/images/audio-personal/jbl-flip-5-blanca.webp",
       "imagenes": {
-        "blanco": "../assets/images/audio-personal/jbl-flip-5-blanca.webp",
-        "negro": "../assets/images/audio-personal/bocina-jbl-flip-6-negra.webp"
+        "blanco": "/images/audio-personal/jbl-flip-5-blanca.webp",
+        "negro": "/images/audio-personal/bocina-jbl-flip-6-negra.webp"
       },
       "especificaciones": {
         "Color": "Blanco, Negro",
@@ -2467,13 +2562,14 @@
     {
       "id": 131,
       "nombre": "Bocina JBL Go 3",
+      "marca": "JBL",
       "categoria": "audio-personal",
       "precio": 37.5,
       "precioOriginal": 50,
-      "imagen": "../assets/images/audio-personal/bocina-jbl-go-3-blanca.webp",
+      "imagen": "/images/audio-personal/bocina-jbl-go-3-blanca.webp",
       "imagenes": {
-        "blanco": "../assets/images/audio-personal/bocina-jbl-go-3-blanca.webp",
-        "negro": "../assets/images/audio-personal/bocina-jbl-go-3-negra.webp"
+        "blanco": "/images/audio-personal/bocina-jbl-go-3-blanca.webp",
+        "negro": "/images/audio-personal/bocina-jbl-go-3-negra.webp"
       },
       "especificaciones": {
         "Color": "Blanco, Negro",
@@ -2489,13 +2585,14 @@
     {
       "id": 132,
       "nombre": "Bocina JBL Go 4",
+      "marca": "JBL",
       "categoria": "audio-personal",
       "precio": 49,
       "precioOriginal": 70,
-      "imagen": "../assets/images/audio-personal/bocina-jbl-go4-blanca.webp",
+      "imagen": "/images/audio-personal/bocina-jbl-go4-blanca.webp",
       "imagenes": {
-        "blanco": "../assets/images/audio-personal/bocina-jbl-go4-blanca.webp",
-        "negro": "../assets/images/audio-personal/bocina-jbl-go4-negra.webp"
+        "blanco": "/images/audio-personal/bocina-jbl-go4-blanca.webp",
+        "negro": "/images/audio-personal/bocina-jbl-go4-negra.webp"
       },
       "especificaciones": {
         "Color": "Blanco, Negro",
@@ -2511,13 +2608,14 @@
     {
       "id": 133,
       "nombre": "Ultimate Ears Megaboom 3",
+      "marca": "Ultimate Ears",
       "categoria": "audio-personal",
       "precio": 162,
       "precioOriginal": 200,
-      "imagen": "../assets/images/audio-personal/ultimate-ear-megaboom-3-blanca.webp",
+      "imagen": "/images/audio-personal/ultimate-ear-megaboom-3-blanca.webp",
       "imagenes": {
-        "blanco": "../assets/images/audio-personal/ultimate-ear-megaboom-3-blanca.webp",
-        "negro": "../assets/images/audio-personal/ultimate-ear-megaboom-3-blanca.webp"
+        "blanco": "/images/audio-personal/ultimate-ear-megaboom-3-blanca.webp",
+        "negro": "/images/audio-personal/ultimate-ear-megaboom-3-blanca.webp"
       },
       "especificaciones": {
         "Color": "Blanco, Negro",
@@ -2533,13 +2631,14 @@
     {
       "id": 134,
       "nombre": "Ultimate Ears Megaboom 4",
+      "marca": "Ultimate Ears",
       "categoria": "audio-personal",
       "precio": 202.5,
       "precioOriginal": 250,
-      "imagen": "../assets/images/audio-personal/ultimate-ear-megaboom-4-negra.webp",
+      "imagen": "/images/audio-personal/ultimate-ear-megaboom-4-negra.webp",
       "imagenes": {
-        "blanco": "../assets/images/audio-personal/ultimate-ear-megaboom-4-negra.webp",
-        "negro": "../assets/images/audio-personal/ultimate-ear-megaboom-4-negra.webp"
+        "blanco": "/images/audio-personal/ultimate-ear-megaboom-4-negra.webp",
+        "negro": "/images/audio-personal/ultimate-ear-megaboom-4-negra.webp"
       },
       "especificaciones": {
         "Color": "Blanco, Negro",
@@ -2555,13 +2654,14 @@
     {
       "id": 135,
       "nombre": "Ultimate Ears Wonderboom",
+      "marca": "Ultimate Ears",
       "categoria": "audio-personal",
       "precio": 77,
       "precioOriginal": 100,
-      "imagen": "../assets/images/audio-personal/ultimate-ears-wonderboom-negra.webp",
+      "imagen": "/images/audio-personal/ultimate-ears-wonderboom-negra.webp",
       "imagenes": {
-        "blanco": "../assets/images/audio-personal/ultimate-ears-wonderboom-negra.webp",
-        "negro": "../assets/images/audio-personal/ultimate-ears-wonderboom-negra.webp"
+        "blanco": "/images/audio-personal/ultimate-ears-wonderboom-negra.webp",
+        "negro": "/images/audio-personal/ultimate-ears-wonderboom-negra.webp"
       },
       "especificaciones": {
         "Color": "Blanco, Negro",
@@ -2577,13 +2677,14 @@
     {
       "id": 136,
       "nombre": "Sony SRS-XB100",
+      "marca": "Sony",
       "categoria": "audio-personal",
       "precio": 57.4,
       "precioOriginal": 70,
-      "imagen": "../assets/images/audio-personal/sony-srs-xb100-negra.webp",
+      "imagen": "/images/audio-personal/sony-srs-xb100-negra.webp",
       "imagenes": {
-        "blanco": "../assets/images/audio-personal/sony-srs-xb100-negra.webp",
-        "negro": "../assets/images/audio-personal/sony-srs-xb100-negra.webp"
+        "blanco": "/images/audio-personal/sony-srs-xb100-negra.webp",
+        "negro": "/images/audio-personal/sony-srs-xb100-negra.webp"
       },
       "especificaciones": {
         "Color": "Blanco, Negro",
@@ -2599,13 +2700,14 @@
     {
       "id": 137,
       "nombre": "JBL Charge 6",
+      "marca": "JBL",
       "categoria": "audio-personal",
       "precio": 153,
       "precioOriginal": 180,
-      "imagen": "../assets/images/audio-personal/jbl-charge-6-blanca.webp",
+      "imagen": "/images/audio-personal/jbl-charge-6-blanca.webp",
       "imagenes": {
-        "blanco": "../assets/images/audio-personal/jbl-charge-6-blanca.webp",
-        "negro": "../assets/images/audio-personal/jbl-charge-6-blanca.webp"
+        "blanco": "/images/audio-personal/jbl-charge-6-blanca.webp",
+        "negro": "/images/audio-personal/jbl-charge-6-blanca.webp"
       },
       "especificaciones": {
         "Color": "Blanco, Negro",
@@ -2621,13 +2723,14 @@
     {
       "id": 138,
       "nombre": "JBL Flip 5",
+      "marca": "JBL",
       "categoria": "audio-personal",
       "precio": 103.2,
       "precioOriginal": 120,
-      "imagen": "../assets/images/audio-personal/jbl-flip-5-negra.webp",
+      "imagen": "/images/audio-personal/jbl-flip-5-negra.webp",
       "imagenes": {
-        "blanco": "../assets/images/audio-personal/jbl-flip-5-negra.webp",
-        "negro": "../assets/images/audio-personal/jbl-flip-5-negra.webp"
+        "blanco": "/images/audio-personal/jbl-flip-5-negra.webp",
+        "negro": "/images/audio-personal/jbl-flip-5-negra.webp"
       },
       "especificaciones": {
         "Color": "Blanco, Negro",
@@ -2643,13 +2746,14 @@
     {
       "id": 139,
       "nombre": "Sony ULT Field 5",
+      "marca": "Sony",
       "categoria": "audio-personal",
       "precio": 270,
       "precioOriginal": 300,
-      "imagen": "../assets/images/audio-personal/sony-ult-field-5-blanca.webp",
+      "imagen": "/images/audio-personal/sony-ult-field-5-blanca.webp",
       "imagenes": {
-        "blanco": "../assets/images/audio-personal/sony-ult-field-5-blanca.webp",
-        "negro": "../assets/images/audio-personal/sony-ult-field-5-blanca.webp"
+        "blanco": "/images/audio-personal/sony-ult-field-5-blanca.webp",
+        "negro": "/images/audio-personal/sony-ult-field-5-blanca.webp"
       },
       "especificaciones": {
         "Color": "Blanco, Negro",
@@ -2665,10 +2769,11 @@
     {
       "id": 140,
       "nombre": "Altavoz JBL 1100 W Bluetooth",
+      "marca": "JBL",
       "categoria": "audio-profesional",
       "precio": 1749.03,
       "precioOriginal": 2099,
-      "imagen": "../assets/images/audio-pro/altavoz-jbl-1100-w-bluetooth-negro-partybox-ultimate-le.webp",
+      "imagen": "/images/audio-pro/altavoz-jbl-1100-w-bluetooth-negro-partybox-ultimate-le.webp",
       "imagenes": {},
       "especificaciones": {
         "Altavoz JBL 1100 W Bluetooth": "Altavoz potente con conectividad Bluetooth para una experiencia auditiva excepcional.",
@@ -2685,10 +2790,11 @@
     {
       "id": 141,
       "nombre": "Micrófono inalámbrico  330158",
+      "marca": null,
       "categoria": "audio-profesional",
       "precio": 33.99,
       "precioOriginal": 39.99,
-      "imagen": "../assets/images/audio-pro/microfono-inalambrico-radioshack-negro-3301587-le-upscale.webp",
+      "imagen": "/images/audio-pro/microfono-inalambrico-radioshack-negro-3301587-le-upscale.webp",
       "imagenes": {},
       "especificaciones": {
         "Micrófono inalámbrico  330158": "Micrófono inalámbrico de alta calidad para presentaciones y eventos.",
@@ -2705,10 +2811,11 @@
     {
       "id": 142,
       "nombre": "Micrófono USB para transmisión con filtro",
+      "marca": null,
       "categoria": "audio-profesional",
       "precio": 42.49,
       "precioOriginal": 49.99,
-      "imagen": "../assets/images/audio-pro/microfono-usb-para-transmision-con-filtro-radioshack-negro.webp",
+      "imagen": "/images/audio-pro/microfono-usb-para-transmision-con-filtro-radioshack-negro.webp",
       "imagenes": {},
       "especificaciones": {
         "Micrófono USB para transmisión con filtro": "Micrófono USB ideal para streaming y grabaciones.",
@@ -2725,10 +2832,11 @@
     {
       "id": 143,
       "nombre": "Parlante de torre  4001942 150 W",
+      "marca": null,
       "categoria": "audio-profesional",
       "precio": 699.03,
       "precioOriginal": 999,
-      "imagen": "../assets/images/audio-pro/parlante-de-torre-radioshack-4001942-150-w-le-upscale.webp",
+      "imagen": "/images/audio-pro/parlante-de-torre-radioshack-4001942-150-w-le-upscale.webp",
       "imagenes": {},
       "especificaciones": {
         "Parlante de torre  4001942 150 W": "Parlante de torre con potencia de 150W y sonido envolvente.",
@@ -2745,10 +2853,11 @@
     {
       "id": 144,
       "nombre": "Parlante LG XBOOM RNC7 420 W Bluetooth",
+      "marca": "LG",
       "categoria": "audio-profesional",
       "precio": 184.26,
       "precioOriginal": 249.99,
-      "imagen": "../assets/images/audio-pro/parlante-lg-xboom-rnc7-420-w-bluetooth-negro-le-upscale.webp",
+      "imagen": "/images/audio-pro/parlante-lg-xboom-rnc7-420-w-bluetooth-negro-le-upscale.webp",
       "imagenes": {},
       "especificaciones": {
         "Parlante LG XBOOM RNC7 420 W Bluetooth": "Parlante potente con conectividad Bluetooth para una experiencia auditiva excepcional.",
@@ -2765,10 +2874,11 @@
     {
       "id": 145,
       "nombre": "Parlante  Activo 4001923 60 W Bluetooth",
+      "marca": null,
       "categoria": "audio-profesional",
       "precio": 280,
       "precioOriginal": 299.99,
-      "imagen": "../assets/images/audio-pro/parlante-radioshack-activo-4001923-60-w-bluetooth-negro-le.webp",
+      "imagen": "/images/audio-pro/parlante-radioshack-activo-4001923-60-w-bluetooth-negro-le.webp",
       "imagenes": {},
       "especificaciones": {
         "Parlante Activo 4001923 60 W Bluetooth": "Parlante activo compacto con potencia de 60W y conectividad Bluetooth.",
@@ -2785,10 +2895,11 @@
     {
       "id": 146,
       "nombre": "Parlante Sony 1000 Watts Bluetooth  SRSULT1000",
+      "marca": "Sony",
       "categoria": "audio-profesional",
       "precio": 479.02,
       "precioOriginal": 599,
-      "imagen": "../assets/images/audio-pro/parlante-sony-1000-watts-bluetooth-negro-srsult1000-le.webp",
+      "imagen": "/images/audio-pro/parlante-sony-1000-watts-bluetooth-negro-srsult1000-le.webp",
       "imagenes": {},
       "especificaciones": {
         "Parlante Sony 1000 Watts Bluetooth SRSULT1000": "Parlante potente con conectividad Bluetooth para una experiencia auditiva excepcional.",
@@ -2805,10 +2916,11 @@
     {
       "id": 147,
       "nombre": "Parlantes  Activo dual 500 W Bluetooth",
+      "marca": null,
       "categoria": "audio-profesional",
       "precio": 461.23,
       "precioOriginal": 599,
-      "imagen": "../assets/images/audio-pro/parlantes-radioshack-activo-dual-500-w-bluetooth-negro-le.webp",
+      "imagen": "/images/audio-pro/parlantes-radioshack-activo-dual-500-w-bluetooth-negro-le.webp",
       "imagenes": {},
       "especificaciones": {
         "Parlantes  Activo dual 500 W Bluetooth": "Sistema de parlantes activos duales con potencia de 500W y conectividad Bluetooth.",
@@ -2825,10 +2937,11 @@
     {
       "id": 148,
       "nombre": "Sistema de micrófono inalámbrico DJI Negro Mic Mini",
+      "marca": "DJI",
       "categoria": "audio-profesional",
       "precio": 323.19,
       "precioOriginal": 399,
-      "imagen": "../assets/images/audio-pro/sistema-de-microfono-inalambrico-dji-negro-mic-mini-le.webp",
+      "imagen": "/images/audio-pro/sistema-de-microfono-inalambrico-dji-negro-mic-mini-le.webp",
       "imagenes": {},
       "especificaciones": {
         "Sistema de micrófono inalámbrico DJI Negro Mic Mini": "Sistema de micrófono inalámbrico compacto y de alta calidad.",
@@ -2845,10 +2958,11 @@
     {
       "id": 149,
       "nombre": "Sistema de micrófonos inalámbricos",
+      "marca": null,
       "categoria": "audio-profesional",
       "precio": 384.23,
       "precioOriginal": 499,
-      "imagen": "../assets/images/audio-pro/sistema-de-microfonos-inalambricos-radioshack-negro-le.webp",
+      "imagen": "/images/audio-pro/sistema-de-microfonos-inalambricos-radioshack-negro-le.webp",
       "imagenes": {},
       "especificaciones": {
         "Sistema de micrófonos inalámbricos": "Sistema de micrófonos inalámbricos de alta calidad para presentaciones y eventos.",
@@ -2865,10 +2979,11 @@
     {
       "id": 150,
       "nombre": "Micrófono 2607050",
+      "marca": null,
       "categoria": "audio-profesional",
       "precio": 119.02,
       "precioOriginal": 149,
-      "imagen": "../assets/images/audio-pro/microfono-radioshack-2607050-le-upscale-balanced-x4-tone.webp",
+      "imagen": "/images/audio-pro/microfono-radioshack-2607050-le-upscale-balanced-x4-tone.webp",
       "imagenes": {},
       "especificaciones": {
         "Micrófono  2607050": "Micrófono de calidad con conexión estándar para diversas aplicaciones.",
@@ -2884,10 +2999,11 @@
     {
       "id": 151,
       "nombre": "Megáfono 3202715 25 W",
+      "marca": null,
       "categoria": "audio-profesional",
       "precio": 573.18,
       "precioOriginal": 699,
-      "imagen": "../assets/images/audio-pro/megafono-radioshack-3202715-25-w-blanco-y-rojo-le-upscale.webp",
+      "imagen": "/images/audio-pro/megafono-radioshack-3202715-25-w-blanco-y-rojo-le-upscale.webp",
       "imagenes": {},
       "especificaciones": {
         "Megáfono  3202715 25 W": "Megáfono de 25W ideal para eventos y actividades al aire libre.",
@@ -2904,10 +3020,11 @@
     {
       "id": 152,
       "nombre": "Megáfono  3202716 75W",
+      "marca": null,
       "categoria": "audio-profesional",
       "precio": 174.03,
       "precioOriginal": 249,
-      "imagen": "../assets/images/audio-pro/megafono-radioshack-3202716-75w-blanco-con-azul-le-upscale.webp",
+      "imagen": "/images/audio-pro/megafono-radioshack-3202716-75w-blanco-con-azul-le-upscale.webp",
       "imagenes": {},
       "especificaciones": {
         "Megáfono  3202716 75W": "Megáfono de 75W ideal para eventos y actividades al aire libre.",
@@ -2924,10 +3041,11 @@
     {
       "id": 153,
       "nombre": "Karaoke Portátil  4001970",
+      "marca": null,
       "categoria": "audio-profesional",
       "precio": 599.25,
       "precioOriginal": 799,
-      "imagen": "../assets/images/audio-pro/karaoke-portatil-radioshack-4001970-negro-le-upscale.webp",
+      "imagen": "/images/audio-pro/karaoke-portatil-radioshack-4001970-negro-le-upscale.webp",
       "imagenes": {},
       "especificaciones": {
         "Karaoke Portátil 4001970": "Karaoke portátil que ofrece diversión en cualquier lugar.",
@@ -2944,10 +3062,11 @@
     {
       "id": 154,
       "nombre": "Altavoz tipo torre  240 W Bluetooth",
+      "marca": null,
       "categoria": "audio-profesional",
       "precio": 269.01,
       "precioOriginal": 299,
-      "imagen": "../assets/images/audio-pro/altavoz-tipo-torre-radioshack-240-w-bluetooth-negro-le.webp",
+      "imagen": "/images/audio-pro/altavoz-tipo-torre-radioshack-240-w-bluetooth-negro-le.webp",
       "imagenes": {},
       "especificaciones": {
         "Altavoz tipo torre  240 W Bluetooth": "Altavoz de torre que ofrece un sonido potente y conectividad Bluetooth.",
@@ -2959,10 +3078,11 @@
     {
       "id": 155,
       "nombre": "Spectra Vision Pro (Blanco)",
+      "marca": null,
       "categoria": "accesorios-gaming",
       "precio": 24,
       "precioOriginal": 30,
-      "imagen": "../assets/images/accesorios-gaming/gafas-blancas.webp",
+      "imagen": "/images/accesorios-gaming/gafas-blancas.webp",
       "imagenes": {},
       "especificaciones": {
         "Protección UV": "Filtro UV400 + antirreflejo para reducir deslumbramientos",
@@ -2973,10 +3093,11 @@
     {
       "id": 156,
       "nombre": "Spectra Vision Pro (Negro)",
+      "marca": null,
       "categoria": "accesorios-gaming",
       "precio": 25.6,
       "precioOriginal": 32,
-      "imagen": "../assets/images/accesorios-gaming/gafas-negras.webp",
+      "imagen": "/images/accesorios-gaming/gafas-negras.webp",
       "imagenes": {},
       "especificaciones": {
         "Protección UV": "Filtro anti-reflejante + protección UV",
@@ -2987,10 +3108,11 @@
     {
       "id": 157,
       "nombre": "Aurelius X2 Wireless (Azul)",
+      "marca": null,
       "categoria": "accesorios-gaming",
       "precio": 36,
       "precioOriginal": 45,
-      "imagen": "../assets/images/accesorios-gaming/audifonos-azul.webp",
+      "imagen": "/images/accesorios-gaming/audifonos-azul.webp",
       "imagenes": {},
       "especificaciones": {
         "Sonido": "Drivers 40 mm: buen equilibrio entre graves y agudos",
@@ -3001,10 +3123,11 @@
     {
       "id": 158,
       "nombre": "Aurelius X2 Wireless (Morado)",
+      "marca": null,
       "categoria": "accesorios-gaming",
       "precio": 40,
       "precioOriginal": 50,
-      "imagen": "../assets/images/accesorios-gaming/audifonos-morados.webp",
+      "imagen": "/images/accesorios-gaming/audifonos-morados.webp",
       "imagenes": {},
       "especificaciones": {
         "Sonido": "Estéreo inmersivo para juego y multimedia",
@@ -3015,10 +3138,11 @@
     {
       "id": 159,
       "nombre": "Aurelius X2 Wireless (Rojo)",
+      "marca": null,
       "categoria": "accesorios-gaming",
       "precio": 44,
       "precioOriginal": 55,
-      "imagen": "../assets/images/accesorios-gaming/audifonos-rojos.webp",
+      "imagen": "/images/accesorios-gaming/audifonos-rojos.webp",
       "imagenes": {},
       "especificaciones": {
         "Sonido": "Cancelación pasiva para claridad en voz y juegos",
@@ -3029,10 +3153,11 @@
     {
       "id": 160,
       "nombre": "Logitech G733 Wireless",
+      "marca": "Logitech",
       "categoria": "accesorios-gaming",
       "precio": 72,
       "precioOriginal": 90,
-      "imagen": "../assets/images/accesorios-gaming/logitech-auriculares-inalambricos-g733.webp",
+      "imagen": "/images/accesorios-gaming/logitech-auriculares-inalambricos-g733.webp",
       "imagenes": {},
       "especificaciones": {
         "Sonido": "Audio gaming de alta fidelidad y bajos definidos",
@@ -3044,10 +3169,11 @@
     {
       "id": 161,
       "nombre": "RedWave Studio USB Mic",
+      "marca": null,
       "categoria": "accesorios-gaming",
       "precio": 48,
       "precioOriginal": 60,
-      "imagen": "../assets/images/accesorios-gaming/microfono-rojo.webp",
+      "imagen": "/images/accesorios-gaming/microfono-rojo.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Condensador USB (patrón cardioide)",
@@ -3058,10 +3184,11 @@
     {
       "id": 162,
       "nombre": "Nebula M7 (Azul)",
+      "marca": null,
       "categoria": "accesorios-gaming",
       "precio": 22.4,
       "precioOriginal": 28,
-      "imagen": "../assets/images/accesorios-gaming/mouse-azul.webp",
+      "imagen": "/images/accesorios-gaming/mouse-azul.webp",
       "imagenes": {},
       "especificaciones": {
         "Sensor": "Óptico hasta 16000 DPI para seguimiento preciso",
@@ -3072,10 +3199,11 @@
     {
       "id": 163,
       "nombre": "Nebula M7 RGB",
+      "marca": null,
       "categoria": "accesorios-gaming",
       "precio": 28,
       "precioOriginal": 35,
-      "imagen": "../assets/images/accesorios-gaming/mouse-rgb-usb.webp",
+      "imagen": "/images/accesorios-gaming/mouse-rgb-usb.webp",
       "imagenes": {},
       "especificaciones": {
         "Sensor": "Óptico hasta 10000 DPI",
@@ -3086,10 +3214,11 @@
     {
       "id": 164,
       "nombre": "Spectra SunShield",
+      "marca": null,
       "categoria": "accesorios-gaming",
       "precio": 32,
       "precioOriginal": 40,
-      "imagen": "../assets/images/accesorios-gaming/gafas-blancas.webp",
+      "imagen": "/images/accesorios-gaming/gafas-blancas.webp",
       "imagenes": {},
       "especificaciones": {
         "Protección UV": "100% UV y lentes polarizadas",
@@ -3100,10 +3229,11 @@
     {
       "id": 165,
       "nombre": "Spectra UV Shield",
+      "marca": null,
       "categoria": "accesorios-gaming",
       "precio": 30.4,
       "precioOriginal": 38,
-      "imagen": "../assets/images/accesorios-gaming/gafas-negras.webp",
+      "imagen": "/images/accesorios-gaming/gafas-negras.webp",
       "imagenes": {},
       "especificaciones": {
         "Protección UV": "Filtro UV400",
@@ -3114,10 +3244,11 @@
     {
       "id": 166,
       "nombre": "900° Racing Pedal Pro",
+      "marca": null,
       "categoria": "accesorios-gaming",
       "precio": 96,
       "precioOriginal": 120,
-      "imagen": "../assets/images/accesorios-gaming/hot-sale-900-degree-pedal-and-gear-gaming-racing.webp",
+      "imagen": "/images/accesorios-gaming/hot-sale-900-degree-pedal-and-gear-gaming-racing.webp",
       "imagenes": {},
       "especificaciones": {
         "Compatible": "Compatible con la mayoría de volantes y simuladores de carrera",
@@ -3128,10 +3259,11 @@
     {
       "id": 167,
       "nombre": "Titan Switchboard Pro",
+      "marca": "Nintendo",
       "categoria": "accesorios-gaming",
       "precio": 48,
       "precioOriginal": 60,
-      "imagen": "../assets/images/accesorios-gaming/teclado-rgb-sin-mouse.webp",
+      "imagen": "/images/accesorios-gaming/teclado-rgb-sin-mouse.webp",
       "imagenes": {},
       "especificaciones": {
         "⌨️ Tipo": "Mecánico con switches táctiles",
@@ -3142,10 +3274,11 @@
     {
       "id": 168,
       "nombre": "Titan Mini RGB 60%",
+      "marca": null,
       "categoria": "accesorios-gaming",
       "precio": 36,
       "precioOriginal": 45,
-      "imagen": "../assets/images/accesorios-gaming/teclado-rgb.webp",
+      "imagen": "/images/accesorios-gaming/teclado-rgb.webp",
       "imagenes": {},
       "especificaciones": {
         "⌨️ Tipo": "Membrana con retroiluminación RGB",
@@ -3156,10 +3289,11 @@
     {
       "id": 169,
       "nombre": "Titan Switchboard Pro (Edición Morada)",
+      "marca": "Nintendo",
       "categoria": "accesorios-gaming",
       "precio": 56,
       "precioOriginal": 70,
-      "imagen": "../assets/images/accesorios-gaming/teclado-morado.webp",
+      "imagen": "/images/accesorios-gaming/teclado-morado.webp",
       "imagenes": {},
       "especificaciones": {
         "⌨️ Tipo": "Mecánico con switches silenciosos",
@@ -3170,10 +3304,11 @@
     {
       "id": 170,
       "nombre": "Silla Gamer Elite",
+      "marca": null,
       "categoria": "gaming",
       "precio": 135,
       "precioOriginal": 150,
-      "imagen": "../assets/images/sillas/gamer-set-up-silla-gamer-black.webp",
+      "imagen": "/images/sillas/gamer-set-up-silla-gamer-black.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Silla gaming ergonómica (color negro)",
@@ -3187,10 +3322,11 @@
     {
       "id": 171,
       "nombre": "Silla Gamer Pro",
+      "marca": null,
       "categoria": "gaming",
       "precio": 153,
       "precioOriginal": 180,
-      "imagen": "../assets/images/sillas/silla.webp",
+      "imagen": "/images/sillas/silla.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Silla gaming premium (acabado tela)",
@@ -3204,10 +3340,11 @@
     {
       "id": 172,
       "nombre": "Silla Gamer Comfort",
+      "marca": null,
       "categoria": "gaming",
       "precio": 160,
       "precioOriginal": 200,
-      "imagen": "../assets/images/sillas/descubre-la-comodidad-definitiva-para-tus.webp",
+      "imagen": "/images/sillas/descubre-la-comodidad-definitiva-para-tus.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Silla gamer con soporte cervical (color blanco/rosa posible en imagen)",
@@ -3221,10 +3358,11 @@
     {
       "id": 173,
       "nombre": "Escritorio Gamer ThunderX3",
+      "marca": "ThunderX3",
       "categoria": "gaming",
       "precio": 187.5,
       "precioOriginal": 250,
-      "imagen": "../assets/images/sillas/thunderx3-mesa-gaming-con-iluminacion-rgb-y.webp",
+      "imagen": "/images/sillas/thunderx3-mesa-gaming-con-iluminacion-rgb-y.webp",
       "imagenes": {},
       "especificaciones": {
         "Superficie": "Amplia y resistente (soporta múltiples monitores)",
@@ -3237,10 +3375,11 @@
     {
       "id": 174,
       "nombre": "Silla Gamer Premium",
+      "marca": null,
       "categoria": "gaming",
       "precio": 210,
       "precioOriginal": 300,
-      "imagen": "../assets/images/sillas/cadeira-gamer-black-hawk-com-apoio-cervical.webp",
+      "imagen": "/images/sillas/cadeira-gamer-black-hawk-com-apoio-cervical.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Silla deportiva con soporte cervical (Black Hawk)",
@@ -3254,10 +3393,11 @@
     {
       "id": 175,
       "nombre": "Silla Gamer Ergonomía",
+      "marca": null,
       "categoria": "gaming",
       "precio": 187,
       "precioOriginal": 220,
-      "imagen": "../assets/images/sillas/amazon-com-respawn-110-ergonomic-gaming-chair.webp",
+      "imagen": "/images/sillas/amazon-com-respawn-110-ergonomic-gaming-chair.webp",
       "imagenes": {},
       "especificaciones": {
         "Estilo": "Edición RESPAWN (camuflaje) disponible",
@@ -3271,10 +3411,11 @@
     {
       "id": 176,
       "nombre": "Escritorio Gamer Esquinero ShadowEdge",
+      "marca": null,
       "categoria": "gaming",
       "precio": 140,
       "precioOriginal": 175,
-      "imagen": "../assets/images/sillas/mesa-blanca.webp",
+      "imagen": "/images/sillas/mesa-blanca.webp",
       "imagenes": {},
       "especificaciones": {
         "Diseño": "Escritorio esquinero (optimiza esquinas)",
@@ -3287,10 +3428,11 @@
     {
       "id": 177,
       "nombre": "Silla Gamer Dowinx Pro",
+      "marca": "Dowinx",
       "categoria": "gaming",
       "precio": 144,
       "precioOriginal": 160,
-      "imagen": "../assets/images/sillas/cadeira-gamer-ii-reclinavel-180o-giratoria-preta.webp",
+      "imagen": "/images/sillas/cadeira-gamer-ii-reclinavel-180o-giratoria-preta.webp",
       "imagenes": {},
       "especificaciones": {
         "Diseño": "Negro con acentos púrpura",
@@ -3304,10 +3446,11 @@
     {
       "id": 178,
       "nombre": "Silla Gamer Deluxe",
+      "marca": null,
       "categoria": "gaming",
       "precio": 210,
       "precioOriginal": 280,
-      "imagen": "../assets/images/sillas/silla-con-celeste.webp",
+      "imagen": "/images/sillas/silla-con-celeste.webp",
       "imagenes": {},
       "especificaciones": {
         "Diseño": "Negro con acentos azul (ThunderX3)",
@@ -3321,10 +3464,11 @@
     {
       "id": 179,
       "nombre": "Escritorio Gamer Elevado",
+      "marca": null,
       "categoria": "gaming",
       "precio": 110.5,
       "precioOriginal": 130,
-      "imagen": "../assets/images/sillas/mesa-azul.webp",
+      "imagen": "/images/sillas/mesa-azul.webp",
       "imagenes": {},
       "especificaciones": {
         "Diseño": "Moderno con acentos azules",
@@ -3338,10 +3482,11 @@
     {
       "id": 180,
       "nombre": "Silla Gamer ThunderX3 STYLE",
+      "marca": "ThunderX3",
       "categoria": "gaming",
       "precio": 192,
       "precioOriginal": 240,
-      "imagen": "../assets/images/sillas/thunderx3-spain-professional-gaming-chair-bc3-blue.webp",
+      "imagen": "/images/sillas/thunderx3-spain-professional-gaming-chair-bc3-blue.webp",
       "imagenes": {},
       "especificaciones": {
         "Diseño": "Negro con azul eléctrico (ThunderX3 STYLE)",
@@ -3355,10 +3500,11 @@
     {
       "id": 181,
       "nombre": "Escritorio Gamer Esquinero BlackFire",
+      "marca": null,
       "categoria": "gaming",
       "precio": 161.5,
       "precioOriginal": 190,
-      "imagen": "../assets/images/sillas/b94213bd-e8b1-470d-a72c-454406dda68d.webp",
+      "imagen": "/images/sillas/b94213bd-e8b1-470d-a72c-454406dda68d.webp",
       "imagenes": {},
       "especificaciones": {
         "Diseño": "Escritorio esquinero (BlackFire)",
@@ -3371,10 +3517,11 @@
     {
       "id": 182,
       "nombre": "Escritorio Gamer Modular",
+      "marca": null,
       "categoria": "gaming",
       "precio": 136,
       "precioOriginal": 170,
-      "imagen": "../assets/images/sillas/mesa-amarilla.webp",
+      "imagen": "/images/sillas/mesa-amarilla.webp",
       "imagenes": {},
       "especificaciones": {
         "Diseño": "Negro con acentos amarillos (modular)",
@@ -3388,10 +3535,11 @@
     {
       "id": 183,
       "nombre": "Silla Gamer Merax Viper",
+      "marca": "Merax",
       "categoria": "gaming",
       "precio": 240,
       "precioOriginal": 320,
-      "imagen": "../assets/images/sillas/prices-may-vary-ergonomic-design-of-gaming.webp",
+      "imagen": "/images/sillas/prices-may-vary-ergonomic-design-of-gaming.webp",
       "imagenes": {},
       "especificaciones": {
         "Diseño": "Negro con acentos verde (Merax Viper)",
@@ -3405,10 +3553,11 @@
     {
       "id": 184,
       "nombre": "Silla Gamer Dowinx Sakura",
+      "marca": "Dowinx",
       "categoria": "gaming",
       "precio": 126,
       "precioOriginal": 140,
-      "imagen": "../assets/images/sillas/silla-rosada.webp",
+      "imagen": "/images/sillas/silla-rosada.webp",
       "imagenes": {},
       "especificaciones": {
         "Diseño": "Rosa y blanco (Dowinx Sakura)",
@@ -3422,10 +3571,11 @@
     {
       "id": 185,
       "nombre": "Control Xbox",
+      "marca": "Microsoft",
       "categoria": "videojuegos",
       "precio": 55,
       "precioOriginal": 60,
-      "imagen": "../assets/images/videojuegos/xbox-wireless-controller-dawn-shadow-special-edition.webp",
+      "imagen": "/images/videojuegos/xbox-wireless-controller-dawn-shadow-special-edition.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Control inalámbrico",
@@ -3438,10 +3588,11 @@
     {
       "id": 186,
       "nombre": "Spider-Man 2 (PS5)",
+      "marca": "Sony",
       "categoria": "videojuegos",
       "precio": 65,
       "precioOriginal": 70,
-      "imagen": "../assets/images/videojuegos/spiderman-2-ps5.webp",
+      "imagen": "/images/videojuegos/spiderman-2-ps5.webp",
       "imagenes": {},
       "especificaciones": {
         "Plataforma": "PlayStation 5",
@@ -3453,10 +3604,11 @@
     {
       "id": 187,
       "nombre": "The Last of Us Part 2 (PS4)",
+      "marca": "Sony",
       "categoria": "videojuegos",
       "precio": 45,
       "precioOriginal": 50,
-      "imagen": "../assets/images/videojuegos/the-las-of-us-part-2.webp",
+      "imagen": "/images/videojuegos/the-las-of-us-part-2.webp",
       "imagenes": {},
       "especificaciones": {
         "Plataforma": "PlayStation 4",
@@ -3468,10 +3620,11 @@
     {
       "id": 188,
       "nombre": "Mando Retro N64",
+      "marca": "Nintendo",
       "categoria": "videojuegos",
       "precio": 25,
       "precioOriginal": 30,
-      "imagen": "../assets/images/videojuegos/miadore-retro-n-64-bit-n64-controller-wired-gamepad.webp",
+      "imagen": "/images/videojuegos/miadore-retro-n-64-bit-n64-controller-wired-gamepad.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Mando con cable",
@@ -3483,10 +3636,11 @@
     {
       "id": 189,
       "nombre": "Control PS5 DualSense",
+      "marca": "Sony",
       "categoria": "videojuegos",
       "precio": 65,
       "precioOriginal": 70,
-      "imagen": "../assets/images/videojuegos/control-ps5.webp",
+      "imagen": "/images/videojuegos/control-ps5.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Control inalámbrico",
@@ -3499,10 +3653,11 @@
     {
       "id": 190,
       "nombre": "Control DualShock 4",
+      "marca": "Sony",
       "categoria": "videojuegos",
       "precio": 55,
       "precioOriginal": 60,
-      "imagen": "../assets/images/videojuegos/control-de-ps4.webp",
+      "imagen": "/images/videojuegos/control-de-ps4.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Control inalámbrico",
@@ -3515,10 +3670,11 @@
     {
       "id": 191,
       "nombre": "Marvel's Spider-Man Miles Morales PS4",
+      "marca": "Sony",
       "categoria": "videojuegos",
       "precio": 35,
       "precioOriginal": 40,
-      "imagen": "../assets/images/videojuegos/marvel-s-spider-man-miles-morales.webp",
+      "imagen": "/images/videojuegos/marvel-s-spider-man-miles-morales.webp",
       "imagenes": {},
       "especificaciones": {
         "Plataforma": "PlayStation 4",
@@ -3530,10 +3686,11 @@
     {
       "id": 192,
       "nombre": "Control Xbox One Fat 500GB",
+      "marca": "Microsoft",
       "categoria": "videojuegos",
       "precio": 230,
       "precioOriginal": 250,
-      "imagen": "../assets/images/videojuegos/xbox-one-fat-500gb-completo-frete-gratis-leia-toda.webp",
+      "imagen": "/images/videojuegos/xbox-one-fat-500gb-completo-frete-gratis-leia-toda.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Consola de videojuegos",
@@ -3545,10 +3702,11 @@
     {
       "id": 193,
       "nombre": "Mortal Kombat X",
+      "marca": null,
       "categoria": "videojuegos",
       "precio": 45,
       "precioOriginal": 50,
-      "imagen": "../assets/images/videojuegos/mortal-kombat-x.webp",
+      "imagen": "/images/videojuegos/mortal-kombat-x.webp",
       "imagenes": {},
       "especificaciones": {
         "Plataforma": "Xbox One",
@@ -3560,10 +3718,11 @@
     {
       "id": 194,
       "nombre": "PlayStation 2 (PS2)",
+      "marca": "Sony",
       "categoria": "videojuegos",
       "precio": 85,
       "precioOriginal": 100,
-      "imagen": "../assets/images/videojuegos/playstation-2-ps2.webp",
+      "imagen": "/images/videojuegos/playstation-2-ps2.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Consola de videojuegos",
@@ -3575,10 +3734,11 @@
     {
       "id": 195,
       "nombre": "Nintendo Switch (Neon Red/Neon Blue)",
+      "marca": "Nintendo",
       "categoria": "videojuegos",
       "precio": 280,
       "precioOriginal": 300,
-      "imagen": "../assets/images/videojuegos/nintendo-switch-neon-red-neon-blue.webp",
+      "imagen": "/images/videojuegos/nintendo-switch-neon-red-neon-blue.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Consola híbrida",
@@ -3590,10 +3750,11 @@
     {
       "id": 196,
       "nombre": "PlayStation 3",
+      "marca": "Sony",
       "categoria": "videojuegos",
       "precio": 120,
       "precioOriginal": 150,
-      "imagen": "../assets/images/videojuegos/sony-ps3.webp",
+      "imagen": "/images/videojuegos/sony-ps3.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Consola de videojuegos",
@@ -3605,10 +3766,11 @@
     {
       "id": 197,
       "nombre": "Viernes 13 (PS5)",
+      "marca": "Sony",
       "categoria": "videojuegos",
       "precio": 56,
       "precioOriginal": 70,
-      "imagen": "../assets/images/videojuegos/viernes-13.webp",
+      "imagen": "/images/videojuegos/viernes-13.webp",
       "imagenes": {},
       "especificaciones": {
         "Plataforma": "PlayStation 5",
@@ -3620,10 +3782,11 @@
     {
       "id": 198,
       "nombre": "Xbox Series S",
+      "marca": "Microsoft",
       "categoria": "videojuegos",
       "precio": 255,
       "precioOriginal": 300,
-      "imagen": "../assets/images/videojuegos/xbox-series-s.webp",
+      "imagen": "/images/videojuegos/xbox-series-s.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Consola de videojuegos",
@@ -3635,10 +3798,11 @@
     {
       "id": 199,
       "nombre": "PS5",
+      "marca": "Sony",
       "categoria": "videojuegos",
       "precio": 630,
       "precioOriginal": 700,
-      "imagen": "../assets/images/videojuegos/playstation-5-console.webp",
+      "imagen": "/images/videojuegos/playstation-5-console.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Consola de videojuegos",
@@ -3650,10 +3814,11 @@
     {
       "id": 200,
       "nombre": "ASUS TUF GAMING A15",
+      "marca": "ASUS",
       "categoria": "laptops",
       "precio": 760,
       "precioOriginal": 950,
-      "imagen": "../assets/images/laptops/asus-a15.webp",
+      "imagen": "/images/laptops/asus-a15.webp",
       "imagenes": {},
       "especificaciones": {
         "CPU": "AMD Ryzen 7 8845HS / Ryzen 9 8945H",
@@ -3671,10 +3836,11 @@
     {
       "id": 201,
       "nombre": "Lenovo ThinkPad X13 Yoga Gen 4",
+      "marca": "Lenovo",
       "categoria": "laptops",
       "precio": 748,
       "precioOriginal": 880,
-      "imagen": "../assets/images/laptops/4gen.webp",
+      "imagen": "/images/laptops/4gen.webp",
       "imagenes": {},
       "especificaciones": {
         "CPU": "Intel Core Ultra 5 125U / Core Ultra 7 155U",
@@ -3692,10 +3858,11 @@
     {
       "id": 202,
       "nombre": "Alienware x16 R2",
+      "marca": "Dell",
       "categoria": "laptops",
       "precio": 1148,
       "precioOriginal": 1400,
-      "imagen": "../assets/images/laptops/16x.webp",
+      "imagen": "/images/laptops/16x.webp",
       "imagenes": {},
       "especificaciones": {
         "CPU": "Intel Core Ultra 7 155H / Core Ultra 9 185H",
@@ -3713,10 +3880,11 @@
     {
       "id": 203,
       "nombre": "Lenovo Legion 5 15",
+      "marca": "Lenovo",
       "categoria": "laptops",
       "precio": 975,
       "precioOriginal": 1250,
-      "imagen": "../assets/images/laptops/lenovo-legion-5-15-gaming-laptop.webp",
+      "imagen": "/images/laptops/lenovo-legion-5-15-gaming-laptop.webp",
       "imagenes": {},
       "especificaciones": {
         "CPU": "AMD Ryzen 7 8845H / Intel Core i7-14650HX",
@@ -3734,10 +3902,11 @@
     {
       "id": 204,
       "nombre": "Acer Nitro V 15",
+      "marca": "Acer",
       "categoria": "laptops",
       "precio": 880,
       "precioOriginal": 1100,
-      "imagen": "../assets/images/laptops/notebook-acer-gamer-nitro-v15-anv15-51-7837.webp",
+      "imagen": "/images/laptops/notebook-acer-gamer-nitro-v15-anv15-51-7837.webp",
       "imagenes": {},
       "especificaciones": {
         "CPU": "Intel Core i5-13420H / Core i7-13620H",
@@ -3755,10 +3924,11 @@
     {
       "id": 205,
       "nombre": "MSI Titan 18 HX",
+      "marca": "MSI",
       "categoria": "laptops",
       "precio": 1120.5,
       "precioOriginal": 1350,
-      "imagen": "../assets/images/laptops/msi-titan-18-hx-ai-a2xwjg-614us-gaming-laptop.webp",
+      "imagen": "/images/laptops/msi-titan-18-hx-ai-a2xwjg-614us-gaming-laptop.webp",
       "imagenes": {},
       "especificaciones": {
         "CPU": "Intel Core i9-14900HX",
@@ -3776,10 +3946,11 @@
     {
       "id": 206,
       "nombre": "Alienware M18 R2",
+      "marca": "Dell",
       "categoria": "laptops",
       "precio": 850.5,
       "precioOriginal": 1050,
-      "imagen": "../assets/images/laptops/alienware-m18-r2-gaming-laptop.webp",
+      "imagen": "/images/laptops/alienware-m18-r2-gaming-laptop.webp",
       "imagenes": {},
       "especificaciones": {
         "CPU": "Intel Core i7-14650HX / Core i9-14900HX",
@@ -3797,10 +3968,11 @@
     {
       "id": 207,
       "nombre": "ACEMAGIC AX15 Laptop",
+      "marca": "ACEMAGIC",
       "categoria": "laptops",
       "precio": 616.2,
       "precioOriginal": 780,
-      "imagen": "../assets/images/laptops/limited-time-deal-acemagic-laptop-computer-16gb.webp",
+      "imagen": "/images/laptops/limited-time-deal-acemagic-laptop-computer-16gb.webp",
       "imagenes": {},
       "especificaciones": {
         "CPU": "Intel Alder Lake N95 (4 núcleos)",
@@ -3818,10 +3990,11 @@
     {
       "id": 208,
       "nombre": "Lenovo LOQ 15",
+      "marca": "Lenovo",
       "categoria": "laptops",
       "precio": 840,
       "precioOriginal": 1000,
-      "imagen": "../assets/images/laptops/latest-lenovo-loq-15irh8-gaming-laptop-gives-you-a.webp",
+      "imagen": "/images/laptops/latest-lenovo-loq-15irh8-gaming-laptop-gives-you-a.webp",
       "imagenes": {},
       "especificaciones": {
         "CPU": "Intel Core i5-13450HX / AMD Ryzen 7 7840HS",
@@ -3839,10 +4012,11 @@
     {
       "id": 209,
       "nombre": "MSI Vector 16 HX",
+      "marca": "MSI",
       "categoria": "laptops",
       "precio": 1020,
       "precioOriginal": 1200,
-      "imagen": "../assets/images/laptops/msi-vector-16-hx.webp",
+      "imagen": "/images/laptops/msi-vector-16-hx.webp",
       "imagenes": {},
       "especificaciones": {
         "CPU": "Intel Core i7-14700HX / Core i9-14900HX",
@@ -3860,10 +4034,11 @@
     {
       "id": 210,
       "nombre": "MSI Vector 17 HX",
+      "marca": "MSI",
       "categoria": "laptops",
       "precio": 1290,
       "precioOriginal": 1500,
-      "imagen": "../assets/images/laptops/laptop-mit-18-qwuxga-display-intel-core.webp",
+      "imagen": "/images/laptops/laptop-mit-18-qwuxga-display-intel-core.webp",
       "imagenes": {},
       "especificaciones": {
         "CPU": "Intel Core i9-14900HX",
@@ -3881,10 +4056,11 @@
     {
       "id": 211,
       "nombre": "MSI Raider GE78 HX",
+      "marca": "MSI",
       "categoria": "laptops",
       "precio": 1740,
       "precioOriginal": 2000,
-      "imagen": "../assets/images/laptops/now-is-the-time-to-score-the-hottest-holiday-deals.webp",
+      "imagen": "/images/laptops/now-is-the-time-to-score-the-hottest-holiday-deals.webp",
       "imagenes": {},
       "especificaciones": {
         "CPU": "Intel Core i9-14900HX",
@@ -3902,10 +4078,11 @@
     {
       "id": 212,
       "nombre": "HP Omen Transcend 14",
+      "marca": "HP",
       "categoria": "laptops",
       "precio": 1760,
       "precioOriginal": 2200,
-      "imagen": "../assets/images/laptops/tracend-14.webp",
+      "imagen": "/images/laptops/tracend-14.webp",
       "imagenes": {},
       "especificaciones": {
         "CPU": "Intel Core Ultra 7 155H / Core Ultra 9 185H",
@@ -3923,10 +4100,11 @@
     {
       "id": 213,
       "nombre": "MSI Modern 14",
+      "marca": "MSI",
       "categoria": "laptops",
       "precio": 1530,
       "precioOriginal": 1800,
-      "imagen": "../assets/images/laptops/latest-amd-ryzen-5-7430u-processors-is-here-the.webp",
+      "imagen": "/images/laptops/latest-amd-ryzen-5-7430u-processors-is-here-the.webp",
       "imagenes": {},
       "especificaciones": {
         "CPU": "Intel Core i7-1355U / AMD Ryzen 7 7730U",
@@ -3944,10 +4122,11 @@
     {
       "id": 214,
       "nombre": "ROG Strix G18",
+      "marca": "ASUS",
       "categoria": "laptops",
       "precio": 1312,
       "precioOriginal": 1600,
-      "imagen": "../assets/images/laptops/rog-18.webp",
+      "imagen": "/images/laptops/rog-18.webp",
       "imagenes": {},
       "especificaciones": {
         "CPU": "Intel Core i9-14900HX",
@@ -3965,10 +4144,11 @@
     {
       "id": 215,
       "nombre": "SAMSUNG UHD 4K",
+      "marca": "Samsung",
       "categoria": "video-tv",
       "precio": 800.99,
       "precioOriginal": 900,
-      "imagen": "../assets/images/tv/img-2025-08-12-a-las-19-31-49-453e839d.webp",
+      "imagen": "/images/tv/img-2025-08-12-a-las-19-31-49-453e839d.webp",
       "imagenes": {},
       "especificaciones": {
         "Resolución UHD 4K": "Ofrece imágenes nítidas y detalladas con cuatro veces más píxeles que un televisor Full HD.",
@@ -3985,10 +4165,11 @@
     {
       "id": 216,
       "nombre": "DYNAMIC CRYSTAN COLUR",
+      "marca": null,
       "categoria": "video-tv",
       "precio": 750,
       "precioOriginal": 800,
-      "imagen": "../assets/images/tv/img-20250723-wa0004.webp",
+      "imagen": "/images/tv/img-20250723-wa0004.webp",
       "imagenes": {},
       "especificaciones": {
         "Resolución UHD 4K": "Imágenes más nítidas y realistas con cuatro veces más detalle que un televisor Full HD.",
@@ -4005,10 +4186,11 @@
     {
       "id": 217,
       "nombre": "SAMSUNG UHP",
+      "marca": "Samsung",
       "categoria": "video-tv",
       "precio": 330,
       "precioOriginal": 450,
-      "imagen": "../assets/images/tv/img-20250723-wa0005.webp",
+      "imagen": "/images/tv/img-20250723-wa0005.webp",
       "imagenes": {},
       "especificaciones": {
         "Resolución Full HD+": "Ofrece imágenes claras y detalladas con gran definición.",
@@ -4025,10 +4207,11 @@
     {
       "id": 218,
       "nombre": "LG UHP",
+      "marca": "LG",
       "categoria": "video-tv",
       "precio": 450,
       "precioOriginal": 500,
-      "imagen": "../assets/images/tv/img-20250812-wa0064.webp",
+      "imagen": "/images/tv/img-20250812-wa0064.webp",
       "imagenes": {},
       "especificaciones": {
         "Resolución UHD 4K": "Imágenes de alta definición con colores vivos y gran nivel de detalle.",
@@ -4045,10 +4228,11 @@
     {
       "id": 219,
       "nombre": "SONY",
+      "marca": "Sony",
       "categoria": "video-tv",
       "precio": 375,
       "precioOriginal": 400,
-      "imagen": "../assets/images/tv/img-20250812-wa0065.webp",
+      "imagen": "/images/tv/img-20250812-wa0065.webp",
       "imagenes": {},
       "especificaciones": {
         "Resolución Full HD": "Ofrece imágenes claras y precisas con gran nivel de detalle.",
@@ -4065,10 +4249,11 @@
     {
       "id": 220,
       "nombre": "LG SMART TV",
+      "marca": "LG",
       "categoria": "video-tv",
       "precio": 430.5,
       "precioOriginal": 456,
-      "imagen": "../assets/images/tv/img-20250812-wa0067.webp",
+      "imagen": "/images/tv/img-20250812-wa0067.webp",
       "imagenes": {},
       "especificaciones": {
         "Resolución UHD 4K": "Imágenes con mayor nitidez y cuatro veces más detalle que un televisor Full HD.",
@@ -4085,10 +4270,11 @@
     {
       "id": 221,
       "nombre": "NOC-ROKU TV",
+      "marca": "Roku",
       "categoria": "video-tv",
       "precio": 679.5,
       "precioOriginal": 700,
-      "imagen": "../assets/images/tv/img-20250812-wa0069.webp",
+      "imagen": "/images/tv/img-20250812-wa0069.webp",
       "imagenes": {},
       "especificaciones": {
         "Resolución Full HD": "Ofrece imágenes claras y definidas para todo tipo de contenido.",
@@ -4103,10 +4289,11 @@
     {
       "id": 222,
       "nombre": "HISENSE TV",
+      "marca": "Hisense",
       "categoria": "video-tv",
       "precio": 995,
       "precioOriginal": 1000,
-      "imagen": "../assets/images/tv/img-20250812-wa0086.webp",
+      "imagen": "/images/tv/img-20250812-wa0086.webp",
       "imagenes": {},
       "especificaciones": {
         "Resolución UHD 4K": "Imágenes nítidas y realistas con cuatro veces más detalle que el Full HD.",
@@ -4122,10 +4309,11 @@
     {
       "id": 223,
       "nombre": "TD SYSTEMS TV",
+      "marca": null,
       "categoria": "video-tv",
       "precio": 259.5,
       "precioOriginal": 300,
-      "imagen": "../assets/images/tv/img-20250812-wa0087.webp",
+      "imagen": "/images/tv/img-20250812-wa0087.webp",
       "imagenes": {},
       "especificaciones": {
         "Resolución HD Ready": "Ideal para habitaciones pequeñas y uso básico.",
@@ -4140,10 +4328,11 @@
     {
       "id": 224,
       "nombre": "TCL TV",
+      "marca": "TCL",
       "categoria": "video-tv",
       "precio": 600,
       "precioOriginal": 680,
-      "imagen": "../assets/images/tv/img-20250812-wa0088.webp",
+      "imagen": "/images/tv/img-20250812-wa0088.webp",
       "imagenes": {},
       "especificaciones": {
         "UHD 4K": "Imágenes claras y detalladas para una experiencia inmersiva.",
@@ -4158,10 +4347,11 @@
     {
       "id": 225,
       "nombre": "SAMSUNG TV PLUS",
+      "marca": "Samsung",
       "categoria": "video-tv",
       "precio": 800,
       "precioOriginal": 950,
-      "imagen": "../assets/images/tv/img-20250812-wa0089.webp",
+      "imagen": "/images/tv/img-20250812-wa0089.webp",
       "imagenes": {},
       "especificaciones": {
         "Resolución UHD 4K": "Claridad excepcional en cada escena.",
@@ -4176,10 +4366,11 @@
     {
       "id": 226,
       "nombre": "TUTU TV",
+      "marca": null,
       "categoria": "video-tv",
       "precio": 680,
       "precioOriginal": 700,
-      "imagen": "../assets/images/tv/img-20250812-wa0090.webp",
+      "imagen": "/images/tv/img-20250812-wa0090.webp",
       "imagenes": {},
       "especificaciones": {
         "Resolución Full HD": "Imágenes claras y brillantes en todo tipo de contenido.",
@@ -4193,10 +4384,11 @@
     {
       "id": 227,
       "nombre": "SAMSUNG TV",
+      "marca": "Samsung",
       "categoria": "video-tv",
       "precio": 622,
       "precioOriginal": 673,
-      "imagen": "../assets/images/tv/samsung-2020.webp",
+      "imagen": "/images/tv/samsung-2020.webp",
       "imagenes": {},
       "especificaciones": {
         "Resolución UHD 4K": "Cuatro veces más detalle que el Full HD.",
@@ -4210,10 +4402,11 @@
     {
       "id": 228,
       "nombre": "SAMSUNG TV 4K",
+      "marca": "Samsung",
       "categoria": "video-tv",
       "precio": 480,
       "precioOriginal": 500,
-      "imagen": "../assets/images/tv/samsung-4k-uhd.webp",
+      "imagen": "/images/tv/samsung-4k-uhd.webp",
       "imagenes": {},
       "especificaciones": {
         "Resolución UHD 4K": "Imágenes más detalladas y realistas.",
@@ -4227,10 +4420,11 @@
     {
       "id": 229,
       "nombre": "SAMSUNG SMART TV",
+      "marca": "Samsung",
       "categoria": "video-tv",
       "precio": 550,
       "precioOriginal": 600,
-      "imagen": "../assets/images/tv/samsung-uhd.webp",
+      "imagen": "/images/tv/samsung-uhd.webp",
       "imagenes": {},
       "especificaciones": {
         "Resolución UHD 4K": "Imágenes más realistas y definidas.",
@@ -4245,10 +4439,11 @@
     {
       "id": 230,
       "nombre": "Convertidor de AV (RCA) a HDMI",
+      "marca": null,
       "categoria": "accesorios-tv",
       "precio": 12,
       "precioOriginal": 20,
-      "imagen": "../assets/images/accesorios-tv/img-20250819-wa0019.webp",
+      "imagen": "/images/accesorios-tv/img-20250819-wa0019.webp",
       "imagenes": {},
       "especificaciones": {
         "0": "Convierte señal de audio y video analógico (RCA) a digital HDMI.",
@@ -4264,10 +4459,11 @@
     {
       "id": 231,
       "nombre": "Klip Xtreme, modelo KPM-875",
+      "marca": "Klip Xtreme",
       "categoria": "accesorios-tv",
       "precio": 30,
       "precioOriginal": 39,
-      "imagen": "../assets/images/accesorios-tv/img-20250819-wa0020.webp",
+      "imagen": "/images/accesorios-tv/img-20250819-wa0020.webp",
       "imagenes": {},
       "especificaciones": {
         "0": "Soporte de pared para pantallas LED, LCD y plasma.",
@@ -4283,10 +4479,11 @@
     {
       "id": 232,
       "nombre": "LG Magic Remote",
+      "marca": "LG",
       "categoria": "accesorios-tv",
       "precio": 84,
       "precioOriginal": 95,
-      "imagen": "../assets/images/accesorios-tv/img-20250819-wa0021.webp",
+      "imagen": "/images/accesorios-tv/img-20250819-wa0021.webp",
       "imagenes": {},
       "especificaciones": {
         "0": "Control remoto inteligente compatible con televisores LG Smart TV.",
@@ -4302,10 +4499,11 @@
     {
       "id": 233,
       "nombre": "Convertidor de RCA a HDMI",
+      "marca": null,
       "categoria": "accesorios-tv",
       "precio": 13,
       "precioOriginal": 18,
-      "imagen": "../assets/images/accesorios-tv/img-20250819-wa0022.webp",
+      "imagen": "/images/accesorios-tv/img-20250819-wa0022.webp",
       "imagenes": {},
       "especificaciones": {
         "0": "Convierte señal de RCA (compuesto) a HDMI para televisores modernos.",
@@ -4318,10 +4516,11 @@
     {
       "id": 234,
       "nombre": "Cable HDMI 4k PowerBear",
+      "marca": null,
       "categoria": "accesorios-tv",
       "precio": 8,
       "precioOriginal": 10,
-      "imagen": "../assets/images/accesorios-tv/img-20250819-wa0023.webp",
+      "imagen": "/images/accesorios-tv/img-20250819-wa0023.webp",
       "imagenes": {},
       "especificaciones": {
         "0": "Soporta resolución 4K UHD a 60Hz.",
@@ -4334,10 +4533,11 @@
     {
       "id": 235,
       "nombre": "Soporte de pared para TV",
+      "marca": null,
       "categoria": "accesorios-tv",
       "precio": 33.5,
       "precioOriginal": 40,
-      "imagen": "../assets/images/accesorios-tv/img-20250819-wa0024.webp",
+      "imagen": "/images/accesorios-tv/img-20250819-wa0024.webp",
       "imagenes": {},
       "especificaciones": {
         "0": "Compatible con la mayoría de televisores de 32\" a 65\".",
@@ -4350,10 +4550,11 @@
     {
       "id": 236,
       "nombre": "Soporte de pared TV de 32 pulgadas",
+      "marca": null,
       "categoria": "accesorios-tv",
       "precio": 29.5,
       "precioOriginal": 40,
-      "imagen": "../assets/images/accesorios-tv/img-20250819-wa0025.webp",
+      "imagen": "/images/accesorios-tv/img-20250819-wa0025.webp",
       "imagenes": {},
       "especificaciones": {
         "0": "Diseñado específicamente para TVs de 32 pulgadas.",
@@ -4366,10 +4567,11 @@
     {
       "id": 237,
       "nombre": "Cable AV (Audios/videos)",
+      "marca": null,
       "categoria": "accesorios-tv",
       "precio": 18,
       "precioOriginal": 25,
-      "imagen": "../assets/images/accesorios-tv/img-20250819-wa0026.webp",
+      "imagen": "/images/accesorios-tv/img-20250819-wa0026.webp",
       "imagenes": {},
       "especificaciones": {
         "0": "Transmite audio y video desde dispositivos antiguos a televisores modernos.",
@@ -4382,10 +4584,11 @@
     {
       "id": 238,
       "nombre": "Control remoto PIX 6428",
+      "marca": null,
       "categoria": "accesorios-tv",
       "precio": 27.5,
       "precioOriginal": 30,
-      "imagen": "../assets/images/accesorios-tv/img-20250819-wa0027.webp",
+      "imagen": "/images/accesorios-tv/img-20250819-wa0027.webp",
       "imagenes": {},
       "especificaciones": {
         "0": "Compatible con decodificadores PIX 6428.",
@@ -4398,10 +4601,11 @@
     {
       "id": 239,
       "nombre": "Adaptador de HDMI MinI",
+      "marca": null,
       "categoria": "accesorios-tv",
       "precio": 7,
       "precioOriginal": 10,
-      "imagen": "../assets/images/accesorios-tv/img-20250819-wa0028.webp",
+      "imagen": "/images/accesorios-tv/img-20250819-wa0028.webp",
       "imagenes": {},
       "especificaciones": {
         "0": "Adaptador HDMI Mini de alta velocidad compatible con la mayoría de dispositivos electrónicos.",
@@ -4417,10 +4621,11 @@
     {
       "id": 240,
       "nombre": "Amazon fire TV Stick Lite",
+      "marca": "Amazon",
       "categoria": "accesorios-tv",
       "precio": 39,
       "precioOriginal": 55,
-      "imagen": "../assets/images/accesorios-tv/img-20250819-wa0029.webp",
+      "imagen": "/images/accesorios-tv/img-20250819-wa0029.webp",
       "imagenes": {},
       "especificaciones": {
         "0": "Acceso a más de 500,000 películas y series de Prime Video, Netflix, Disney+ y más.",
@@ -4436,10 +4641,11 @@
     {
       "id": 241,
       "nombre": "Soporte de TV de 26 a 55 pulgadas",
+      "marca": null,
       "categoria": "accesorios-tv",
       "precio": 20,
       "precioOriginal": 28,
-      "imagen": "../assets/images/accesorios-tv/img-20250819-wa0033.webp",
+      "imagen": "/images/accesorios-tv/img-20250819-wa0033.webp",
       "imagenes": {},
       "especificaciones": {
         "0": "Compatible con televisores de 26a 55pulgadas.",
@@ -4455,10 +4661,11 @@
     {
       "id": 242,
       "nombre": "Mando a distancia",
+      "marca": null,
       "categoria": "accesorios-tv",
       "precio": 9,
       "precioOriginal": 13,
-      "imagen": "../assets/images/accesorios-tv/img-20250819-wa0034.webp",
+      "imagen": "/images/accesorios-tv/img-20250819-wa0034.webp",
       "imagenes": {},
       "especificaciones": {
         "0": "Compatible con televisores y dispositivos multimedia de varias marcas.",
@@ -4474,10 +4681,11 @@
     {
       "id": 243,
       "nombre": "Soporte de TV de 37 a 70 Pulgadas",
+      "marca": null,
       "categoria": "accesorios-tv",
       "precio": 19,
       "precioOriginal": 24,
-      "imagen": "../assets/images/accesorios-tv/img-20250819-wa0036.webp",
+      "imagen": "/images/accesorios-tv/img-20250819-wa0036.webp",
       "imagenes": {},
       "especificaciones": {
         "0": "Acceso a más de 500,000 películas y series de Prime Video, Netflix, Disney+ y más.",
@@ -4493,10 +4701,11 @@
     {
       "id": 244,
       "nombre": "Control Remoto LG SMART TV",
+      "marca": "LG",
       "categoria": "accesorios-tv",
       "precio": 10,
       "precioOriginal": 15,
-      "imagen": "../assets/images/accesorios-tv/img-20250819-wa0037.webp",
+      "imagen": "/images/accesorios-tv/img-20250819-wa0037.webp",
       "imagenes": {},
       "especificaciones": {
         "0": "Compatible con televisores LG Smart TV de varias series.",
@@ -4512,10 +4721,11 @@
     {
       "id": 245,
       "nombre": "Logitech M185 Wireless Mouse (Azul)",
+      "marca": "Logitech",
       "categoria": "mouses",
       "precio": 13.95,
       "precioOriginal": 15.5,
-      "imagen": "../assets/images/mouses/m185.webp",
+      "imagen": "/images/mouses/m185.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Mouse óptico inalámbrico",
@@ -4527,10 +4737,11 @@
     {
       "id": 246,
       "nombre": "Microsoft Mobile Mouse 1850 (Negro)",
+      "marca": "Microsoft",
       "categoria": "mouses",
       "precio": 18.39,
       "precioOriginal": 22.99,
-      "imagen": "../assets/images/mouses/s1850.webp",
+      "imagen": "/images/mouses/s1850.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Mouse inalámbrico de viaje",
@@ -4542,10 +4753,11 @@
     {
       "id": 247,
       "nombre": "HP Wireless Mouse 200 (Azul)",
+      "marca": "HP",
       "categoria": "mouses",
       "precio": 14.25,
       "precioOriginal": 19,
-      "imagen": "../assets/images/mouses/hp-200.webp",
+      "imagen": "/images/mouses/hp-200.webp",
       "imagenes": {},
       "especificaciones": {
         "Sensor": "Sensor óptico de 1000 ppp",
@@ -4557,10 +4769,11 @@
     {
       "id": 248,
       "nombre": "Dell Optical Mouse MS116 (Gris)",
+      "marca": "Dell",
       "categoria": "mouses",
       "precio": 24.22,
       "precioOriginal": 28.5,
-      "imagen": "../assets/images/mouses/ms116.webp",
+      "imagen": "/images/mouses/ms116.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Mouse óptico con cable",
@@ -4572,10 +4785,11 @@
     {
       "id": 249,
       "nombre": "Logitech Pebble M350 (Rojo)",
+      "marca": "Logitech",
       "categoria": "mouses",
       "precio": 10.49,
       "precioOriginal": 14.99,
-      "imagen": "../assets/images/mouses/350.webp",
+      "imagen": "/images/mouses/350.webp",
       "imagenes": {},
       "especificaciones": {
         "Diseño": "Forma delgada, portátil y moderna",
@@ -4587,10 +4801,11 @@
     {
       "id": 250,
       "nombre": "Microsoft Sculpt Comfort Mouse",
+      "marca": "Microsoft",
       "categoria": "mouses",
       "precio": 31.5,
       "precioOriginal": 35,
-      "imagen": "../assets/images/mouses/descargar-1.webp",
+      "imagen": "/images/mouses/descargar-1.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Mouse ergonómico",
@@ -4602,10 +4817,11 @@
     {
       "id": 251,
       "nombre": "Logitech MX Master 3S (Mouse)",
+      "marca": "Logitech",
       "categoria": "mouses",
       "precio": 99,
       "precioOriginal": 129,
-      "imagen": "../assets/images/exclusivo/logitechblanco.webp",
+      "imagen": "/images/exclusivo/logitechblanco.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Mouse avanzado",
@@ -4617,10 +4833,11 @@
     {
       "id": 252,
       "nombre": "HP Comfort Grip Wireless Mouse",
+      "marca": "HP",
       "categoria": "mouses",
       "precio": 33.75,
       "precioOriginal": 45,
-      "imagen": "../assets/images/mouses/confor-micro.webp",
+      "imagen": "/images/mouses/confor-micro.webp",
       "imagenes": {},
       "especificaciones": {
         "Diseño": "Agarre lateral de goma contorneado",
@@ -4632,10 +4849,11 @@
     {
       "id": 253,
       "nombre": "Logitech Ergo M575 Trackball",
+      "marca": "Logitech",
       "categoria": "mouses",
       "precio": 26.77,
       "precioOriginal": 31.5,
-      "imagen": "../assets/images/mouses/logi111.webp",
+      "imagen": "/images/mouses/logi111.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Trackball ergonómico",
@@ -4647,10 +4865,11 @@
     {
       "id": 254,
       "nombre": "Dell KB216 Wired Keyboard (Negro)",
+      "marca": "Dell",
       "categoria": "mouses",
       "precio": 20.3,
       "precioOriginal": 29,
-      "imagen": "../assets/images/mouses/kb212.webp",
+      "imagen": "/images/mouses/kb212.webp",
       "imagenes": {},
       "especificaciones": {
         "⌨️ Tipo": "Teclado de membrana con cable",
@@ -4662,10 +4881,11 @@
     {
       "id": 255,
       "nombre": "Logitech K380 Multi-Device Keyboard",
+      "marca": "Logitech",
       "categoria": "mouses",
       "precio": 37.8,
       "precioOriginal": 42,
-      "imagen": "../assets/images/mouses/k380.webp",
+      "imagen": "/images/mouses/k380.webp",
       "imagenes": {},
       "especificaciones": {
         "⌨️ Conectividad": "Bluetooth (se conecta hasta 3 dispositivos)",
@@ -4677,10 +4897,11 @@
     {
       "id": 256,
       "nombre": "Microsoft Ergonomic Keyboard",
+      "marca": "Microsoft",
       "categoria": "mouses",
       "precio": 60,
       "precioOriginal": 75,
-      "imagen": "../assets/images/mouses/microsoft-natural-ergonomic.webp",
+      "imagen": "/images/mouses/microsoft-natural-ergonomic.webp",
       "imagenes": {},
       "especificaciones": {
         "⌨️ Tipo": "Teclado ergonómico dividido",
@@ -4692,10 +4913,11 @@
     {
       "id": 257,
       "nombre": "HP K1500 USB Keyboard",
+      "marca": "HP",
       "categoria": "mouses",
       "precio": 41.25,
       "precioOriginal": 55,
-      "imagen": "../assets/images/mouses/k1500.webp",
+      "imagen": "/images/mouses/k1500.webp",
       "imagenes": {},
       "especificaciones": {
         "⌨️ Tipo": "Teclado estándar de escritorio",
@@ -4707,10 +4929,11 @@
     {
       "id": 258,
       "nombre": "Logitech K400 Plus Touch Keyboard",
+      "marca": "Logitech",
       "categoria": "mouses",
       "precio": 33.99,
       "precioOriginal": 39.99,
-      "imagen": "../assets/images/mouses/k400.webp",
+      "imagen": "/images/mouses/k400.webp",
       "imagenes": {},
       "especificaciones": {
         "⌨️ Integración": "Touchpad integrado (ideal para Smart TV)",
@@ -4722,10 +4945,11 @@
     {
       "id": 259,
       "nombre": "Dell Premier Wireless Keyboard (Morado)",
+      "marca": "Dell",
       "categoria": "mouses",
       "precio": 16.8,
       "precioOriginal": 24,
-      "imagen": "../assets/images/mouses/kb9000.webp",
+      "imagen": "/images/mouses/kb9000.webp",
       "imagenes": {},
       "especificaciones": {
         "⌨️ Tipo": "Teclado de bajo perfil inalámbrico",
@@ -4737,10 +4961,11 @@
     {
       "id": 260,
       "nombre": "Microsoft All-in-One Media Keyboard",
+      "marca": "Microsoft",
       "categoria": "mouses",
       "precio": 14.4,
       "precioOriginal": 18,
-      "imagen": "../assets/images/mouses/one-media.webp",
+      "imagen": "/images/mouses/one-media.webp",
       "imagenes": {},
       "especificaciones": {
         "⌨️ Integración": "Trackpad multitáctil integrado",
@@ -4752,10 +4977,11 @@
     {
       "id": 261,
       "nombre": "Samsung T7 Portable SSD 500GB (USB 3.2)",
+      "marca": "Samsung",
       "categoria": "almacenamiento",
       "precio": 76.49,
       "precioOriginal": 89.99,
-      "imagen": "../assets/images/almacenamiento/portable-ssd-t7-1-tb-usb-3-2-gen-2-gray.webp",
+      "imagen": "/images/almacenamiento/portable-ssd-t7-1-tb-usb-3-2-gen-2-gray.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "SSD Externo Portátil",
@@ -4767,10 +4993,11 @@
     {
       "id": 262,
       "nombre": "SanDisk Extreme Portable SSD 1TB (V2)",
+      "marca": "SanDisk",
       "categoria": "almacenamiento",
       "precio": 116,
       "precioOriginal": 145,
-      "imagen": "../assets/images/almacenamiento/sandisk-1tb-extreme-portable-ssd-v2.webp",
+      "imagen": "/images/almacenamiento/sandisk-1tb-extreme-portable-ssd-v2.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "SSD Externo Rugerizado",
@@ -4782,10 +5009,11 @@
     {
       "id": 263,
       "nombre": "Western Digital My Passport 5TB (Portable HDD)",
+      "marca": "Western Digital",
       "categoria": "almacenamiento",
       "precio": 135,
       "precioOriginal": 150,
-      "imagen": "../assets/images/almacenamiento/western-digital-4tb-wd-my-passport-ultra-for-mac-usb-c-and.webp",
+      "imagen": "/images/almacenamiento/western-digital-4tb-wd-my-passport-ultra-for-mac-usb-c-and.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Disco Duro Externo (HDD)",
@@ -4797,10 +5025,11 @@
     {
       "id": 264,
       "nombre": "Crucial X8 Portable SSD 1TB (USB 3.2 Gen2)",
+      "marca": "Crucial",
       "categoria": "almacenamiento",
       "precio": 86.25,
       "precioOriginal": 115,
-      "imagen": "../assets/images/almacenamiento/crucial-x8-1tb-usb-3-2-gen-2-portable-ssd-review.webp",
+      "imagen": "/images/almacenamiento/crucial-x8-1tb-usb-3-2-gen-2-portable-ssd-review.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "SSD Externo",
@@ -4812,10 +5041,11 @@
     {
       "id": 265,
       "nombre": "Kingston DataTraveler Exodia USB 3.2 64GB",
+      "marca": "Kingston",
       "categoria": "almacenamiento",
       "precio": 13.99,
       "precioOriginal": 19.99,
-      "imagen": "../assets/images/almacenamiento/kingston-datatraveler-exodia-m-usb-flash-drive-64gb-usb-3-2.webp",
+      "imagen": "/images/almacenamiento/kingston-datatraveler-exodia-m-usb-flash-drive-64gb-usb-3-2.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Memoria Flash USB",
@@ -4827,10 +5057,11 @@
     {
       "id": 266,
       "nombre": "Seagate Expansion Portable HDD 4TB (USB 3.0)",
+      "marca": "Seagate",
       "categoria": "almacenamiento",
       "precio": 107.91,
       "precioOriginal": 119.9,
-      "imagen": "../assets/images/almacenamiento/seagate-expansion-4tb-hdd-hd-hardisk-harddisk-external-2-5.webp",
+      "imagen": "/images/almacenamiento/seagate-expansion-4tb-hdd-hd-hardisk-harddisk-external-2-5.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Disco Duro Externo (HDD)",
@@ -4842,10 +5073,11 @@
     {
       "id": 267,
       "nombre": "SanDisk Ultra MicroSDXC 128GB (Clase 10/U1)",
+      "marca": "SanDisk",
       "categoria": "almacenamiento",
       "precio": 21.24,
       "precioOriginal": 24.99,
-      "imagen": "../assets/images/almacenamiento/sandisk-128gb-u1-microsdxc-memory-card-ultra-class-10-uhs-i.webp",
+      "imagen": "/images/almacenamiento/sandisk-128gb-u1-microsdxc-memory-card-ultra-class-10-uhs-i.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Tarjeta MicroSDXC",
@@ -4857,10 +5089,11 @@
     {
       "id": 268,
       "nombre": "Western Digital Elements Portable HDD 2TB",
+      "marca": "Western Digital",
       "categoria": "almacenamiento",
       "precio": 60,
       "precioOriginal": 75,
-      "imagen": "../assets/images/almacenamiento/western-digital-elements-portable-externe-harde-schijf-2tb.webp",
+      "imagen": "/images/almacenamiento/western-digital-elements-portable-externe-harde-schijf-2tb.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Disco Duro Externo (HDD)",
@@ -4872,10 +5105,11 @@
     {
       "id": 269,
       "nombre": "Samsung FIT Plus USB 3.1 128GB (Low Profile)",
+      "marca": "Samsung",
       "categoria": "almacenamiento",
       "precio": 26.99,
       "precioOriginal": 29.99,
-      "imagen": "../assets/images/almacenamiento/samsung-usb-3-1-memory-stick-flash-drive-plus-muf-128ab-apc.webp",
+      "imagen": "/images/almacenamiento/samsung-usb-3-1-memory-stick-flash-drive-plus-muf-128ab-apc.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Memoria Flash USB (Perfil Bajo)",
@@ -4887,10 +5121,11 @@
     {
       "id": 270,
       "nombre": "Kingston Canvas Go! Plus SD Card 256GB (U3/V30)",
+      "marca": "Kingston",
       "categoria": "almacenamiento",
       "precio": 33.75,
       "precioOriginal": 45,
-      "imagen": "../assets/images/almacenamiento/kingston-technology-canvas-go-plus-uhs-i-sdxc-memory-card.webp",
+      "imagen": "/images/almacenamiento/kingston-technology-canvas-go-plus-uhs-i-sdxc-memory-card.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Tarjeta SDXC",
@@ -4902,10 +5137,11 @@
     {
       "id": 271,
       "nombre": "SanDisk Ultra Dual Drive Luxe USB-C 64GB",
+      "marca": "SanDisk",
       "categoria": "almacenamiento",
       "precio": 15.96,
       "precioOriginal": 19.95,
-      "imagen": "../assets/images/almacenamiento/sandisk-sdddc4-ultra-dual-drive-luxe-usb-3-2-flash-drive.webp",
+      "imagen": "/images/almacenamiento/sandisk-sdddc4-ultra-dual-drive-luxe-usb-3-2-flash-drive.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Memoria Flash Dual",
@@ -4917,10 +5153,11 @@
     {
       "id": 272,
       "nombre": "Seagate One Touch Portable SSD 1TB (USB 3.0)",
+      "marca": "Seagate",
       "categoria": "almacenamiento",
       "precio": 114.75,
       "precioOriginal": 135,
-      "imagen": "../assets/images/almacenamiento/seagate-one-touch-ssd-1tb-external-ssd-usb-3-0-blue-1-year.webp",
+      "imagen": "/images/almacenamiento/seagate-one-touch-ssd-1tb-external-ssd-usb-3-0-blue-1-year.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "SSD Externo Portátil",
@@ -4932,10 +5169,11 @@
     {
       "id": 273,
       "nombre": "PNY Attaché 4 USB Flash Drive 128GB (Retráctil)",
+      "marca": "PNY",
       "categoria": "almacenamiento",
       "precio": 20.99,
       "precioOriginal": 29.99,
-      "imagen": "../assets/images/almacenamiento/pny-128gb-attache-4-usb-2-0-type-a-flash-drive-black-best.webp",
+      "imagen": "/images/almacenamiento/pny-128gb-attache-4-usb-2-0-type-a-flash-drive-black-best.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Memoria Flash USB",
@@ -4947,10 +5185,11 @@
     {
       "id": 274,
       "nombre": "ADATA HD710 Pro 2TB (Resistente al agua/polvo)",
+      "marca": "ADATA",
       "categoria": "almacenamiento",
       "precio": 89.99,
       "precioOriginal": 99.99,
-      "imagen": "../assets/images/almacenamiento/adata-hd710-pro-2tb.webp",
+      "imagen": "/images/almacenamiento/adata-hd710-pro-2tb.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Disco Duro Externo Rugerizado (HDD)",
@@ -4962,10 +5201,11 @@
     {
       "id": 275,
       "nombre": "Samsung EVO Select MicroSDXC 64GB (U3/Clase 10)",
+      "marca": "Samsung",
       "categoria": "almacenamiento",
       "precio": 11.99,
       "precioOriginal": 15.99,
-      "imagen": "../assets/images/almacenamiento/samsung-evo-select-64-gb-micro-sdxc-card-uhs-i-adapter-mb.webp",
+      "imagen": "/images/almacenamiento/samsung-evo-select-64-gb-micro-sdxc-card-uhs-i-adapter-mb.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Tarjeta MicroSDXC",
@@ -4977,10 +5217,11 @@
     {
       "id": 276,
       "nombre": "Lexar JumpDrive S47 USB 3.1 256GB (Ultra Compacto)",
+      "marca": "Lexar",
       "categoria": "almacenamiento",
       "precio": 31.2,
       "precioOriginal": 39,
-      "imagen": "../assets/images/almacenamiento/lexar-s80-256gb-jumpdrive-usb-3-1-flash-drive-up-to-150mb-s.webp",
+      "imagen": "/images/almacenamiento/lexar-s80-256gb-jumpdrive-usb-3-1-flash-drive-up-to-150mb-s.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Memoria Flash USB (Ultra Compacta)",
@@ -4992,10 +5233,11 @@
     {
       "id": 277,
       "nombre": "Logitech C920s HD Pro Webcam (Full HD)",
+      "marca": "Logitech",
       "categoria": "accesorios-computacion",
       "precio": 63.99,
       "precioOriginal": 79.99,
-      "imagen": "../assets/images/accesorios/webcam-logitech-c920s.webp",
+      "imagen": "/images/accesorios/webcam-logitech-c920s.webp",
       "imagenes": {},
       "especificaciones": {
         "Resolución": "Full HD 1080p a 30 fps",
@@ -5007,10 +5249,11 @@
     {
       "id": 278,
       "nombre": "Trust GXT 830-RW Teclado Gaming (RGB)",
+      "marca": null,
       "categoria": "accesorios-computacion",
       "precio": 38.25,
       "precioOriginal": 45,
-      "imagen": "../assets/images/accesorios/teclado-trust-gxt-830.webp",
+      "imagen": "/images/accesorios/teclado-trust-gxt-830.webp",
       "imagenes": {},
       "especificaciones": {
         "⌨️ Tipo": "Membrana, tamaño completo",
@@ -5022,10 +5265,11 @@
     {
       "id": 279,
       "nombre": "Logitech G432 Audífonos Gaming (7.1 Surround)",
+      "marca": "Logitech",
       "categoria": "accesorios-computacion",
       "precio": 48.75,
       "precioOriginal": 65,
-      "imagen": "../assets/images/accesorios/logitech-g-432-auriculares-con-cable-sonido-envolvente-7-1.webp",
+      "imagen": "/images/accesorios/logitech-g-432-auriculares-con-cable-sonido-envolvente-7-1.webp",
       "imagenes": {},
       "especificaciones": {
         "Sonido": "7.1 DTS Headphone:X 2.0 (PC)",
@@ -5037,10 +5281,11 @@
     {
       "id": 280,
       "nombre": "HP G2 Auriculares Estéreo (3.5mm)",
+      "marca": "HP",
       "categoria": "accesorios-computacion",
       "precio": 26.99,
       "precioOriginal": 29.99,
-      "imagen": "../assets/images/accesorios/diadema-headset-getttech-gh-3500g-reveal-con-microfono-3-5.webp",
+      "imagen": "/images/accesorios/diadema-headset-getttech-gh-3500g-reveal-con-microfono-3-5.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Auriculares Estéreo con diadema ajustable",
@@ -5052,10 +5297,11 @@
     {
       "id": 281,
       "nombre": "Microsoft LifeCam HD-3000 (HD 720p)",
+      "marca": "Microsoft",
       "categoria": "accesorios-computacion",
       "precio": 24.5,
       "precioOriginal": 35,
-      "imagen": "../assets/images/accesorios/microsoft-l2-lifecam-hd-3000-webcam-for-sale-online-ebay.webp",
+      "imagen": "/images/accesorios/microsoft-l2-lifecam-hd-3000-webcam-for-sale-online-ebay.webp",
       "imagenes": {},
       "especificaciones": {
         "Resolución": "HD 720p (hasta 30 fps)",
@@ -5067,10 +5313,11 @@
     {
       "id": 282,
       "nombre": "Logitech H390 Audífonos (USB con Micrófono)",
+      "marca": "Logitech",
       "categoria": "accesorios-computacion",
       "precio": 39.99,
       "precioOriginal": 49.99,
-      "imagen": "../assets/images/accesorios/logitech-h390-wired-headset-for-pc-laptop-stereo-headphones.webp",
+      "imagen": "/images/accesorios/logitech-h390-wired-headset-for-pc-laptop-stereo-headphones.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Auriculares estéreo acolchados",
@@ -5082,10 +5329,11 @@
     {
       "id": 283,
       "nombre": "Dell Premier Mousepad (Tejido Reciclado)",
+      "marca": "Dell",
       "categoria": "accesorios-computacion",
       "precio": 10.62,
       "precioOriginal": 12.5,
-      "imagen": "../assets/images/accesorios/soft-comfort-wrist-gel-rest-support-mat-mouse-mice-pad.webp",
+      "imagen": "/images/accesorios/soft-comfort-wrist-gel-rest-support-mat-mouse-mice-pad.webp",
       "imagenes": {},
       "especificaciones": {
         "Material": "Tejido suave (superficie), base de goma antideslizante",
@@ -5097,10 +5345,11 @@
     {
       "id": 284,
       "nombre": "Trust Boye USB Hub Compacto (4 Puertos)",
+      "marca": null,
       "categoria": "accesorios-computacion",
       "precio": 17.95,
       "precioOriginal": 19.95,
-      "imagen": "../assets/images/accesorios/port-connect-4-port-usb-hub.webp",
+      "imagen": "/images/accesorios/port-connect-4-port-usb-hub.webp",
       "imagenes": {},
       "especificaciones": {
         "Puertos": "4 Puertos USB 3.0",
@@ -5112,10 +5361,11 @@
     {
       "id": 285,
       "nombre": "HP 65W Adaptador USB-C Slim",
+      "marca": "HP",
       "categoria": "accesorios-computacion",
       "precio": 44.25,
       "precioOriginal": 59,
-      "imagen": "../assets/images/accesorios/hp-universal-usb-c-multiport-hub-50h55aa.webp",
+      "imagen": "/images/accesorios/hp-universal-usb-c-multiport-hub-50h55aa.webp",
       "imagenes": {},
       "especificaciones": {
         "Potencia": "65W",
@@ -5127,10 +5377,11 @@
     {
       "id": 286,
       "nombre": "Logitech Z150 Parlantes Multimedia",
+      "marca": "Logitech",
       "categoria": "accesorios-computacion",
       "precio": 17.49,
       "precioOriginal": 24.99,
-      "imagen": "../assets/images/accesorios/logitech-z207-2-0-stereo-computer-speakers-with-bluetooth.webp",
+      "imagen": "/images/accesorios/logitech-z207-2-0-stereo-computer-speakers-with-bluetooth.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "2.0 Estéreo (dos altavoces)",
@@ -5142,10 +5393,11 @@
     {
       "id": 287,
       "nombre": "Amazon Basics Adaptador USB-C a USB-A",
+      "marca": "Amazon",
       "categoria": "accesorios-computacion",
       "precio": 8.99,
       "precioOriginal": 9.99,
-      "imagen": "../assets/images/accesorios/amazon-basics-usb-c-to-usb-a-3-1-gen1-female-adapter-cable.webp",
+      "imagen": "/images/accesorios/amazon-basics-usb-c-to-usb-a-3-1-gen1-female-adapter-cable.webp",
       "imagenes": {},
       "especificaciones": {
         "Conectores": "USB-C Macho a USB-A Hembra (3.1 Gen 1)",
@@ -5157,10 +5409,11 @@
     {
       "id": 288,
       "nombre": "Razer Gigantus V2 Mouse Mat (Medium)",
+      "marca": "Razer",
       "categoria": "accesorios-computacion",
       "precio": 15.99,
       "precioOriginal": 19.99,
-      "imagen": "../assets/images/accesorios/dks-razer-gigantus-v2-medium-soft-mouse-mat-for-speed-and.webp",
+      "imagen": "/images/accesorios/dks-razer-gigantus-v2-medium-soft-mouse-mat-for-speed-and.webp",
       "imagenes": {},
       "especificaciones": {
         "Superficie": "Tejido de microtextura, optimizado para velocidad y control",
@@ -5172,10 +5425,11 @@
     {
       "id": 289,
       "nombre": "Logitech R400 Presentador Inalámbrico",
+      "marca": "Logitech",
       "categoria": "accesorios-computacion",
       "precio": 42.49,
       "precioOriginal": 49.99,
-      "imagen": "../assets/images/accesorios/logitech-r400-wireless-presenter-remote-control-black.webp",
+      "imagen": "/images/accesorios/logitech-r400-wireless-presenter-remote-control-black.webp",
       "imagenes": {},
       "especificaciones": {
         "Función": "Puntero láser rojo",
@@ -5187,10 +5441,11 @@
     {
       "id": 290,
       "nombre": "Belkin Hub USB 3.0 de 4 Puertos",
+      "marca": null,
       "categoria": "accesorios-computacion",
       "precio": 20.25,
       "precioOriginal": 27,
-      "imagen": "../assets/images/accesorios/hub-usb-c-vers-hdmi-usb-usb-c-belkin.webp",
+      "imagen": "/images/accesorios/hub-usb-c-vers-hdmi-usb-usb-c-belkin.webp",
       "imagenes": {},
       "especificaciones": {
         "Puertos": "4 Puertos USB 3.0",
@@ -5202,10 +5457,11 @@
     {
       "id": 291,
       "nombre": "Blue Yeti Nano Micrófono USB (Streaming)",
+      "marca": "Blue",
       "categoria": "accesorios-computacion",
       "precio": 89.99,
       "precioOriginal": 99.99,
-      "imagen": "../assets/images/accesorios/microfone-condensador-usb-blue-yeti-nano-azul-988-000089.webp",
+      "imagen": "/images/accesorios/microfone-condensador-usb-blue-yeti-nano-azul-988-000089.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Micrófono de condensador USB",
@@ -5217,10 +5473,11 @@
     {
       "id": 292,
       "nombre": "Epson EcoTank L3250 (Inalámbrica/Multifuncional)",
+      "marca": "Epson",
       "categoria": "impresoras",
       "precio": 169.99,
       "precioOriginal": 199.99,
-      "imagen": "../assets/images/impresoras/impressora-multifuncional-epson-ecotank-l3250-wi-fi-shopee.webp",
+      "imagen": "/images/impresoras/impressora-multifuncional-epson-ecotank-l3250-wi-fi-shopee.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Inyección de tinta, Multifuncional (Imprime, Copia, Escanea)",
@@ -5232,10 +5489,11 @@
     {
       "id": 293,
       "nombre": "HP Smart Tank 515 (Inalámbrica/Tanque de Tinta)",
+      "marca": "HP",
       "categoria": "impresoras",
       "precio": 224.1,
       "precioOriginal": 249,
-      "imagen": "../assets/images/impresoras/hp-printer-smart-tank-515.webp",
+      "imagen": "/images/impresoras/hp-printer-smart-tank-515.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Inyección de tinta, Multifuncional",
@@ -5247,10 +5505,11 @@
     {
       "id": 294,
       "nombre": "Canon PIXMA G3110 (WiFi/Tanques Recargables)",
+      "marca": "Canon",
       "categoria": "impresoras",
       "precio": 131.25,
       "precioOriginal": 175,
-      "imagen": "../assets/images/impresoras/impresora-multifuncion-a-color-canon-pixma-g3110-con-wifi.webp",
+      "imagen": "/images/impresoras/impresora-multifuncion-a-color-canon-pixma-g3110-con-wifi.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Inyección de tinta, Multifuncional",
@@ -5262,10 +5521,11 @@
     {
       "id": 295,
       "nombre": "Brother HL-L2370DW (Láser Monocromo)",
+      "marca": "Brother",
       "categoria": "impresoras",
       "precio": 119.99,
       "precioOriginal": 149.99,
-      "imagen": "../assets/images/impresoras/brother-hl-l2460dw-wireless-black-and-white-refresh.webp",
+      "imagen": "/images/impresoras/brother-hl-l2460dw-wireless-black-and-white-refresh.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Láser Monocromo (solo Negro)",
@@ -5277,10 +5537,11 @@
     {
       "id": 296,
       "nombre": "HP LaserJet M110w (Láser Monocromo Compacta)",
+      "marca": "HP",
       "categoria": "impresoras",
       "precio": 84,
       "precioOriginal": 120,
-      "imagen": "../assets/images/impresoras/hp-laserjet-m140we-wireless-laser-multifunction-printer.webp",
+      "imagen": "/images/impresoras/hp-laserjet-m140we-wireless-laser-multifunction-printer.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Láser Monocromo",
@@ -5292,10 +5553,11 @@
     {
       "id": 297,
       "nombre": "Cartucho Original HP 664 Negro",
+      "marca": "HP",
       "categoria": "impresoras",
       "precio": 13.59,
       "precioOriginal": 15.99,
-      "imagen": "../assets/images/impresoras/combo-cartucho-hp-664-original-negro-color-3635-2135-4675.webp",
+      "imagen": "/images/impresoras/combo-cartucho-hp-664-original-negro-color-3635-2135-4675.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Cartucho de Tinta (Negro)",
@@ -5307,10 +5569,11 @@
     {
       "id": 298,
       "nombre": "Botella de Tinta Epson T504 (Negro)",
+      "marca": "Epson",
       "categoria": "impresoras",
       "precio": 16.65,
       "precioOriginal": 18.5,
-      "imagen": "../assets/images/impresoras/tinta-epson-554-negro.webp",
+      "imagen": "/images/impresoras/tinta-epson-554-negro.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Botella de Tinta para EcoTank",
@@ -5322,10 +5585,11 @@
     {
       "id": 299,
       "nombre": "Cartucho Original Canon CL-211XL (Color)",
+      "marca": "Canon",
       "categoria": "impresoras",
       "precio": 28,
       "precioOriginal": 35,
-      "imagen": "../assets/images/impresoras/canon-211xl-single-ink-cartridge-tri-color-2975b005aa-high.webp",
+      "imagen": "/images/impresoras/canon-211xl-single-ink-cartridge-tri-color-2975b005aa-high.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Cartucho de Tinta (Tricolor)",
@@ -5337,10 +5601,11 @@
     {
       "id": 300,
       "nombre": "Unidad de Tambor Original Brother DR-2400",
+      "marca": "Brother",
       "categoria": "impresoras",
       "precio": 44.99,
       "precioOriginal": 59.99,
-      "imagen": "../assets/images/impresoras/skydo-dr2400-tamburo-dr-2400-compatibile-per-brother-dr.webp",
+      "imagen": "/images/impresoras/skydo-dr2400-tamburo-dr-2400-compatibile-per-brother-dr.webp",
       "imagenes": {},
       "especificaciones": {
         "Componente": "Unidad de Tambor (Drum Unit)",
@@ -5352,10 +5617,11 @@
     {
       "id": 301,
       "nombre": "Botella de Tinta Canon GI-190 (Cian)",
+      "marca": "Canon",
       "categoria": "impresoras",
       "precio": 11.61,
       "precioOriginal": 12.9,
-      "imagen": "../assets/images/impresoras/botella-canon-gi-190-cyan.webp",
+      "imagen": "/images/impresoras/botella-canon-gi-190-cyan.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Botella de Tinta para MegaTank",
@@ -5367,10 +5633,11 @@
     {
       "id": 302,
       "nombre": "HP DeskJet 2755e (Inalámbrica/Económica)",
+      "marca": "HP",
       "categoria": "impresoras",
       "precio": 59.49,
       "precioOriginal": 69.99,
-      "imagen": "../assets/images/impresoras/hp-deskjet-2855e-wireless-ai-enabled-all-in-one-inkjet.webp",
+      "imagen": "/images/impresoras/hp-deskjet-2855e-wireless-ai-enabled-all-in-one-inkjet.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Inyección de tinta, Multifuncional",
@@ -5382,10 +5649,11 @@
     {
       "id": 303,
       "nombre": "Botella de Tinta Epson T664 (Magenta)",
+      "marca": "Epson",
       "categoria": "impresoras",
       "precio": 9.2,
       "precioOriginal": 11.5,
-      "imagen": "../assets/images/impresoras/tinta-epson-664-t664320-t664320al-magenta-original-para.webp",
+      "imagen": "/images/impresoras/tinta-epson-664-t664320-t664320al-magenta-original-para.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Botella de Tinta para EcoTank",
@@ -5397,10 +5665,11 @@
     {
       "id": 304,
       "nombre": "Tóner Original HP 105A (Negro)",
+      "marca": "HP",
       "categoria": "impresoras",
       "precio": 41.25,
       "precioOriginal": 55,
-      "imagen": "../assets/images/impresoras/toner-original-hp-105a-w1105a-p-107a-107w-135a-135w-137fnw.webp",
+      "imagen": "/images/impresoras/toner-original-hp-105a-w1105a-p-107a-107w-135a-135w-137fnw.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Cartucho de Tóner Láser (Monocromo)",
@@ -5412,10 +5681,11 @@
     {
       "id": 305,
       "nombre": "Tóner Original Brother TN-2410 (Negro)",
+      "marca": "Brother",
       "categoria": "impresoras",
       "precio": 58.5,
       "precioOriginal": 65,
-      "imagen": "../assets/images/impresoras/gpc-image-tn2420-tn-2420-compatible-toner-cartridges-for.webp",
+      "imagen": "/images/impresoras/gpc-image-tn2420-tn-2420-compatible-toner-cartridges-for.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Cartucho de Tóner Láser (Monocromo)",
@@ -5427,10 +5697,11 @@
     {
       "id": 306,
       "nombre": "Paquete Papel Fotográfico Brillo (4x6, 100 hojas)",
+      "marca": null,
       "categoria": "impresoras",
       "precio": 13.99,
       "precioOriginal": 19.99,
-      "imagen": "../assets/images/impresoras/papel-fotografico-200gr-a4-100hjs-glossy-brillante-candy-bar.webp",
+      "imagen": "/images/impresoras/papel-fotografico-200gr-a4-100hjs-glossy-brillante-candy-bar.webp",
       "imagenes": {},
       "especificaciones": {
         "Tipo": "Papel Fotográfico Brillante (Glossy)",

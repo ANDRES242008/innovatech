@@ -1,47 +1,31 @@
-import { useEffect, useState } from 'react';
-import { ProductCard } from './components/ProductCard';
-import type { Catalogo, Producto } from './types';
-import './App.css';
+import { lazy } from 'react';
+import { BrowserRouter, Route, Routes } from 'react-router';
+import { Layout } from './components/Layout';
 
-// Rutas del JSON apuntan a la tienda vanilla. Aquí las adaptamos.
-function arreglarImagen(producto: Producto): Producto {
-  const ruta = producto.imagen || Object.values(producto.imagenes)[0] || '';
-  return { ...producto, imagen: ruta.replace('../assets/images/', '/images/') };
-}
+// lazy: cada página se descarga solo cuando el usuario la visita
+const Inicio = lazy(() => import('./pages/Inicio'));
+const Catalogo = lazy(() => import('./pages/Catalogo'));
+const DetalleProducto = lazy(() => import('./pages/DetalleProducto'));
+const Carrito = lazy(() => import('./pages/Carrito'));
+const Checkout = lazy(() => import('./pages/Checkout'));
+const Favoritos = lazy(() => import('./pages/Favoritos'));
+const NoEncontrado = lazy(() => import('./pages/NoEncontrado'));
 
-function App() {
-  const [productos, setProductos] = useState<Producto[]>([]);
-  const [cargando, setCargando] = useState(true);
-  const [error, setError] = useState<string | null>(null);
-  const [enCarrito, setEnCarrito] = useState(0);
-
-  useEffect(() => {
-    fetch('/data/productos.json')
-      .then((respuesta) => {
-        if (!respuesta.ok) throw new Error('HTTP ' + respuesta.status);
-        return respuesta.json() as Promise<Catalogo>;
-      })
-      .then((datos) => setProductos(datos.productos.map(arreglarImagen)))
-      .catch(() => setError('No se pudo cargar el catálogo.'))
-      .finally(() => setCargando(false));
-  }, []);
-
-  if (cargando) return <p className="estado">Cargando productos…</p>;
-  if (error) return <p className="estado">{error}</p>;
-
+export default function App() {
   return (
-    <main>
-      <h1 className="titulo">INNOVATECH</h1>
-      <p className="pequeno">
-        {productos.length} productos · En carrito: {enCarrito}
-      </p>
-      <div className="grid">
-        {productos.map((p) => (
-          <ProductCard key={p.id} producto={p} onAgregar={() => setEnCarrito((n) => n + 1)} />
-        ))}
-      </div>
-    </main>
+    <BrowserRouter>
+      <Routes>
+        <Route element={<Layout />}>
+          <Route index element={<Inicio />} />
+          <Route path="productos" element={<Catalogo />} />
+          <Route path="categoria/:categoriaId" element={<Catalogo />} />
+          <Route path="producto/:id" element={<DetalleProducto />} />
+          <Route path="carrito" element={<Carrito />} />
+          <Route path="checkout" element={<Checkout />} />
+          <Route path="favoritos" element={<Favoritos />} />
+          <Route path="*" element={<NoEncontrado />} />
+        </Route>
+      </Routes>
+    </BrowserRouter>
   );
 }
-
-export default App;

@@ -1,0 +1,80 @@
+.catalogo {
+  display: grid;
+  gap: var(--espacio-2);
+}
+
+.catalogo-encabezado {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--espacio-1);
+}
+
+.catalogo-cuerpo {
+  display: grid;
+  gap: var(--espacio-2);
+  align-items: start;
+}
+
+.catalogo-plegable > summary {
+  width: 100%;
+  cursor: pointer;
+  list-style: none;
+}
+
+.catalogo-plegable > summary::-webkit-details-marker {
+  display: none;
+}
+
+.catalogo-plegable[open] > summary {
+  margin-bottom: var(--espacio-1);
+}
+
+.catalogo-orden {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: var(--espacio-1);
+  margin-bottom: var(--espacio-2);
+  font-size: 14px;
+}
+
+.catalogo-orden select {
+  min-height: 44px;
+  padding: 0 var(--espacio-1);
+  border: 2px solid var(--color-borde);
+  border-radius: var(--radio-boton);
+  background: var(--color-blanco);
+}
+
+.catalogo-mas {
+  display: grid;
+  justify-content: center;
+  margin-top: var(--espacio-3);
+}
+
+/* Escritorio: filtros siempre visibles a la izquierda */
+@media (min-width: 900px) {
+  .catalogo-cuerpo {
+    grid-template-columns: 260px minmax(0, 1fr);
+    gap: var(--espacio-3);
+  }
+
+  .catalogo-lateral {
+    position: sticky;
+    top: 130px;
+    max-height: calc(100vh - 150px);
+    overflow-y: auto;
+  }
+
+  .catalogo-plegable > summary {
+    display: none;
+  }
+
+  /* Muestra el contenido de <details> aunque esté cerrado */
+  .catalogo-plegable::details-content {
+    content-visibility: visible;
+    display: block;
+  }
+}

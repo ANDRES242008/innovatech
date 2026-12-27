@@ -7,6 +7,18 @@ export function dinero(valor: number): string {
   return formatoDinero.format(valor);
 }
 
+const formatoFecha = new Intl.DateTimeFormat('es-SV', { dateStyle: 'medium', timeStyle: 'short' });
+
+/** "2026-12-27T20:01:00Z" -> "27 dic 2026, 2:01 p. m." (en la hora del navegador) */
+export function fecha(iso: string): string {
+  return formatoFecha.format(new Date(iso));
+}
+
+/** Evita errores como 19.989999999999998 al sumar precios. */
+export function redondear(valor: number): number {
+  return Math.round(valor * 100) / 100;
+}
+
 /** Porcentaje de descuento redondeado. 0 si no hay oferta. */
 export function descuento(producto: Pick<Producto, 'precio' | 'precioOriginal'>): number {
   const { precio, precioOriginal } = producto;

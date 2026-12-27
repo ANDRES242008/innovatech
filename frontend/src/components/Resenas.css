@@ -1,0 +1,101 @@
+.resenas {
+  display: grid;
+  gap: var(--espacio-3);
+  background: var(--color-blanco);
+  border-radius: var(--radio-tarjeta);
+  box-shadow: var(--sombra);
+  padding: var(--espacio-3);
+}
+
+.resenas-resumen {
+  display: grid;
+  gap: var(--espacio-3);
+  align-items: center;
+}
+
+.resenas-promedio {
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.resenas-resumen ul {
+  display: grid;
+  gap: 4px;
+  max-width: 420px;
+}
+
+.resenas-resumen li {
+  display: grid;
+  grid-template-columns: 36px 1fr 32px;
+  align-items: center;
+  gap: var(--espacio-1);
+  font-size: 14px;
+}
+
+.resenas-barra {
+  height: 8px;
+  border-radius: 4px;
+  background: var(--color-borde);
+  overflow: hidden;
+}
+
+.resenas-barra span {
+  display: block;
+  height: 100%;
+  background: var(--color-estrella);
+}
+
+.resenas-lista li {
+  display: grid;
+  justify-items: start;
+  gap: var(--espacio-1);
+  padding-block: var(--espacio-2);
+  border-top: 1px solid var(--color-borde);
+  overflow-wrap: anywhere;
+}
+
+.resenas-autor {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--espacio-1);
+}
+
+.resenas-formulario {
+  display: grid;
+  gap: var(--espacio-2);
+  border-top: 1px solid var(--color-borde);
+  padding-top: var(--espacio-3);
+}
+
+.resenas-elegir {
+  display: flex;
+}
+
+.resenas-elegir label {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  font-size: 32px;
+  line-height: 1;
+  color: var(--color-borde);
+  cursor: pointer;
+}
+
+.resenas-elegir .activa {
+  color: var(--color-estrella);
+}
+
+.resenas-elegir label:focus-within {
+  outline: 3px solid var(--color-acento);
+  border-radius: var(--radio-boton);
+}
+
+@media (min-width: 640px) {
+  .resenas-resumen {
+    grid-template-columns: auto 1fr;
+    gap: var(--espacio-6);
+  }
+}

@@ -6,3 +6,22 @@
 
 [build.environment]
   NODE_VERSION = "22"
+
+# Las reglas se evalúan en orden: la primera que coincide gana.
+
+# 1. Proxy de la API: el navegador solo habla con Netlify y Netlify reenvía
+#    la petición al backend en Render. Así frontend y API comparten dominio
+#    y la cookie de sesión funciona sin configuración especial.
+#    CAMBIA la dirección por la de tu servicio en Render.
+[[redirects]]
+  from = "/api/*"
+  to = "https://innovatech-api.onrender.com/api/:splat"
+  status = 200
+  force = true
+
+# 2. Aplicación de una sola página: cualquier otra ruta entrega index.html
+#    y React Router decide qué mostrar.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

@@ -7,6 +7,7 @@
   --color-primario-oscuro: #125ea8;
   --color-acento: #00bfff;
   --color-oferta: #d62839;
+  --color-estrella: #e09b00;
   --color-oscuro: #0a0e28;
   --color-fondo: #f5f7fa;
   --color-blanco: #ffffff;
@@ -86,7 +87,7 @@ a {
   color: var(--color-primario);
 }
 
-button, input, select {
+button, input, select, textarea {
   font: inherit;
 }
 
@@ -512,3 +513,60 @@ button {
   font-size: 13px;
   font-weight: 600;
 }
+
+.campo textarea {
+  font: inherit;
+  padding: var(--espacio-1) 12px;
+  border: 2px solid var(--color-borde);
+  border-radius: var(--radio-boton);
+  background: var(--color-blanco);
+  resize: vertical;
+}
+
+/* ---------- Estrellas ---------- */
+.estrellas {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Dos filas de estrellas: gris detrás y amarilla delante, recortada al porcentaje */
+.estrellas-dibujo {
+  position: relative;
+  display: inline-block;
+  color: var(--color-borde);
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.estrellas-dibujo > span {
+  position: absolute;
+  inset: 0 auto 0 0;
+  overflow: hidden;
+  color: var(--color-estrella);
+}
+
+/* ---------- Paginador ---------- */
+.paginador {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: var(--espacio-2);
+}
+
+/* ---------- Estado de un pedido ---------- */
+.insignia {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.insignia-pendiente { background: #fff3d6; color: #7a4b00; }
+.insignia-pagado    { background: #e0effd; color: #0d4a86; }
+.insignia-enviado   { background: #ece5fb; color: #51309a; }
+.insignia-entregado { background: #dff5e6; color: #14592c; }
+.insignia-cancelado { background: #eceff3; color: #434b57; }

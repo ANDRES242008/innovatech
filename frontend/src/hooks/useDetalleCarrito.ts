@@ -1,4 +1,5 @@
 import { useMemo } from 'react';
+import { redondear } from '../lib/formato';
 import { useCarrito } from '../store/carrito';
 import type { ItemCarrito, Producto } from '../types';
 import { useCatalogo } from './useCatalogo';
@@ -9,6 +10,8 @@ export interface LineaCarrito extends ItemCarrito {
   producto: Producto;
   imagenMostrada: string;
   subtotal: number;
+  /** Mensaje si no hay existencias para la cantidad pedida */
+  problema: string | null;
 }
 
 /**
@@ -30,15 +33,23 @@ export function useDetalleCarrito() {
           ...item,
           producto,
           imagenMostrada: item.imagen ?? producto.imagen,
-          subtotal: producto.precio * item.cantidad,
+          subtotal: redondear(producto.precio * item.cantidad),
+          problema:
+            producto.stock === 0
+              ? 'Agotado'
+              : item.cantidad > producto.stock
+                ? `Solo quedan ${producto.stock}`
+                : null,
         },
       ];
     });
   }, [catalogo, items]);
 
-  const total = lineas.reduce((suma, linea) => suma + linea.subtotal, 0);
+  const total = redondear(lineas.reduce((suma, linea) => suma + linea.subtotal, 0));
   const unidades = lineas.reduce((suma, linea) => suma + linea.cantidad, 0);
   const iva = total - total / (1 + TASA_IVA);
 
-  return { lineas, total, unidades, iva, cargando, error, reintentar };
+  const hayProblemas = lineas.some((linea) => linea.problema !== null);
+
+  return { hayProblemas, lineas, total, unidades, iva, cargando, error, reintentar };
 }

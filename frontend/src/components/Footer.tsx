@@ -25,6 +25,9 @@ export function Footer() {
             <li>
               <Link to="/carrito">Carrito</Link>
             </li>
+            <li>
+              <Link to="/cuenta">Mi cuenta</Link>
+            </li>
           </ul>
         </nav>
       </div>

@@ -45,3 +45,22 @@ export const IconoBasura = () => (
     <path d="M4 7h16M10 11v6M14 11v6M6 7l1 12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2l1-12M9 7V4h6v3" />
   </Icono>
 );
+
+export const IconoUsuario = () => (
+  <Icono>
+    <circle cx="12" cy="8" r="4" />
+    <path d="M4 21c0-4 3.6-6 8-6s8 2 8 6" />
+  </Icono>
+);
+
+export const IconoPanel = () => (
+  <Icono>
+    <path d="M4 20V10M10 20V4M16 20v-7M21 20H3" />
+  </Icono>
+);
+
+export const IconoEstrella = ({ relleno = false }: { relleno?: boolean }) => (
+  <Icono relleno={relleno}>
+    <path d="m12 3 2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9l-5.4 2.9 1.1-6.1L3.2 9.4l6.1-.8z" />
+  </Icono>
+);

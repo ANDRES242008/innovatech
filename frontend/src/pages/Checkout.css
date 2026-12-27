@@ -37,14 +37,6 @@
   gap: var(--espacio-2);
 }
 
-.checkout-exito {
-  max-width: 520px;
-  margin: var(--espacio-4) auto;
-  background: var(--color-blanco);
-  border-radius: var(--radio-tarjeta);
-  box-shadow: var(--sombra);
-}
-
 @media (min-width: 900px) {
   .checkout-cuerpo {
     grid-template-columns: minmax(0, 1fr) 360px;

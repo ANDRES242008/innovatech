@@ -11,7 +11,7 @@ import './Carrito.css';
 
 export default function Carrito() {
   useTitulo('Mi carrito');
-  const { lineas, total, unidades, iva, cargando, error, reintentar } = useDetalleCarrito();
+  const { lineas, total, unidades, iva, hayProblemas, cargando, error, reintentar } = useDetalleCarrito();
   const cambiarCantidad = useCarrito((estado) => estado.cambiarCantidad);
   const quitar = useCarrito((estado) => estado.quitar);
   const vaciar = useCarrito((estado) => estado.vaciar);
@@ -48,6 +48,7 @@ export default function Carrito() {
                 {linea.producto.nombre}
               </Link>
               <p className="pequeno">{dinero(linea.producto.precio)} c/u</p>
+              {linea.problema && <p className="campo-error">{linea.problema}</p>}
               <SelectorCantidad
                 cantidad={linea.cantidad}
                 onCambiar={(cantidad) => cambiarCantidad(linea.id, cantidad)}
@@ -80,17 +81,23 @@ export default function Carrito() {
           </div>
           <div>
             <dt>Envío</dt>
-            <dd>Gratis</dd>
+            <dd>Se calcula al pagar</dd>
           </div>
           <div className="resumen-total">
-            <dt>Total</dt>
+            <dt>Subtotal</dt>
             <dd>{dinero(total)}</dd>
           </div>
         </dl>
         <p className="pequeno">Incluye {dinero(iva)} de IVA (13%).</p>
-        <Link to="/checkout" className="boton boton-primario">
-          Proceder al pago
-        </Link>
+        {hayProblemas ? (
+          <p className="campo-error" role="alert">
+            Ajusta las cantidades marcadas para continuar.
+          </p>
+        ) : (
+          <Link to="/checkout" className="boton boton-primario">
+            Proceder al pago
+          </Link>
+        )}
         <Link to="/productos" className="boton boton-secundario">
           Seguir comprando
         </Link>

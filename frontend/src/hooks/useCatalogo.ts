@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
-import { cargarCatalogo, catalogoEnCache } from '../lib/catalogo';
+import { alCambiarCatalogo, cargarCatalogo, catalogoEnCache } from '../lib/catalogo';
 import type { Catalogo } from '../types';
 
 interface Resultado {
@@ -13,6 +13,8 @@ export function useCatalogo(): Resultado {
   const [catalogo, setCatalogo] = useState<Catalogo | null>(catalogoEnCache);
   const [error, setError] = useState<string | null>(null);
   const [intento, setIntento] = useState(0);
+
+  useEffect(() => alCambiarCatalogo(setCatalogo), []);
 
   useEffect(() => {
     if (catalogo) return;

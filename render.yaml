@@ -1,0 +1,38 @@
+# Configuración del backend en Render (Blueprint).
+# También se puede crear el servicio a mano con estos mismos valores.
+services:
+  - type: web
+    name: innovatech-api
+    runtime: node
+    plan: free
+    rootDir: backend
+    # --include=dev: las herramientas de compilación (prisma, typescript, esbuild)
+    # son devDependencies y con NODE_ENV=production no se instalarían.
+    buildCommand: npm install --include=dev && npm run build && npm run db:desplegar
+    startCommand: npm start
+    healthCheckPath: /api/salud
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        sync: false # se escribe en el panel de Render; nunca en el repositorio
+      - key: JWT_SECRET
+        generateValue: true
+      - key: ORIGEN_FRONTEND
+        value: https://innovatech-sv.netlify.app
+      # Opcionales: sin ellas la tienda usa pago simulado, no envía correos
+      # y solo admite imágenes que ya están en el proyecto.
+      - key: STRIPE_SECRET_KEY
+        sync: false
+      - key: STRIPE_WEBHOOK_SECRET
+        sync: false
+      - key: RESEND_API_KEY
+        sync: false
+      - key: CLOUDINARY_CLOUD_NAME
+        sync: false
+      - key: CLOUDINARY_API_KEY
+        sync: false
+      - key: CLOUDINARY_API_SECRET
+        sync: false

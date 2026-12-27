@@ -5,18 +5,21 @@ import { Cargando, MensajeError } from '../components/Estados';
 import { ImagenProducto } from '../components/ImagenProducto';
 import { Migas } from '../components/Migas';
 import { Precio } from '../components/Precio';
+import { Estrellas } from '../components/Estrellas';
 import { ProductGrid } from '../components/ProductGrid';
+import { Resenas } from '../components/Resenas';
 import { SelectorCantidad } from '../components/SelectorCantidad';
 import { useCatalogo } from '../hooks/useCatalogo';
 import { useTitulo } from '../hooks/useTitulo';
 import { capitalizar, descuento } from '../lib/formato';
 import { useAvisos } from '../store/avisos';
-import { useCarrito } from '../store/carrito';
+import { MAX_CANTIDAD, useCarrito } from '../store/carrito';
 import type { Categoria, Producto } from '../types';
 import NoEncontrado from './NoEncontrado';
 import './DetalleProducto.css';
 
 const RELACIONADOS = 4;
+const POCO_STOCK = 5;
 
 const COLORES: Record<string, string> = {
   blanco: '#ffffff',
@@ -49,6 +52,7 @@ function Detalle({ producto, categoria, relacionados }: PropsDetalle) {
 
   const imagen = (color && producto.imagenes[color]) || producto.imagen;
   const porcentaje = descuento(producto);
+  const agotado = producto.stock === 0;
   const especificaciones = Object.entries(producto.especificaciones);
 
   function alAgregar() {
@@ -75,7 +79,15 @@ function Detalle({ producto, categoria, relacionados }: PropsDetalle) {
           {producto.marca && <p className="tarjeta-marca">{producto.marca}</p>}
           <h1 className="titulo">{producto.nombre}</h1>
           <Precio precio={producto.precio} precioOriginal={producto.precioOriginal} grande />
-          <p className="pequeno">IVA incluido · Hasta 12 meses sin intereses</p>
+          {producto.valoracion.total > 0 && (
+            <a href="#resenas" className="detalle-valoracion">
+              <Estrellas promedio={producto.valoracion.promedio} total={producto.valoracion.total} />
+            </a>
+          )}
+          <p className="pequeno">IVA incluido</p>
+          <p className={agotado ? 'campo-error' : 'detalle-stock'}>
+            {agotado ? 'Agotado' : producto.stock <= POCO_STOCK ? `¡Solo quedan ${producto.stock}!` : 'Disponible'}
+          </p>
 
           {colores.length > 1 && (
             <fieldset className="detalle-colores">
@@ -104,9 +116,11 @@ function Detalle({ producto, categoria, relacionados }: PropsDetalle) {
           )}
 
           <div className="detalle-compra">
-            <SelectorCantidad cantidad={cantidad} onCambiar={setCantidad} etiqueta="Cantidad" />
-            <button type="button" className="boton boton-primario detalle-agregar" onClick={alAgregar}>
-              Agregar al carrito
+            <SelectorCantidad cantidad={cantidad} onCambiar={setCantidad}
+              maximo={Math.min(producto.stock, MAX_CANTIDAD)}
+              etiqueta="Cantidad" />
+            <button type="button" className="boton boton-primario detalle-agregar" onClick={alAgregar} disabled={agotado}>
+              {agotado ? 'Agotado' : 'Agregar al carrito'}
             </button>
           </div>
           <BotonFavorito id={producto.id} nombre={producto.nombre} conTexto />
@@ -128,6 +142,8 @@ function Detalle({ producto, categoria, relacionados }: PropsDetalle) {
           </dl>
         </section>
       )}
+
+      <Resenas productoId={producto.id} />
 
       {relacionados.length > 0 && (
         <section aria-labelledby="relacionados-titulo">

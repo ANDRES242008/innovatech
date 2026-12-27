@@ -2,14 +2,16 @@ import { Link, NavLink } from 'react-router';
 import { useCatalogo } from '../hooks/useCatalogo';
 import { useUnidadesCarrito } from '../store/carrito';
 import { useFavoritos } from '../store/favoritos';
+import { useSesion } from '../store/sesion';
 import { Buscador } from './Buscador';
-import { IconoCarrito, IconoCorazon } from './Iconos';
+import { IconoCarrito, IconoCorazon, IconoPanel, IconoUsuario } from './Iconos';
 import './Header.css';
 
 export function Header() {
   const { catalogo } = useCatalogo();
   const unidades = useUnidadesCarrito();
   const totalFavoritos = useFavoritos((estado) => estado.ids.length);
+  const usuario = useSesion((estado) => estado.usuario);
 
   return (
     <header className="header">
@@ -22,6 +24,19 @@ export function Header() {
         <Buscador />
 
         <nav className="header-acciones" aria-label="Tu cuenta">
+          <Link
+            to={usuario ? '/cuenta' : '/iniciar-sesion'}
+            className="header-accion header-cuenta"
+            aria-label={usuario ? `Mi cuenta: ${usuario.nombre}` : 'Iniciar sesión'}
+          >
+            <IconoUsuario />
+            <span className="header-cuenta-texto">{usuario ? usuario.nombre.split(' ')[0] : 'Entrar'}</span>
+          </Link>
+          {usuario?.rol === 'ADMIN' && (
+            <Link to="/admin" className="header-accion" aria-label="Panel de administración">
+              <IconoPanel />
+            </Link>
+          )}
           <Link to="/favoritos" className="header-accion" aria-label={`Favoritos: ${totalFavoritos}`}>
             <IconoCorazon />
             {totalFavoritos > 0 && <span className="header-contador">{totalFavoritos}</span>}

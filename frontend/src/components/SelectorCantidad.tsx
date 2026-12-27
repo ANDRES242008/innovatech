@@ -5,10 +5,11 @@ interface Props {
   onCambiar: (cantidad: number) => void;
   /** Permite bajar a 0 (en el carrito eso elimina el producto) */
   minimo?: number;
+  maximo?: number;
   etiqueta: string;
 }
 
-export function SelectorCantidad({ cantidad, onCambiar, minimo = 1, etiqueta }: Props) {
+export function SelectorCantidad({ cantidad, onCambiar, minimo = 1, maximo = MAX_CANTIDAD, etiqueta }: Props) {
   return (
     <div className="cantidad" role="group" aria-label={etiqueta}>
       <button
@@ -23,7 +24,7 @@ export function SelectorCantidad({ cantidad, onCambiar, minimo = 1, etiqueta }: 
       <button
         type="button"
         onClick={() => onCambiar(cantidad + 1)}
-        disabled={cantidad >= MAX_CANTIDAD}
+        disabled={cantidad >= maximo}
         aria-label="Agregar una unidad"
       >
         +

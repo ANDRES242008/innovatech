@@ -185,7 +185,31 @@
   font-weight: 600;
 }
 
+/* Enlace de cuenta: solo icono en móvil, icono + nombre en escritorio */
+.header-cuenta-texto {
+  display: none;
+}
+
 @media (min-width: 768px) {
+  .header-cuenta {
+    width: auto;
+    display: inline-flex;
+    gap: 6px;
+    padding-inline: 12px;
+    border-radius: var(--radio-boton);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .header-cuenta-texto {
+    display: inline;
+    max-width: 110px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
   .header-barra {
     grid-template-columns: auto minmax(0, 560px) auto;
     grid-template-areas: 'logo buscador acciones';

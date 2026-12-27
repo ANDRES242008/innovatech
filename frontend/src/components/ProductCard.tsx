@@ -5,6 +5,7 @@ import { useCarrito } from '../store/carrito';
 import type { Producto } from '../types';
 import { BotonFavorito } from './BotonFavorito';
 import { ImagenProducto } from './ImagenProducto';
+import { Estrellas } from './Estrellas';
 import { Precio } from './Precio';
 
 interface Props {
@@ -36,12 +37,14 @@ export function ProductCard({ producto }: Props) {
         </div>
         {producto.marca && <p className="tarjeta-marca">{producto.marca}</p>}
         <h3 className="tarjeta-nombre">{producto.nombre}</h3>
+        {producto.valoracion.total > 0 && <Estrellas promedio={producto.valoracion.promedio} total={producto.valoracion.total} />}
       </Link>
 
       <Precio precio={producto.precio} precioOriginal={producto.precioOriginal} />
 
-      <button type="button" className="boton boton-primario" onClick={alAgregar}>
-        Agregar<span className="sr-only"> {producto.nombre} al carrito</span>
+      <button type="button" className="boton boton-primario" onClick={alAgregar} disabled={producto.stock === 0}>
+        {producto.stock === 0 ? 'Agotado' : 'Agregar'}
+        <span className="sr-only"> {producto.nombre} al carrito</span>
       </button>
     </article>
   );

@@ -1,0 +1,191 @@
+// Modelo de datos de INNOVATECH.
+// En el código los modelos van en singular (Usuario); las tablas, en plural (usuarios).
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum Rol {
+  CLIENTE
+  ADMIN
+}
+
+enum EstadoPedido {
+  PENDIENTE
+  PAGADO
+  ENVIADO
+  ENTREGADO
+  CANCELADO
+}
+
+/// Quién procesó el pago. SIMULADO permite usar la tienda sin cuenta de Stripe.
+enum ProveedorPago {
+  SIMULADO
+  STRIPE
+}
+
+model Usuario {
+  id           Int      @id @default(autoincrement())
+  correo       String   @unique
+  nombre       String
+  passwordHash String   @map("password_hash")
+  telefono     String?
+  rol          Rol      @default(CLIENTE)
+  creadoEn     DateTime @default(now()) @map("creado_en")
+
+  direcciones Direccion[]
+  carrito     ItemCarrito[]
+  pedidos     Pedido[]
+  resenas     Resena[]
+
+  @@map("usuarios")
+}
+
+model Direccion {
+  id             Int     @id @default(autoincrement())
+  usuarioId      Int     @map("usuario_id")
+  etiqueta       String  @default("Casa")
+  departamento   String
+  direccion      String
+  referencias    String?
+  predeterminada Boolean @default(false)
+
+  usuario Usuario @relation(fields: [usuarioId], references: [id], onDelete: Cascade)
+
+  @@index([usuarioId])
+  @@map("direcciones")
+}
+
+model Categoria {
+  id     String @id
+  nombre String
+  orden  Int    @default(0)
+
+  productos Producto[]
+
+  @@map("categorias")
+}
+
+model Producto {
+  id               Int      @id @default(autoincrement())
+  nombre           String
+  marca            String?
+  categoriaId      String   @map("categoria_id")
+  precio           Decimal  @db.Decimal(10, 2)
+  precioOriginal   Decimal? @map("precio_original") @db.Decimal(10, 2)
+  /// Porcentaje de descuento, calculado al guardar. Permite filtrar y ordenar por oferta.
+  descuento        Int      @default(0)
+  imagen           String
+  imagenes         Json     @default("{}")
+  especificaciones Json     @default("{}")
+  stock            Int      @default(25)
+  activo           Boolean  @default(true)
+  /// Nombre + marca + categoría en minúsculas y sin acentos, para buscar.
+  busqueda         String
+  /// Resumen de las reseñas. Se recalcula al publicar o borrar una: así el
+  /// catálogo muestra las estrellas sin sumar reseñas en cada consulta.
+  resenasTotal     Int      @default(0) @map("resenas_total")
+  resenasPromedio  Decimal  @default(0) @map("resenas_promedio") @db.Decimal(3, 2)
+  creadoEn         DateTime @default(now()) @map("creado_en")
+
+  categoria  Categoria     @relation(fields: [categoriaId], references: [id])
+  enCarritos ItemCarrito[]
+  enPedidos  ItemPedido[]
+  resenas    Resena[]
+
+  @@index([categoriaId])
+  @@index([marca])
+  @@index([precio])
+  @@map("productos")
+}
+
+model ItemCarrito {
+  usuarioId  Int     @map("usuario_id")
+  productoId Int     @map("producto_id")
+  cantidad   Int
+  imagen     String?
+
+  usuario  Usuario  @relation(fields: [usuarioId], references: [id], onDelete: Cascade)
+  producto Producto @relation(fields: [productoId], references: [id], onDelete: Cascade)
+
+  @@id([usuarioId, productoId])
+  @@map("items_carrito")
+}
+
+model Pedido {
+  id                Int           @id @default(autoincrement())
+  usuarioId         Int           @map("usuario_id")
+  estado            EstadoPedido  @default(PENDIENTE)
+  /// Generada por el navegador. Repetir la petición devuelve el mismo pedido.
+  claveIdempotencia String        @map("clave_idempotencia")
+  subtotal          Decimal       @db.Decimal(10, 2)
+  envio             Decimal       @default(0) @db.Decimal(10, 2)
+  total             Decimal       @db.Decimal(10, 2)
+  nombre            String
+  telefono          String
+  departamento      String
+  direccion         String
+  referencias       String?
+  proveedor         ProveedorPago @default(SIMULADO)
+  /// Id de la sesión de Stripe Checkout (cs_test_...)
+  sesionPagoId      String?       @unique @map("sesion_pago_id")
+  /// Página donde el cliente paga
+  urlPago           String?       @map("url_pago")
+  /// Id del pago (pi_...). Se necesita para reembolsar.
+  pagoId            String?       @map("pago_id")
+  /// Sin pago antes de esta hora, el pedido se cancela y el stock vuelve
+  expiraEn          DateTime      @map("expira_en")
+  creadoEn          DateTime      @default(now()) @map("creado_en")
+  pagadoEn          DateTime?     @map("pagado_en")
+  enviadoEn         DateTime?     @map("enviado_en")
+  entregadoEn       DateTime?     @map("entregado_en")
+  canceladoEn       DateTime?     @map("cancelado_en")
+  reembolsadoEn     DateTime?     @map("reembolsado_en")
+
+  usuario Usuario      @relation(fields: [usuarioId], references: [id])
+  items   ItemPedido[]
+
+  @@unique([usuarioId, claveIdempotencia])
+  @@index([estado, expiraEn])
+  @@index([pagadoEn])
+  @@map("pedidos")
+}
+
+model ItemPedido {
+  id             Int     @id @default(autoincrement())
+  pedidoId       Int     @map("pedido_id")
+  productoId     Int     @map("producto_id")
+  /// Copia del nombre, la imagen y el precio al comprar: el pedido no cambia si el producto cambia.
+  nombre         String
+  imagen         String
+  precioUnitario Decimal @map("precio_unitario") @db.Decimal(10, 2)
+  cantidad       Int
+
+  pedido   Pedido   @relation(fields: [pedidoId], references: [id], onDelete: Cascade)
+  producto Producto @relation(fields: [productoId], references: [id])
+
+  @@index([pedidoId])
+  @@index([productoId])
+  @@map("items_pedido")
+}
+
+model Resena {
+  id         Int      @id @default(autoincrement())
+  usuarioId  Int      @map("usuario_id")
+  productoId Int      @map("producto_id")
+  estrellas  Int
+  comentario String?
+  creadoEn   DateTime @default(now()) @map("creado_en")
+
+  usuario  Usuario  @relation(fields: [usuarioId], references: [id], onDelete: Cascade)
+  producto Producto @relation(fields: [productoId], references: [id], onDelete: Cascade)
+
+  @@unique([usuarioId, productoId])
+  @@index([productoId])
+  @@map("resenas")
+}

@@ -112,3 +112,12 @@
     gap: var(--espacio-2);
   }
 }
+
+.detalle-stock {
+  color: #14592c;
+  font-weight: 600;
+}
+
+.detalle-valoracion {
+  text-decoration: none;
+}
